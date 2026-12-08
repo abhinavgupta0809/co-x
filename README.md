@@ -10,7 +10,7 @@ The company in the demo is fictional. Refoldly is an invented second-hand clothi
 
 [![Co-X demo video: four of Refoldly's leaders use one shared Co-X through the November 13 checkout break](docs/media/co-x-demo-poster.jpg)](docs/media/co-x-demo.mp4)
 
-A 1:45 walkthrough of the demo story, built from screenshots of the running app. Four of Refoldly's leaders each see their own Home. Checkout breaks on November 13, and from team files alone Co-X can only guess why. Once each person shares a private piece, the answer names the screen and who decided to ship it that way. When one person un-shares, the answer hides on every screen. The sharing, un-sharing and CEO decision scenes are drawn cards, not app screenshots. [Download the video](docs/media/co-x-demo.mp4) (27 MB).
+A 1:45 walkthrough of the demo story, built from screenshots of the running app. Four of Refoldly's leaders each see their own Home. Checkout breaks on November 13, and from team files alone Co-X can only guess why. Once each person shares a private piece, the answer names the screen and who decided to ship it that way. When one person un-shares, the answer hides on every screen. The sharing, un-sharing and CEO decision scenes are drawn cards, not app screenshots. [Download the video](docs/media/co-x-demo.mp4) (8 MB).
 
 ## What you can do with it
 
