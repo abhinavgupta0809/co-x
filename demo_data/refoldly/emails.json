@@ -1,0 +1,938 @@
+[
+  {
+    "id": "rf-email-001",
+    "from": "theo.marlowe@refoldly.example",
+    "to": [
+      "ishan.veras@refoldly.example",
+      "dalia.okafor@refoldly.example",
+      "peter.lindqvist@refoldly.example",
+      "rina.castellan@refoldly.example"
+    ],
+    "cc": [],
+    "subject": "Split Fees: numbers to argue with before tomorrow",
+    "timestamp": "2026-11-01T19:42:00-05:00",
+    "body": "Evening all, sorry for the Sunday note.\n\nFor tomorrow's planning review, here's where v0.8 landed (it's the version Jonah and I finished Friday):\n\n- seller fee 15% -> 10%\n- buyer fee 4% plus $1.00, on every order\n- Classic stays in the config so we can switch back by policy id\n\nI expect us to move on the buyer side. Peter already thinks it's too thin, and he's probably right (don't let that go to your head, Peter).\n\nWhat I need tomorrow: a yes or no on the shape, not the decimals. Two questions I can't answer alone. How fast can checkout show a second fee line on both platforms? And who owns telling sellers?\n\nTheo",
+    "thread_id": "rf-mail-thread-001",
+    "owner": "Theo Marlowe",
+    "collection": "prod-split-fees",
+    "level": "team",
+    "day": 1,
+    "synthetic": true
+  },
+  {
+    "id": "rf-email-002",
+    "from": "rina.castellan@refoldly.example",
+    "to": [
+      "theo.marlowe@refoldly.example",
+      "ishan.veras@refoldly.example",
+      "dalia.okafor@refoldly.example",
+      "peter.lindqvist@refoldly.example"
+    ],
+    "cc": [],
+    "subject": "Re: Split Fees: numbers to argue with before tomorrow",
+    "timestamp": "2026-11-02T07:31:00-05:00",
+    "body": "Shape is fine. Argue decimals until Thursday, not after.\n\nThe 10th holds. I know that's tight. Bring me the plan that fits it and tell me what falls out.\n\nR",
+    "thread_id": "rf-mail-thread-001",
+    "owner": "Rina Castellan",
+    "collection": "ceo-company",
+    "level": "team",
+    "day": 2,
+    "synthetic": true
+  },
+  {
+    "id": "rf-email-003",
+    "from": "ishan.veras@refoldly.example",
+    "to": [
+      "noor.haddad@refoldly.example",
+      "anneke.visser@refoldly.example",
+      "bashir.nouri@refoldly.example"
+    ],
+    "cc": [],
+    "subject": "App 4.2 contents and the phased release",
+    "timestamp": "2026-11-02T11:06:00-05:00",
+    "body": "Three things.\n\n1. 4.2 goes to the stores for review by Friday. Phased release starts Tuesday the 10th. We control the percentage per day and I'd like to be at everyone by the 16th.\n2. 4.0 is still about 5% of visits. 5% is enough that we can't drop its API yet.\n3. Image upload. The retry queue isn't done. If it isn't merged by Thursday it goes out in 4.3. I won't hold the train for it.\n\nNoor owns the go / no-go checklist. If it's not on her list it isn't in the release.\n\nIshan",
+    "thread_id": "rf-mail-thread-003",
+    "owner": "Ishan Veras",
+    "collection": "tech-platform",
+    "level": "team",
+    "day": 2,
+    "synthetic": true
+  },
+  {
+    "id": "rf-email-004",
+    "from": "peter.lindqvist@refoldly.example",
+    "to": [
+      "theo.marlowe@refoldly.example"
+    ],
+    "cc": [
+      "lucia.prieto@refoldly.example"
+    ],
+    "subject": "Inputs for the fee model",
+    "timestamp": "2026-11-02T16:20:00-05:00",
+    "body": "Theo,\n\nTo have a model ready for Wednesday I need the following from your side, in writing please:\n\n1. Final seller and buyer rates. v0.8 uses a 4% buyer fee. I won't model two versions.\n2. Whether the buyer fee is refunded with the order. I've assumed yes.\n3. Whether top sellers get any special rate.\n\nFor reference, October averaged 490 orders a day at an average item price of $38.40. Lucia reconciled both to the ledger.\n\nRegards,\nPeter",
+    "thread_id": "rf-mail-thread-004",
+    "owner": "Peter Lindqvist",
+    "collection": "fin-ops",
+    "level": "team",
+    "day": 2,
+    "synthetic": true
+  },
+  {
+    "id": "rf-email-005",
+    "from": "dalia.okafor@refoldly.example",
+    "to": [
+      "gus.abernathy@refoldly.example",
+      "camille.dufresne@refoldly.example"
+    ],
+    "cc": [],
+    "subject": "seller meetup in Columbus, who's in?",
+    "timestamp": "2026-11-02T17:55:00-05:00",
+    "body": "Gus, Camille,\n\nColumbus is Saturday the 7th, 11 to 3, at the old print shop on Gay Street. We've got 38 RSVPs and Renata (the one who sells the mended Levi's) said she'll do a short talk on photographing denim. She's SO good at this.\n\nNeed: one of you to bring the garment rack, someone to own name tags, and snacks that aren't just pretzels this time.\n\nNo fee talk from us yet please. If somebody asks, \"we'll have news soon\" and leave it.\n\nxo D",
+    "thread_id": "rf-mail-thread-005",
+    "owner": "Dalia Okafor",
+    "collection": "mkt-sellers",
+    "level": "team",
+    "day": 2,
+    "synthetic": true
+  },
+  {
+    "id": "rf-email-006",
+    "from": "rina.castellan@refoldly.example",
+    "to": [
+      "peter.lindqvist@refoldly.example"
+    ],
+    "cc": [],
+    "subject": "Lease counter",
+    "timestamp": "2026-11-03T08:12:00-05:00",
+    "body": "Landlord came back at the same rent with two free months. I want three and the right to sublet. Don't mention Marrowgate to anyone, if they hear we're touring it we lose the leverage.\n\nR",
+    "thread_id": "rf-mail-thread-006",
+    "owner": "Rina Castellan",
+    "collection": "ceo-off",
+    "level": "off",
+    "day": 3,
+    "synthetic": true
+  },
+  {
+    "id": "rf-email-008",
+    "from": "theo.marlowe@refoldly.example",
+    "to": [
+      "marisol.quan@refoldly.example",
+      "jonah.feld@refoldly.example"
+    ],
+    "cc": [],
+    "subject": "Wording for the survey read-out",
+    "timestamp": "2026-11-04T09:25:00-05:00",
+    "body": "Marisol, Jonah,\n\nThe seller survey came back at 212 responses, which is decent for us. Before we quote it anywhere, please carry the question text with the percentage. \"Would you be open to a lower seller fee?\" isn't a finding, it's a birthday present.\n\nThe one I'd pay attention to is Q6, where most sellers say they set prices by looking at what similar things sold for, and hardly any mention our fee. I don't fully know what that does to us yet. (I'd like it in the appendix, not the headline, until Jonah's had a look.)\n\nT",
+    "thread_id": "rf-mail-thread-008",
+    "owner": "Theo Marlowe",
+    "collection": "prod-research",
+    "level": "team",
+    "day": 4,
+    "synthetic": true
+  },
+  {
+    "id": "rf-email-009",
+    "from": "anneke.visser@refoldly.example",
+    "to": [
+      "ishan.veras@refoldly.example"
+    ],
+    "cc": [
+      "bashir.nouri@refoldly.example"
+    ],
+    "subject": "fee service: where rounding lives",
+    "timestamp": "2026-11-04T13:48:00-05:00",
+    "body": "Ishan,\n\nBashir and I disagree and it's going to bite us if we leave it.\n\nBashir wants the app to compute the buyer fee for display and the server to compute it for the charge. I want the server to compute it once and the app to print whatever string it's handed. With 5% plus a flat amount you'll get one-cent differences on odd prices and then Support gets screenshots.\n\nI'm going with server-only unless you say otherwise by tonight. It costs us one extra call on the cart screen.\n\nA",
+    "thread_id": "rf-mail-thread-009",
+    "owner": "Ishan Veras",
+    "collection": "tech-checkout",
+    "level": "team",
+    "day": 4,
+    "synthetic": true
+  },
+  {
+    "id": "rf-email-010",
+    "from": "ishan.veras@refoldly.example",
+    "to": [
+      "anneke.visser@refoldly.example"
+    ],
+    "cc": [
+      "bashir.nouri@refoldly.example"
+    ],
+    "subject": "Re: fee service: where rounding lives",
+    "timestamp": "2026-11-04T21:17:00-05:00",
+    "body": "Server only. Round half up, to the cent, once, after adding the flat part. Put it in the design doc so we don't have this talk in January.\n\nBashir, your point about the extra call is fair. Cache it for the cart's lifetime.\n\nIshan",
+    "thread_id": "rf-mail-thread-009",
+    "owner": "Ishan Veras",
+    "collection": "tech-checkout",
+    "level": "team",
+    "day": 4,
+    "synthetic": true
+  },
+  {
+    "id": "rf-email-011",
+    "from": "wes.tanaka@refoldly.example",
+    "to": [
+      "jonah.feld@refoldly.example",
+      "theo.marlowe@refoldly.example"
+    ],
+    "cc": [],
+    "subject": "Fee line, third round",
+    "timestamp": "2026-11-05T10:02:00-05:00",
+    "body": "Third round is in the design notes. Short version for people who won't open it:\n\n- Item page: small line under the price. \"+ buyer fee\" with the amount, not a tooltip.\n- Cart: its own row, same weight as shipping.\n- Review: same row, no surprises.\n\nWe tested it on five people in the hallway. Four noticed the fee on the item page and kept going. The one who didn't notice it there was annoyed later. I know five people is five people!\n\nWes",
+    "thread_id": "rf-mail-thread-011",
+    "owner": "Theo Marlowe",
+    "collection": "prod-research",
+    "level": "team",
+    "day": 5,
+    "synthetic": true
+  },
+  {
+    "id": "rf-email-044",
+    "from": "ishan.veras@refoldly.example",
+    "to": [
+      "peter.lindqvist@refoldly.example"
+    ],
+    "cc": [],
+    "subject": "Pentest quote, please hold",
+    "timestamp": "2026-11-05T10:30:00-05:00",
+    "body": "Peter,\n\nTwo quotes attached last week, I'm leaning to Oskarvale. Please don't raise a PO yet. I don't want the vendor name anywhere until the contract's signed, they asked for that.\n\nIshan",
+    "thread_id": "rf-mail-thread-044",
+    "owner": "Ishan Veras",
+    "collection": "tech-off",
+    "level": "off",
+    "day": 5,
+    "synthetic": true
+  },
+  {
+    "id": "rf-email-012",
+    "from": "marisol.quan@refoldly.example",
+    "to": [
+      "theo.marlowe@refoldly.example"
+    ],
+    "cc": [],
+    "subject": "Support staffing for launch week",
+    "timestamp": "2026-11-05T15:37:00-05:00",
+    "body": "Theo,\n\nWe run about 52 tickets a day right now (52 on Tuesday, 53 yesterday) and five of those are fee questions. I can cover double the fee questions without overtime. I can't cover ten times.\n\nSo two asks. Macros approved by Monday, and a person on your side who answers within an hour on the 10th when we don't know. I don't want my team guessing about money.\n\nAlso: Dev starts maternity leave on the 12th. We knew that, I'm just reminding everybody it's the same week.\n\nMarisol",
+    "thread_id": "rf-mail-thread-012",
+    "owner": "Theo Marlowe",
+    "collection": "prod-support",
+    "level": "team",
+    "day": 5,
+    "synthetic": true
+  },
+  {
+    "id": "rf-email-013",
+    "from": "peter.lindqvist@refoldly.example",
+    "to": [
+      "rina.castellan@refoldly.example"
+    ],
+    "cc": [
+      "theo.marlowe@refoldly.example"
+    ],
+    "subject": "Fee model complete",
+    "timestamp": "2026-11-06T08:50:00-05:00",
+    "body": "Rina, Theo,\n\nThe fee model is complete and the workbook is in the Finance folder with a short narrative.\n\nHeadline: at 490 orders a day and an average item of $38.40, revenue per order goes from $5.76 to $7.26. That is $22,050 a month, or 26% more.\n\nPlease note what the model is and isn't. It's a rate change applied to a steady base. Conversion is held flat in every month, and so is the item price. I had no evidence to do otherwise in the time available. If somebody gives me an elasticity I'll put it in.\n\nRegards,\nPeter",
+    "thread_id": "rf-mail-thread-013",
+    "owner": "Peter Lindqvist",
+    "collection": "fin-fee-model",
+    "level": "private",
+    "day": 6,
+    "synthetic": true
+  },
+  {
+    "id": "rf-email-036",
+    "from": "noor.haddad@refoldly.example",
+    "to": [
+      "ishan.veras@refoldly.example"
+    ],
+    "cc": [],
+    "subject": "on-call pay, between us for now",
+    "timestamp": "2026-11-06T09:14:00-05:00",
+    "body": "Ishan,\n\nYou asked what I'd want. A flat amount per on-call week and a day back after any night page. I've been calling it the Brindlecove plan because that's where we were when you said you'd look at it. I don't want it raised in front of the team until you know whether Peter will fund it.\n\nNoor",
+    "thread_id": "rf-mail-thread-036",
+    "owner": "Ishan Veras",
+    "collection": "tech-private",
+    "level": "private",
+    "day": 6,
+    "synthetic": true
+  },
+  {
+    "id": "rf-email-014",
+    "from": "dalia.okafor@refoldly.example",
+    "to": [
+      "camille.dufresne@refoldly.example"
+    ],
+    "cc": [],
+    "subject": "Keep More is a go!!",
+    "timestamp": "2026-11-06T11:29:00-05:00",
+    "body": "Camille!\n\nRina signed off on the line. \"Keep More of every sale.\" It's short, sellers get it in one second, and the top-seller panel loved it.\n\nPlan: paid social from the 10th, seller email on the 10th, and the big one, the push to all buyers and sellers, Friday the 13th at noon (yes yes, I know, Friday the 13th). Budget is $18,000 through the end of the month.\n\nCan you get the push built in both sizes by Tuesday? And please no asterisks on the creative. If we need an asterisk we've got the wrong line.\n\nD",
+    "thread_id": "rf-mail-thread-014",
+    "owner": "Dalia Okafor",
+    "collection": "mkt-campaign",
+    "level": "private",
+    "day": 6,
+    "synthetic": true
+  },
+  {
+    "id": "rf-email-015",
+    "from": "camille.dufresne@refoldly.example",
+    "to": [
+      "dalia.okafor@refoldly.example"
+    ],
+    "cc": [],
+    "subject": "Re: Keep More is a go!!",
+    "timestamp": "2026-11-06T16:44:00-05:00",
+    "body": "Push is built, both sizes. One worry and then I'll stop.\n\nThe push goes to buyers too. For a buyer, \"lower fees\" isn't what happens on the 13th, they get a new fee. I'd cut buyers from the send or write them a different line. Segmenting it is twenty minutes of work.\n\nYour call, I'm just the one who reads the replies.\n\nCamille",
+    "thread_id": "rf-mail-thread-014",
+    "owner": "Dalia Okafor",
+    "collection": "mkt-campaign",
+    "level": "private",
+    "day": 6,
+    "synthetic": true
+  },
+  {
+    "id": "rf-email-047",
+    "from": "peter.lindqvist@refoldly.example",
+    "to": [
+      "dalia.okafor@refoldly.example"
+    ],
+    "cc": [],
+    "subject": "Audit fees",
+    "timestamp": "2026-11-07T09:22:00-05:00",
+    "body": "Dalia,\n\nSince your team will see the invoice: the Fenwardine engagement is up 8% this year. I'm disputing it. Please don't approve it if it lands in your queue by mistake, as happened in March.\n\nRegards,\nPeter",
+    "thread_id": "rf-mail-thread-047",
+    "owner": "Peter Lindqvist",
+    "collection": "fin-off",
+    "level": "off",
+    "day": 7,
+    "synthetic": true
+  },
+  {
+    "id": "rf-email-016",
+    "from": "bashir.nouri@refoldly.example",
+    "to": [
+      "noor.haddad@refoldly.example"
+    ],
+    "cc": [
+      "anneke.visser@refoldly.example"
+    ],
+    "subject": "image uploads failing since about 9 this morning",
+    "timestamp": "2026-11-07T13:20:00-05:00",
+    "body": "Noor, storage started refusing large uploads around 9. Expired signing cert on the old bucket. I've pointed new uploads at the second region, errors are dropping now. It isn't related to 4.2 or fees.\n\nWill write it up Monday. I was at my kid's swim meet for the first forty minutes, so thank Anneke for noticing.\n\nBashir",
+    "thread_id": "rf-mail-thread-016",
+    "owner": "Ishan Veras",
+    "collection": "tech-platform",
+    "level": "team",
+    "day": 7,
+    "synthetic": true
+  },
+  {
+    "id": "rf-email-043",
+    "from": "theo.marlowe@refoldly.example",
+    "to": [
+      "jonah.feld@refoldly.example"
+    ],
+    "cc": [],
+    "subject": "your growth plan",
+    "timestamp": "2026-11-08T15:48:00-05:00",
+    "body": "Jonah,\n\nPutting in writing what we said on Thursday. I'm going to put you up for group PM in the January cycle. I'd want you to own one thing end to end between now and then (call it Project Wrenfield so it stays between us), and I'd rather it's something outside fees, so nobody can say you inherited it.\n\nRead it, sit with it, tell me by the 30th. No wrong answer (well, one, but you won't give it).\n\nTheo",
+    "thread_id": "rf-mail-thread-043",
+    "owner": "Theo Marlowe",
+    "collection": "prod-private",
+    "level": "private",
+    "day": 8,
+    "synthetic": true
+  },
+  {
+    "id": "rf-email-017",
+    "from": "rina.castellan@refoldly.example",
+    "to": [
+      "rina.castellan@refoldly.example"
+    ],
+    "cc": [],
+    "subject": "notes to self, offsite",
+    "timestamp": "2026-11-08T20:15:00-05:00",
+    "body": "Offsite. Not the lake house again. Ask Tamsin at Quillhaven about January, 12 people, two nights.\n\nTalk to Ishan about coaching before the new year. He'll say no the first time.\n\nDraft the December letter by the 14th.",
+    "thread_id": "rf-mail-thread-017",
+    "owner": "Rina Castellan",
+    "collection": "ceo-private",
+    "level": "private",
+    "day": 8,
+    "synthetic": true
+  },
+  {
+    "id": "rf-email-007",
+    "from": "peter.lindqvist@refoldly.example",
+    "to": [
+      "theo.marlowe@refoldly.example",
+      "ishan.veras@refoldly.example",
+      "dalia.okafor@refoldly.example",
+      "rina.castellan@refoldly.example"
+    ],
+    "cc": [
+      "lucia.prieto@refoldly.example",
+      "jonah.feld@refoldly.example",
+      "marisol.quan@refoldly.example"
+    ],
+    "subject": "Metric definitions for launch week",
+    "timestamp": "2026-11-09T09:20:00-05:00",
+    "body": "All,\n\nDashboards and definitions sit with Lucia and me, so before tomorrow, here is what each number means. Please use these words and no others.\n\n- Checkout start: one row in checkout_sessions. Opening a cart twice is two starts.\n- Checkout completion: completed starts over all starts, by the day the checkout began.\n- Item price: what the buyer agreed to pay, not the list price. Shipping is never in it.\n- Seller payout per order: item price less the seller fee, sale payouts only, by the day of the order. Refunds don't change it.\n- Fee revenue: buyer fee plus seller fee, before refunds.\n- Refunds: by the day the money went back, which is not the day of the order.\n- Baseline: the mean of the seven daily values for November 3 to 9. It's frozen tonight and I won't re-open it.\n\nOne alert, on checkout completion only. It turns on at 15% below baseline and off after two days running within 10%. Payout per order is shown next to it and doesn't trigger anything. Dalia asked for an alert on rating too. With about thirty ratings a day I'd be paging people about noise.\n\nIf your own sheet disagrees with the dashboard, send me the sheet. Don't average the two.\n\nRegards,\nPeter",
+    "thread_id": "rf-mail-thread-007",
+    "owner": "Peter Lindqvist",
+    "collection": "fin-data",
+    "level": "team",
+    "day": 9,
+    "synthetic": true
+  },
+  {
+    "id": "rf-email-018",
+    "from": "theo.marlowe@refoldly.example",
+    "to": [
+      "ishan.veras@refoldly.example",
+      "dalia.okafor@refoldly.example",
+      "peter.lindqvist@refoldly.example",
+      "marisol.quan@refoldly.example",
+      "rina.castellan@refoldly.example"
+    ],
+    "cc": [],
+    "subject": "Split Fees go / no-go: we're go",
+    "timestamp": "2026-11-09T18:05:00-05:00",
+    "body": "All,\n\nWe're go for tomorrow, Tuesday Nov 10. Switch flips at 12:01 am Eastern, fee policy 2, all buyers.\n\nFinal rates (v1.3, please delete older copies): seller 10%, buyer 5% plus $1.50. I still see the old 4% in the GTM tracker, Dalia, row 14.\n\nOur baseline week is clean: checkout completion was 62.1% yesterday and it's been within a point of that all week, and nothing strange in tickets apart from Saturday's uploads. If we see something odd I'd like us to look at three full days before anybody touches anything. Launches are noisy.\n\nThank you. Truly. This was nine days of real work.\n\nTheo",
+    "thread_id": "rf-mail-thread-018",
+    "owner": "Theo Marlowe",
+    "collection": "prod-split-fees",
+    "level": "team",
+    "day": 9,
+    "synthetic": true
+  },
+  {
+    "id": "rf-email-019",
+    "from": "noor.haddad@refoldly.example",
+    "to": [
+      "ishan.veras@refoldly.example",
+      "anneke.visser@refoldly.example",
+      "bashir.nouri@refoldly.example"
+    ],
+    "cc": [],
+    "subject": "4.2 phased release: day 1",
+    "timestamp": "2026-11-10T08:15:00-05:00",
+    "body": "4.2 is live at a small slice on both stores as of 6:10 am. Crash-free sessions look normal so far. Next steps if nothing burns: bigger slices Wednesday the 11th and Thursday the 12th, then the wide one on Friday the 13th.\n\nI'm not a fan of a wide release on a Friday. Writing that down so I can point at it.\n\nNoor",
+    "thread_id": "rf-mail-thread-019",
+    "owner": "Ishan Veras",
+    "collection": "tech-platform",
+    "level": "team",
+    "day": 10,
+    "synthetic": true
+  },
+  {
+    "id": "rf-email-020",
+    "from": "gus.abernathy@refoldly.example",
+    "to": [
+      "dalia.okafor@refoldly.example"
+    ],
+    "cc": [],
+    "subject": "first seller reactions",
+    "timestamp": "2026-11-10T14:50:00-05:00",
+    "body": "Calling it: happy. I've got the group chat open and it's mostly clapping hands. Renata says she'll list the three jackets she's been sitting on.\n\nTwo people asked if there's a catch. I said sellers pay 10% instead of 15% and buyers pay a small fee now. One wrote back \"ok so who eats that.\" I didn't have a great answer.\n\nGus",
+    "thread_id": "rf-mail-thread-020",
+    "owner": "Dalia Okafor",
+    "collection": "mkt-sellers",
+    "level": "team",
+    "day": 10,
+    "synthetic": true
+  },
+  {
+    "id": "rf-email-021",
+    "from": "lucia.prieto@refoldly.example",
+    "to": [
+      "peter.lindqvist@refoldly.example"
+    ],
+    "cc": [],
+    "subject": "day one numbers",
+    "timestamp": "2026-11-11T10:20:00-05:00",
+    "body": "Peter, yesterday, full day, from the orders table: 475 orders, fee revenue $3,243, which is $6.83 an order. Baseline week was $2,872 a day and $5.75 an order. Checkout completion was 59.8% against a baseline of 62.0%, so a bit lower, nothing I'd call a signal after one day.\n\nAverage item price came in at $35.52 versus $38.35. It's one day. I'm only telling you because you always ask.\n\nL",
+    "thread_id": "rf-mail-thread-021",
+    "owner": "Peter Lindqvist",
+    "collection": "fin-data",
+    "level": "team",
+    "day": 11,
+    "synthetic": true
+  },
+  {
+    "id": "rf-email-022",
+    "from": "lucia.prieto@refoldly.example",
+    "to": [
+      "peter.lindqvist@refoldly.example"
+    ],
+    "cc": [
+      "noor.haddad@refoldly.example",
+      "jonah.feld@refoldly.example"
+    ],
+    "subject": "Data check, Nov 1 to 11",
+    "timestamp": "2026-11-12T08:40:00-05:00",
+    "body": "Morning. The check you asked for, first eleven days. 8,909 checkout starts, 5,457 orders.\n\nPassed:\n- every order has exactly one checkout and one sale payout, none missing, none doubled\n- no item sold twice\n- fee math re-done from the policy table, matches to the cent\n- checkout and payout totals match the raw rows\n\nNot wrong, but will fool you:\n- refunds read as nothing on the 1st and 2nd. October orders aren't in this set, so their refunds aren't either. Don't use those two days as a refund baseline.\n- the warehouse job at 11 am runs a few minutes late. Anything pulled between 11:00 and 11:20 is short.\n- ratings are about thirty a day. A single bad evening moves the average by a tenth or two. Read it weekly.\n\nFixed: Jonah's sheet was counting cart reopens once. His starts were low, so his completion was about a point too high. He knows.\n\nItem price is still under. I've put it in the channel.\n\nL",
+    "thread_id": "rf-mail-thread-022",
+    "owner": "Peter Lindqvist",
+    "collection": "fin-data",
+    "level": "team",
+    "day": 12,
+    "synthetic": true
+  },
+  {
+    "id": "rf-email-023",
+    "from": "marisol.quan@refoldly.example",
+    "to": [
+      "jonah.feld@refoldly.example"
+    ],
+    "cc": [
+      "theo.marlowe@refoldly.example"
+    ],
+    "subject": "ticket read, first two days",
+    "timestamp": "2026-11-12T09:41:00-05:00",
+    "body": "Jonah,\n\nFee tickets: 15 Tuesday, 18 Wednesday. We were at 5 a day before. So up, and inside what I said we could cover. Payout questions: 6 and 8.\n\nMost of the fee ones are buyers asking \"what is this charge.\" A few are angry. Nothing new in there, they just don't like it, which is sort of what you'd expect? The macro works for maybe two thirds of them. Two people replied to it with one rude word each, so there's that.\n\nMarisol",
+    "thread_id": "rf-mail-thread-023",
+    "owner": "Theo Marlowe",
+    "collection": "prod-support",
+    "level": "team",
+    "day": 12,
+    "synthetic": true
+  },
+  {
+    "id": "rf-email-024",
+    "from": "dalia.okafor@refoldly.example",
+    "to": [
+      "rina.castellan@refoldly.example",
+      "theo.marlowe@refoldly.example"
+    ],
+    "cc": [],
+    "subject": "Friday is going to be fun",
+    "timestamp": "2026-11-12T17:12:00-05:00",
+    "body": "Rina, Theo,\n\nKeep More is doing what we wanted. Seller email had our best open rate this quarter and the paid posts are getting shared by actual sellers, not just their moms.\n\nThe noon push tomorrow goes to everyone. We talked about splitting buyers out and I decided against it, one message, one day, keep it simple. So expect a bump in traffic on Friday the 13th.\n\nD",
+    "thread_id": "rf-mail-thread-024",
+    "owner": "Dalia Okafor",
+    "collection": "mkt-campaign",
+    "level": "private",
+    "day": 12,
+    "synthetic": true
+  },
+  {
+    "id": "rf-email-025",
+    "from": "anneke.visser@refoldly.example",
+    "to": [
+      "ishan.veras@refoldly.example"
+    ],
+    "cc": [],
+    "subject": "RFD-2231, I think we need to talk about it",
+    "timestamp": "2026-11-13T14:26:00-05:00",
+    "body": "Ishan,\n\nI know we deferred RFD-2231 knowingly. Reminder of what it is: in 4.2 the new checkout only asks the fee service for a quote on the last screen, so the buyer fee shows up when you're about to pay and not before. 4.1 goes through the old cart page and shows it earlier.\n\nWide release went out this morning. If checkout looks bad today this is the first place I'd look. The fix is two days plus store review. I don't have proof yet, I'm just not comfortable being the only one thinking it.\n\nA",
+    "thread_id": "rf-mail-thread-025",
+    "owner": "Ishan Veras",
+    "collection": "tech-release-gap",
+    "level": "private",
+    "day": 13,
+    "synthetic": true
+  },
+  {
+    "id": "rf-email-026",
+    "from": "peter.lindqvist@refoldly.example",
+    "to": [
+      "theo.marlowe@refoldly.example"
+    ],
+    "cc": [],
+    "subject": "Seller payout per order today",
+    "timestamp": "2026-11-13T16:38:00-05:00",
+    "body": "Theo,\n\nI don't want to alarm anyone on partial data. As of 4 pm Lucia has seller payout per order clearly under the baseline week, and the baseline was $32.60. We lowered the seller fee by a third. Payout should be up, not down.\n\nI can't explain it from my side. Fee revenue per order is still slightly above Classic. Could you tell me what you're seeing in the funnel?\n\nRegards,\nPeter",
+    "thread_id": "rf-mail-thread-026",
+    "owner": "Peter Lindqvist",
+    "collection": "fin-ops",
+    "level": "team",
+    "day": 13,
+    "synthetic": true
+  },
+  {
+    "id": "rf-email-027",
+    "from": "rina.castellan@refoldly.example",
+    "to": [
+      "theo.marlowe@refoldly.example",
+      "ishan.veras@refoldly.example",
+      "dalia.okafor@refoldly.example",
+      "peter.lindqvist@refoldly.example",
+      "marisol.quan@refoldly.example"
+    ],
+    "cc": [],
+    "subject": "Call at 8:30 tonight",
+    "timestamp": "2026-11-13T17:55:00-05:00",
+    "body": "Checkout is down hard today. 47.3% as of 5 pm against a normal 62%. Sellers are writing to me directly.\n\n8:30, video, 30 minutes. I don't want causes yet. I want to know what we can switch off tonight and who it hurts.\n\nR",
+    "thread_id": "rf-mail-thread-027",
+    "owner": "Rina Castellan",
+    "collection": "ceo-company",
+    "level": "team",
+    "day": 13,
+    "synthetic": true
+  },
+  {
+    "id": "rf-email-028",
+    "from": "ishan.veras@refoldly.example",
+    "to": [
+      "rina.castellan@refoldly.example",
+      "theo.marlowe@refoldly.example",
+      "dalia.okafor@refoldly.example",
+      "peter.lindqvist@refoldly.example",
+      "marisol.quan@refoldly.example"
+    ],
+    "cc": [],
+    "subject": "Half pause starts at midnight",
+    "timestamp": "2026-11-13T22:10:00-05:00",
+    "body": "What was decided on the 8:30 call:\n\n1. At 12:00 am Saturday Nov 14, buyers in group B go back to Classic fees. Group A stays on Split Fees. The split is random and was fixed before tonight, so the two groups can be compared.\n2. Nothing else changes. No app release over the weekend.\n3. Bashir is on call. Escalate to me, not to him, if you want an opinion.\n\nI have a theory. So does everyone. The half pause will tell us more than we can by talking.\n\nIshan",
+    "thread_id": "rf-mail-thread-028",
+    "owner": "Ishan Veras",
+    "collection": "tech-incident",
+    "level": "team",
+    "day": 13,
+    "synthetic": true
+  },
+  {
+    "id": "rf-email-029",
+    "from": "lucia.prieto@refoldly.example",
+    "to": [
+      "peter.lindqvist@refoldly.example",
+      "theo.marlowe@refoldly.example",
+      "ishan.veras@refoldly.example"
+    ],
+    "cc": [],
+    "subject": "Friday, full day",
+    "timestamp": "2026-11-14T09:15:00-05:00",
+    "body": "Full day numbers for the 13th, from the tables, not the dashboard:\n\n- checkout completion 48.1% (baseline 62.0%), down 22.4%\n- seller payout per order $26.27 (baseline $32.60), down 19.4%\n- average item price $29.19 (baseline $38.35)\n- 886 checkout starts, 426 orders\n\nThe thing I'd stare at is app version. On 4.2, 43.6% of checkouts finished. On 4.1 it was 60.5%. And 4.2 was 73.7% of starts on Friday, up from 33.5% on Thursday.\n\nOne data note. I re-ran these from the raw rows because the dashboard was stale till 8. If you've got a number from Friday night, throw it out.\n\nL",
+    "thread_id": "rf-mail-thread-029",
+    "owner": "Peter Lindqvist",
+    "collection": "fin-data",
+    "level": "team",
+    "day": 14,
+    "synthetic": true
+  },
+  {
+    "id": "rf-email-030",
+    "from": "anneke.visser@refoldly.example",
+    "to": [
+      "ishan.veras@refoldly.example",
+      "jonah.feld@refoldly.example"
+    ],
+    "cc": [
+      "wes.tanaka@refoldly.example"
+    ],
+    "subject": "where people are leaving",
+    "timestamp": "2026-11-14T12:40:00-05:00",
+    "body": "On Friday 368 checkouts on 4.2 didn't finish. 285 of them quit on the payment step, so 77%. In the baseline week payment was 34% of the people who left.\n\nThat's the screen where the fee first appears in 4.2. I'd call that close to proof. RFD-2231 is the ticket we moved to 4.3 on the 6th. I agreed to move it, so this isn't me pointing at anybody.\n\nWes, your drawings had it on the item page. We didn't build what you drew.\n\nA",
+    "thread_id": "rf-mail-thread-030",
+    "owner": "Ishan Veras",
+    "collection": "tech-incident",
+    "level": "team",
+    "day": 14,
+    "synthetic": true
+  },
+  {
+    "id": "rf-email-031",
+    "from": "gus.abernathy@refoldly.example",
+    "to": [
+      "dalia.okafor@refoldly.example",
+      "marisol.quan@refoldly.example"
+    ],
+    "cc": [],
+    "subject": "sellers pulling listings",
+    "timestamp": "2026-11-15T11:33:00-05:00",
+    "body": "It's not talk anymore. 88 listings pulled on Friday and 143 yesterday. A normal day is 11. They're the good ones too, coats, bags.\n\nRenata called me. Not angry, more sort of tired. She said every offer she's had since Friday came in five or six dollars low, \"and then you send me a message saying keep more.\" I told her I'd pass it on. I'm passing it on.\n\nGus",
+    "thread_id": "rf-mail-thread-031",
+    "owner": "Dalia Okafor",
+    "collection": "mkt-sellers",
+    "level": "team",
+    "day": 15,
+    "synthetic": true
+  },
+  {
+    "id": "rf-email-032",
+    "from": "dalia.okafor@refoldly.example",
+    "to": [
+      "camille.dufresne@refoldly.example",
+      "gus.abernathy@refoldly.example"
+    ],
+    "cc": [
+      "rina.castellan@refoldly.example"
+    ],
+    "subject": "Keep More is off",
+    "timestamp": "2026-11-15T18:20:00-05:00",
+    "body": "Paused all of it at 6 tonight. Paid, the email series, the in-app card. I should've done it on Saturday.\n\nCamille raised segmenting buyers out of the push and I said no. That's on me, she was right, and I'd like that written down somewhere that isn't only my head.\n\nWe'll have spent about $9,400 of the $18,000. Nothing new goes out until we know what's true.\n\nD",
+    "thread_id": "rf-mail-thread-032",
+    "owner": "Dalia Okafor",
+    "collection": "mkt-launch",
+    "level": "team",
+    "day": 15,
+    "synthetic": true
+  },
+  {
+    "id": "rf-email-033",
+    "from": "peter.lindqvist@refoldly.example",
+    "to": [
+      "rina.castellan@refoldly.example",
+      "theo.marlowe@refoldly.example"
+    ],
+    "cc": [
+      "lucia.prieto@refoldly.example"
+    ],
+    "subject": "The flat conversion assumption",
+    "timestamp": "2026-11-16T10:08:00-05:00",
+    "body": "Rina, Theo,\n\nI'll say this plainly. My model held conversion flat and the item price flat, and both moved. The revenue lift I showed you on November 6 doesn't exist.\n\nBreak-even, done the way I should've done it then: at $7.26 an order against $5.76, orders could fall 20.7% before we were worse off, if the item price held. It didn't hold. Friday's actual fee revenue was $2,504 against a baseline of $2,872 a day, from 426 orders. Per order we took $5.88, not $7.26.\n\nI'd like the model marked as superseded so nobody reuses it.\n\nRegards,\nPeter",
+    "thread_id": "rf-mail-thread-033",
+    "owner": "Peter Lindqvist",
+    "collection": "fin-recovery",
+    "level": "team",
+    "day": 16,
+    "synthetic": true
+  },
+  {
+    "id": "rf-email-034",
+    "from": "theo.marlowe@refoldly.example",
+    "to": [
+      "rina.castellan@refoldly.example",
+      "ishan.veras@refoldly.example",
+      "dalia.okafor@refoldly.example",
+      "peter.lindqvist@refoldly.example"
+    ],
+    "cc": [],
+    "subject": "What the PRD got wrong",
+    "timestamp": "2026-11-16T21:26:00-05:00",
+    "body": "All,\n\nI owe you this one. The PRD leaned on pass-through: we cut the seller fee, sellers trim their asking prices, the buyer ends up paying about what they paid before. I wrote that 60% of active listings would come down in the first two weeks.\n\nAs of last night it's 3.6% of listings that were live at launch. Sellers didn't reprice because (and Marisol's survey told us this, Q6, I put it in the appendix) they price off what similar things sold for. They don't think about our fee.\n\nSo the buyer fee landed on top. Buyers saw it late, left, or knocked it off their offer. I'd like to talk through it tomorrow, not defend it.\n\nTheo",
+    "thread_id": "rf-mail-thread-034",
+    "owner": "Theo Marlowe",
+    "collection": "prod-split-fees",
+    "level": "team",
+    "day": 16,
+    "synthetic": true
+  },
+  {
+    "id": "rf-email-035",
+    "from": "lucia.prieto@refoldly.example",
+    "to": [
+      "peter.lindqvist@refoldly.example",
+      "ishan.veras@refoldly.example",
+      "theo.marlowe@refoldly.example",
+      "rina.castellan@refoldly.example"
+    ],
+    "cc": [
+      "anneke.visser@refoldly.example"
+    ],
+    "subject": "Half pause: readout, Nov 14 to 16",
+    "timestamp": "2026-11-17T10:05:00-05:00",
+    "body": "Three full days. I'll read it, then I'll say what I don't trust.\n\nCheckout completion: paused group (B, Classic) 55.3%, live group (A, Split Fees) 46.3%. Payout per order: B $27.11, A $25.52. Baseline 62.0% and $32.60.\n\nWhat I checked:\n- groups were set on the user record before any of this and they're half and half\n- every checkout in those days carries the right policy for its group\n- app versions are spread evenly, so it isn't a 4.2 effect wearing a different hat\n\nWhat it says: the fee, as shipped, costs us about nine points of completion.\n\nWhat it doesn't say:\n- why B is still under baseline. Listings left for everybody and people remember. I can't separate those.\n- anything about payout alone. Both groups shop the same listings, so A's effect on sellers leaks into B. B isn't a clean control for payout, and I'd ask you not to quote the payout gap as \"the cost of the fee.\"\n\nNext read is Wednesday the 18th, at the end of the day.\n\nL",
+    "thread_id": "rf-mail-thread-035",
+    "owner": "Peter Lindqvist",
+    "collection": "fin-data",
+    "level": "team",
+    "day": 17,
+    "synthetic": true
+  },
+  {
+    "id": "rf-email-037",
+    "from": "marisol.quan@refoldly.example",
+    "to": [
+      "theo.marlowe@refoldly.example",
+      "rina.castellan@refoldly.example"
+    ],
+    "cc": [],
+    "subject": "backlog, honestly",
+    "timestamp": "2026-11-17T16:02:00-05:00",
+    "body": "Theo, Rina,\n\n302 fee tickets from Friday through Monday. At midnight last night 73 of the fee tickets were still open. Two of my people worked both weekend days.\n\nThe macro says the fee is \"shown before you check out.\" It isn't, on 4.2. We've been telling customers something untrue since the 10th because the FAQ said so. I pulled the macro this morning without waiting for approval. I'd do it again.\n\nWhat I need is a decision date. \"Soon\" is what's burning people out.\n\nMarisol",
+    "thread_id": "rf-mail-thread-037",
+    "owner": "Theo Marlowe",
+    "collection": "prod-support",
+    "level": "team",
+    "day": 17,
+    "synthetic": true
+  },
+  {
+    "id": "rf-email-038",
+    "from": "rina.castellan@refoldly.example",
+    "to": [
+      "peter.lindqvist@refoldly.example",
+      "theo.marlowe@refoldly.example"
+    ],
+    "cc": [],
+    "subject": "After the board call",
+    "timestamp": "2026-11-18T20:40:00-05:00",
+    "body": "Told Halvorsen everything, including that the 10th was my date. I promised it in October before anyone here had costed it, and I didn't tell you why it couldn't move. You should've been able to push back on the reason, and I never gave you one.\n\nShe took it fine. She asked whether we'd rather be late or wrong. I said I'd picked wrong.\n\nDecision on full rollback tomorrow. Come with numbers.\n\nR",
+    "thread_id": "rf-mail-thread-038",
+    "owner": "Rina Castellan",
+    "collection": "ceo-company",
+    "level": "team",
+    "day": 18,
+    "synthetic": true
+  },
+  {
+    "id": "rf-email-039",
+    "from": "peter.lindqvist@refoldly.example",
+    "to": [
+      "rina.castellan@refoldly.example",
+      "theo.marlowe@refoldly.example",
+      "ishan.veras@refoldly.example",
+      "dalia.okafor@refoldly.example"
+    ],
+    "cc": [],
+    "subject": "Rebate options",
+    "timestamp": "2026-11-19T11:40:00-05:00",
+    "body": "All,\n\nFor this afternoon. Split Fees orders through last night only, refunded orders excluded where the refund is already booked.\n\nOption A: $2.00 flat per Split Fees order.\nOption B: $3.00 flat per Split Fees order.\nOption C: make every seller whole against their own October average. Fairest, and we can't compute it cleanly. Around a third of these sellers had no October sales.\n\nI recommend B. It's simple to explain, it costs less than the extra buyer fee we took, and Lucia can run it on the 20th as a single batch.\n\nRegards,\nPeter",
+    "thread_id": "rf-mail-thread-039",
+    "owner": "Peter Lindqvist",
+    "collection": "fin-recovery",
+    "level": "team",
+    "day": 19,
+    "synthetic": true
+  },
+  {
+    "id": "rf-email-040",
+    "from": "rina.castellan@refoldly.example",
+    "to": [
+      "all-staff@refoldly.example"
+    ],
+    "cc": [],
+    "subject": "Split Fees is rolled back",
+    "timestamp": "2026-11-20T09:00:00-05:00",
+    "body": "Everyone,\n\nAs of midnight we're back on Classic fees for all buyers. Sellers pay 15%, buyers pay nothing on top.\n\nEvery seller who sold under Split Fees gets $3.00 per sale, paid by us. It runs this afternoon.\n\nWe launched on a date I set, with a fee people saw too late, on a guess about prices that nobody had checked. Four teams each had a piece of this and no one had all of it. That's the part I want to fix, and it isn't any one person.\n\nBe kind to Support this week.\n\nRina",
+    "thread_id": "rf-mail-thread-040",
+    "owner": "Rina Castellan",
+    "collection": "ceo-company",
+    "level": "team",
+    "day": 20,
+    "synthetic": true
+  },
+  {
+    "id": "rf-email-041",
+    "from": "lucia.prieto@refoldly.example",
+    "to": [
+      "peter.lindqvist@refoldly.example",
+      "marisol.quan@refoldly.example"
+    ],
+    "cc": [],
+    "subject": "rebate batch done",
+    "timestamp": "2026-11-20T17:05:00-05:00",
+    "body": "Batch ran at 3:30. 2,692 rebate rows, $8,076 total, money leaves on Tuesday the 24th.\n\nExcluded: Split Fees orders that had been refunded before the batch. Total Split Fees orders were 2,840, which brought in $17,588 of fees, $8,703 of that from buyers.\n\nMarisol, payout questions will spike today because the rebate shows up as a separate line. It's not a duplicate.\n\nL",
+    "thread_id": "rf-mail-thread-041",
+    "owner": "Peter Lindqvist",
+    "collection": "fin-recovery",
+    "level": "team",
+    "day": 20,
+    "synthetic": true
+  },
+  {
+    "id": "rf-email-042",
+    "from": "gus.abernathy@refoldly.example",
+    "to": [
+      "dalia.okafor@refoldly.example"
+    ],
+    "cc": [],
+    "subject": "holiday market table",
+    "timestamp": "2026-11-21T13:15:00-05:00",
+    "body": "We got a corner table at the Strip District holiday market on the 28th. Eight sellers want in, I can fit five. I'm going to draw names instead of picking favorites, unless you object.\n\nSmall thing: three of the eight are people who pulled listings last week. They want to come anyway.\n\nGus",
+    "thread_id": "rf-mail-thread-042",
+    "owner": "Dalia Okafor",
+    "collection": "mkt-sellers",
+    "level": "team",
+    "day": 21,
+    "synthetic": true
+  },
+  {
+    "id": "rf-email-045",
+    "from": "dalia.okafor@refoldly.example",
+    "to": [
+      "theo.marlowe@refoldly.example",
+      "rina.castellan@refoldly.example",
+      "marisol.quan@refoldly.example"
+    ],
+    "cc": [],
+    "subject": "how we talk about the next one",
+    "timestamp": "2026-11-23T16:55:00-05:00",
+    "body": "I talked to nine sellers since Friday. Not a survey, just calls.\n\nWhat they want, in their words: tell us before, not on the day. Show the number. Don't sell it to us as a gift. Six of the nine said the rebate mattered less than the fact that it came without them asking.\n\nRatings aren't back. We were 4.5 before launch and 4.4 yesterday, but daily ratings jump around a lot with so few of them, so please don't put yesterday's in a deck.\n\nD",
+    "thread_id": "rf-mail-thread-045",
+    "owner": "Dalia Okafor",
+    "collection": "mkt-sellers",
+    "level": "team",
+    "day": 23,
+    "synthetic": true
+  },
+  {
+    "id": "rf-email-046",
+    "from": "noor.haddad@refoldly.example",
+    "to": [
+      "ishan.veras@refoldly.example",
+      "jonah.feld@refoldly.example"
+    ],
+    "cc": [],
+    "subject": "4.3 contents",
+    "timestamp": "2026-11-24T11:18:00-05:00",
+    "body": "4.3 has the RFD-2231 fix (quote on item page and cart, server-computed), the upload retry queue that missed 4.2, and nothing else. I've asked for nothing else three times and I'm asking again.\n\nThe fee line renders only when the policy has a buyer fee, so under Classic nobody sees anything. Testing against policies 1, 2 and 5.\n\nNoor",
+    "thread_id": "rf-mail-thread-046",
+    "owner": "Ishan Veras",
+    "collection": "tech-platform",
+    "level": "team",
+    "day": 24,
+    "synthetic": true
+  },
+  {
+    "id": "rf-email-048",
+    "from": "jonah.feld@refoldly.example",
+    "to": [
+      "theo.marlowe@refoldly.example",
+      "ishan.veras@refoldly.example",
+      "peter.lindqvist@refoldly.example",
+      "dalia.okafor@refoldly.example",
+      "marisol.quan@refoldly.example"
+    ],
+    "cc": [],
+    "subject": "where the numbers are, three weeks on",
+    "timestamp": "2026-11-27T10:10:00-05:00",
+    "body": "Hi all, quiet day so here's a straight read through yesterday (Thanksgiving, so thin).\n\nCheckout completion 59.9%, baseline 62.0%. The alert has been off since Monday. Seller payout per order $30.92 against $32.60, slower to come back because the pricier listings left and they're trickling in. Delistings are at 11 a day, which is normal.\n\nI'd say Product is recovered, Finance nearly, Marketing not yet. Ratings take as long as they take.\n\nJonah",
+    "thread_id": "rf-mail-thread-048",
+    "owner": "Theo Marlowe",
+    "collection": "prod-fees-retro",
+    "level": "team",
+    "day": 27,
+    "synthetic": true
+  },
+  {
+    "id": "rf-email-049",
+    "from": "theo.marlowe@refoldly.example",
+    "to": [
+      "rina.castellan@refoldly.example",
+      "ishan.veras@refoldly.example",
+      "dalia.okafor@refoldly.example",
+      "peter.lindqvist@refoldly.example",
+      "marisol.quan@refoldly.example",
+      "jonah.feld@refoldly.example"
+    ],
+    "cc": [],
+    "subject": "Fees 2.0: starting today",
+    "timestamp": "2026-11-30T08:45:00-05:00",
+    "body": "Morning everyone,\n\nWe're starting again, properly. The draft is in the folder and it's deliberately thin. The open question is the same as it was a month ago: can we lower what sellers pay without hurting them?\n\nWhat I'm bringing from last time is our own retro, the rollback notes and Lucia's tables. What I'm missing is anything from outside. Did anyone look at how this went for other marketplaces before we launched? I asked in the kickoff invite too. If there's a doc, I'd love it.\n\nThere's no launch date. Rina's words.\n\nTheo",
+    "thread_id": "rf-mail-thread-049",
+    "owner": "Theo Marlowe",
+    "collection": "prod-fees2",
+    "level": "team",
+    "day": 30,
+    "synthetic": true
+  },
+  {
+    "id": "rf-email-050",
+    "from": "rina.castellan@refoldly.example",
+    "to": [
+      "theo.marlowe@refoldly.example"
+    ],
+    "cc": [],
+    "subject": "Re: Fees 2.0: starting today",
+    "timestamp": "2026-11-30T18:30:00-05:00",
+    "body": "Good. One rule from me: before any number goes in the PRD, somebody other than its author writes down what would make it wrong.\n\nAnd ask Dalia directly. Her team reads everything and tells you half.\n\nR",
+    "thread_id": "rf-mail-thread-049",
+    "owner": "Theo Marlowe",
+    "collection": "prod-fees2",
+    "level": "team",
+    "day": 30,
+    "synthetic": true
+  }
+]

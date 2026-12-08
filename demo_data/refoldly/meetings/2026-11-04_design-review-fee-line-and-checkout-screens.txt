@@ -1,0 +1,55 @@
+Meeting: Design review: fee line and checkout screens
+Date: Wednesday, November 4, 2026
+Time: 16:00 to 16:40 Eastern
+Attendees: Wes Tanaka (Product Designer), Jonah Feld (Senior PM, Checkout), Anneke Visser (Staff Engineer, Mobile)
+Recording owner: Theo Marlowe
+Item: rf-mtg-04
+Notice: Synthetic. Refoldly is a fictional company. Auto transcript, lightly cleaned.
+
+Wes: I've got three screens, I'll go fast. Item page, cart, review. Can everyone see my, is it sharing?
+Anneke: We see your email.
+Wes: Oh no. Okay. Now?
+Anneke: Now we see the item page. Also congratulations on the bike.
+Wes: Thank you. So. Under the price, small gray line: plus a dollar amount, "buyer fee." Actual dollars. I tried "fees apply" and everybody I showed it to made a face.
+Jonah: Is it the same size as shipping?
+Wes: Smaller than price, same as shipping. I don't want it to look like it's hiding. The whole point of showing it early is that it's boring by the time you pay.
+Anneke: The item page amount has to come from the fee service. So that's a call for every item view.
+Wes: Is that bad?
+Anneke: It's a lot of calls. Most item views don't turn into anything. I could batch them for the feed but not in a week.
+Wes: What if the item page is approximate? "About two forty."
+Anneke: Then Support gets "you said about two forty and charged me two forty-three."
+Jonah: We said no approximations.
+Wes: Okay, okay. Exact or nothing.
+Anneke: Cart I can do. Cart's the natural place. One call per cart.
+Wes: I'd fight for the item page though. In the hallway test, the people who saw it on the item page were fine. The person who didn't was grumpy for the rest of the session, and he's not a grumpy guy. It was Gus.
+Jonah: Gus isn't a real user.
+Wes: Gus buys more from us than anyone in this building.
+Anneke: I'm not against it. I'm telling you what fits. Let me look at what the item page costs, and I'll tell you by Friday's cut.
+Wes: And if it doesn't fit?
+Anneke: Then it's cart and review for now and item page next.
+Wes: Can we not say "next" like it's a real place?
+Jonah: Wes.
+Wes: I'm just saying. Moving on. Review screen. The row says "Buyer fee," a little i, tap it and you get one sentence. "Sellers pay less now, and buyers share the cost." I don't love that sentence.
+Anneke: It sounds like I'm being asked to donate.
+Wes: Right? What about "Covers payment, support and buyer protection."
+Jonah: Legal will want to see "protection."
+Wes: "Covers payment and support."
+Jonah: Fine. Send it to Marisol so the macro says the same thing.
+Wes: One more. Do we show the seller's fee to the buyer anywhere? So they know it went down?
+Jonah: No. It's not their business, and it's one more line on a screen that's got enough of them.
+Anneke: Thank you. Every line you don't draw is a line I don't load.
+Wes: Accessibility. The gray passes contrast in light mode, not in dark. I'll fix dark.
+Anneke: Screen reader order. Price, fee, shipping, total. Please don't put the total before the fee in the tree, we did that with tax once.
+Wes: Good catch, noted. Error state: if the fee service doesn't answer, what do we show?
+Anneke: We block the pay button and say "checking the total." We don't let anybody pay without the line.
+Jonah: For how long?
+Anneke: Two seconds then a retry. I'd rather lose a sale than charge something we didn't show.
+Wes: Can I put that on a poster.
+Jonah: Is there anything here that's different between the old cart and the new checkout in 4.2?
+Anneke: Layout, yes. The new checkout's its own flow. I'll walk you through it when it's on a device, I don't want to describe it badly.
+Jonah: Okay. When's it on a device?
+Anneke: Friday, if the week's kind.
+Wes: It's Wednesday. The week hasn't been kind.
+Jonah: So leaving with: cart and review are in, item page is in if it fits, Anneke says by Friday. No approximations. Wes writes it up in the design notes.
+Wes: With "item page recommended" in bold.
+Jonah: You can have bold.

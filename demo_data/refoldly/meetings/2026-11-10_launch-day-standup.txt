@@ -1,0 +1,54 @@
+Meeting: Launch day standup
+Date: Tuesday, November 10, 2026
+Time: 11:00 to 11:25 Eastern
+Attendees: Theo Marlowe (VP Product), Jonah Feld (Senior PM, Checkout), Marisol Quan (Head of Support), Camille Dufresne (Lifecycle Marketing Manager), Noor Haddad (Release and QA Manager), Bashir Nouri (Backend Engineer, Payments)
+Recording owner: Theo Marlowe
+Item: rf-mtg-10
+Notice: Synthetic. Refoldly is a fictional company. Auto transcript, lightly cleaned.
+
+Theo: Eleven hours in. Quick round. Bashir.
+Bashir: Fee service is boring. No errors, no quote mismatches. Two people tried to pay with a quote older than thirty minutes and got a new one, which is correct.
+Noor: 4.2's out to a sliver. No crash change. Store reviews, I've seen three, all about something else. One man's very upset about the icon.
+Jonah: What's wrong with the icon?
+Noor: It's "smug."
+Theo: Marisol.
+Marisol: 2 fee tickets by eleven. Yesterday all day was 5. So nothing much yet. Mostly "what's this." Two sellers wrote in to say thanks, which I'd like to frame because it's never happened.
+Camille: Seller email went at nine. Opens look good. I've had, like, forty replies, most of them hearts. One asked if buyers know.
+Theo: What'd you say?
+Camille: I said buyers see it in checkout. Which is what the FAQ says.
+Theo: Good. Jonah, the funnel.
+Jonah: It's early. By ten it was too few people to say. I'll say something tomorrow.
+Theo: Give me the bad guess.
+Jonah: A touch lower than a normal Tuesday. One point, maybe two. It's, what, a few hundred people.
+Theo: Okay. Nobody tweaks anything on that.
+Marisol: Can I raise the small orders now that it's live? I have a woman who bought an eight dollar kid's shirt and paid a dollar ninety on top. She's done the division. She sent me the division.
+Theo: I saw. It's a fair complaint.
+Marisol: Is there anything I can offer her?
+Theo: You can refund the fee as a courtesy, up to, let's say ten of those today. Tag them so we can count.
+Marisol: What tag?
+Theo: "Small order."
+Marisol: I'll use fees and charges with a note, I don't have a new tag and nobody's going to make me one by lunch.
+Jonah: I can make you one by Thursday.
+Marisol: By Thursday it'll be a habit. Never mind.
+Bashir: Is anyone else seeing the orders feed lag? It's a few minutes behind for me.
+Noor: It's always behind at eleven. The warehouse job runs.
+Theo: Is the warehouse job a thing that could make the numbers wrong?
+Bashir: Late. Not wrong.
+Theo: Okay. Camille, anything else from your side this week?
+Camille: It's on the Marketing calendar. Dalia's got the details, I'd ask her.
+Theo: I'll ask her. Noor, what's the 4.2 plan?
+Noor: A bit more tomorrow, a bit more Thursday, wide on Friday.
+Theo: Wide on a Friday?
+Noor: I noticed that this morning too. I raised it. Ishan's view is that the store doesn't know what day it is.
+Theo: The store doesn't. We do, though. We'd be three days into a fee change.
+Noor: They're separate things that happen to the same people in the same week.
+Theo: Hm. Can you move wide to Monday?
+Noor: I could. It's Ishan's call, and the old payments library's got an end date.
+Theo: I'll ask him. Put it down as an open question for me.
+Jonah: You've got four of those now.
+Theo: I'm aware, thank you.
+Marisol: Who's on after six tonight from Product?
+Jonah: Me till nine.
+Marisol: Bring snacks.
+Theo: Same time tomorrow. Nice work, honestly. It's a calm launch.
+Noor: Don't say calm.

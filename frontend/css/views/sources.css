@@ -1,0 +1,39 @@
+/* Sources view */
+.sgrid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.4fr); gap: 12px; margin-bottom: 18px; }
+.sgrid > :only-child { grid-column: 1 / -1; }
+.sgrid h2 { font-size: 17px; }
+.prov p { font-size: 13.5px; }
+.prov code { font-family: var(--mono); font-size: 12px; background: var(--sunk); padding: 1px 5px; border-radius: 5px; color: var(--ink); }
+.prov-warn { box-shadow: var(--glass-hi), var(--shadow), inset 3px 0 0 var(--warn); }
+
+.stiles { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; }
+.stile { background: var(--sunk); border-radius: 14px; padding: 12px 14px; display: grid; gap: 4px; min-width: 0; }
+.stile .big { font: 650 26px/1 var(--body); letter-spacing: -.03em; font-variant-numeric: tabular-nums; }
+.stile .muted { font-size: 12.5px; }
+
+.sl-head { margin: 6px 0 10px; align-items: baseline; }
+.sl-head h2 { font-size: 17px; }
+.sl-head .muted { font-size: 12.5px; }
+.sources-list { display: grid; gap: 12px; }
+.sources-list > .row { margin-bottom: 0; }
+
+.sgroup { padding: 0 0 4px; overflow: hidden; }
+.sghead { display: flex; gap: 9px; align-items: center; padding: 14px 18px 10px; }
+.sghead .sb { min-width: 26px; height: 26px; border-radius: 7px; font-size: 12px; }
+.sghead h2 { font: 650 16px/1.2 var(--display); letter-spacing: -.01em; }
+.sghead .muted { margin-left: auto; font-size: 12.5px; }
+.crows { list-style: none; margin: 0; padding: 0; }
+.crow { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 12px; align-items: start; width: 100%; padding: 11px 18px; border: 0; border-top: 1px solid var(--line); background: none; text-align: left; color: var(--ink); font: inherit; transition: background-color 160ms ease; }
+.crow:hover { background: var(--sunk); }
+.crow .sb { margin-top: 1px; }
+.crow-main { display: grid; gap: 3px; min-width: 0; }
+.crow-top { display: flex; flex-wrap: wrap; gap: 2px 10px; align-items: baseline; }
+.crow-top b { font-size: 14px; font-weight: 600; line-height: 1.3; }
+.crow-top .muted { font-size: 12.5px; }
+.crow-prev { font-size: 13px; color: var(--muted); display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+
+@media (max-width: 1080px) { .sgrid { grid-template-columns: minmax(0, 1fr); } }
+@media (max-width: 640px) {
+  .stiles { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .sghead, .crow { padding-left: 14px; padding-right: 14px; }
+}

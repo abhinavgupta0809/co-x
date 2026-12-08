@@ -1,0 +1,350 @@
+=== 1
+title: Split Fees planning review
+date: 2 10:00 10:50
+who: theo, jonah, ishan, dalia, peter
+col: prod-split-fees
+topics: fees, launch, planning
+planned: 5, 6, 10
+---
+Theo: Okay, we've got fifty minutes and I'd like to use forty. v0.8 is on the screen. Seller fee goes from 15% to 10%, buyer pays [[4%::v0.8 draft fee, superseded by v1.3]] plus a dollar. Who hates it?
+Peter: I don't hate it. I can't support it. At that buyer rate we take in less per order than I'd need to call this anything but a discount.
+Theo: How much less?
+Peter: I'd rather not do it live.
+Jonah: You're going to do it live.
+Peter: On a forty dollar item, Classic gives us six dollars. Ten percent gives us four. Your buyer fee gives us two sixty. So six sixty against six. That's before anything goes wrong.
+Dalia: That's more, though? You said less.
+Peter: I said less than I'd need. Sixty cents is a rounding error with a launch attached to it.
+Ishan: Can I ask the boring one. Do we charge the buyer fee on shipping?
+Theo: No. Item price only.
+Ishan: And on refunds it comes back in full, flat part included?
+Theo: I'd assumed yes.
+Peter: So had I, and I'd like it written down. If we keep the dollar on a refund we'll be in an argument with every card network by Christmas.
+Jonah: I'll put it in the requirements. Full refund includes the whole buyer fee.
+Dalia: Can we talk about who tells sellers, because I've got Columbus on Saturday and I'm going to be standing in a room with forty of them.
+Theo: You tell them nothing on Saturday.
+Dalia: I know that. I'm asking who tells them on the tenth. Is it the app, is it an email, is it me with a megaphone?
+Theo: App notice at launch, email the same morning. You own both.
+Dalia: Fine. Then I need the final number by Thursday, not Friday, because the email needs two reviews and one of them is Marisol, and she's, you know.
+Jonah: Thorough.
+Dalia: Thorough. Thank you.
+Ishan: My turn. There's a new checkout in 4.2. The cut is Friday noon. Fee service is a server thing and doesn't care about the app, but the screens do care. I've got Anneke and Bashir and that's all I've got. If the buyer side changes again after Thursday I can't promise the app.
+Theo: It'll change once more. Then it's frozen.
+Ishan: Once.
+Theo: Once. I said decimals, not shape.
+Peter: Rina said decimals until Thursday.
+Theo: So Thursday. Peter, give me a buyer fee that makes you comfortable, and I'll tell you whether I can look a buyer in the eye.
+Peter: Five percent and a dollar fifty.
+Dalia: Ooh.
+Theo: On a fifteen dollar shirt that's two and a quarter. That's, uh. That's fifteen percent of the shirt.
+Jonah: Do we cap it? Or drop the flat part under twenty bucks?
+Peter: Then you've lost the part that pays for the small orders.
+Theo: I don't want to settle the small orders here. Jonah, look at how many orders are under twenty and bring it to me. If it's big we revisit.
+Jonah: Can it wait till after launch?
+Theo: No. Well. Bring me the number and I'll decide if it waits.
+Ishan: Are we testing this on a slice first? Ten percent of buyers, a week?
+Theo: I'd love to. With the tenth as the date we don't have the week.
+Ishan: Why is it the tenth?
+Theo: Rina's date. I asked, she said it holds.
+Ishan: That isn't a reason, it's a, whatever. Fine. But I want the switch to be a policy id, so we can turn it off without a release.
+Theo: Agreed. That one's not negotiable from my side either.
+Dalia: What does the seller see in their payout screen, by the way? Do they see the new number right away?
+Jonah: Yes, seller fee line changes the moment the policy does.
+Dalia: Okay, good, because that's the happy part.
+Peter: Are we measuring anything on day one? I don't want to hear "it went well."
+Theo: Checkout completion, orders, payout per order, tickets. Same four every morning.
+Peter: And average item price.
+Theo: Five every morning.
+Jonah: I'll set that up with Lucia.
+Peter: With Lucia and me. We own the definitions. One dashboard, please, not six.
+Theo: So: shape is yes. Decimals by Thursday. Ishan gets one more change. Dalia owns the notice. Small orders is open, and nobody leaves thinking it's closed.
+Ishan: And the slice test?
+Theo: Open too. I don't love it either.
+=== 2
+title: Leadership weekly
+date: 3 09:00 09:40
+who: rina, theo, ishan, dalia, peter
+col: ceo-company
+topics: launch, hiring, offsite, fees
+planned: 10, 26
+---
+Rina: Morning. Anybody who hasn't voted, go after this. Peter, cash first.
+Peter: October closed on plan. One vendor billed us twice, Lucia has it in hand. Runway's the same as last month's slide.
+Rina: Good. Hiring.
+Ishan: Backend opening's been up for six weeks. I've got one person I like and she's talking to two other places. I'd move today if I could move on salary.
+Peter: How far?
+Ishan: Not far. I'll send it.
+Rina: Send it to me, cc Peter, yes or no by tonight. Theo.
+Theo: Support's short one from the twelfth, Dev's on leave. Marisol isn't asking for a backfill yet but she's going to. Split Fees is on track for Thursday's freeze.
+Rina: And the tenth?
+Theo: The tenth is, I mean, it's possible. I'd sleep better with the seventeenth. We'd get a week on a slice of buyers first.
+Ishan: Same. I asked yesterday if we could.
+Rina: No.
+Ishan: Can I hear why?
+Rina: You can hear that it holds. I know what I'm asking.
+Dalia: From my side the tenth's fine honestly, I've got everything lined up behind it. If it moves I lose my calendar and then we're into Thanksgiving week and nobody opens anything.
+Theo: I'm not saying move it. I'm saying tell me what I can drop.
+Rina: Drop whatever isn't the fee itself. What's on the list that isn't the fee?
+Theo: Bulk seller rates. The small order question, maybe. Some of the checkout polish.
+Rina: Drop the bulk rates. Don't drop anything a buyer would notice.
+Ishan: Define notice.
+Rina: You're smart, you'll know it.
+Ishan: Hm.
+Rina: What?
+Ishan: Nothing. I'd just like that sentence to have a number in it.
+Peter: While we're on it, I'd ask that the launch has an owner for the first three mornings. Not a committee.
+Theo: That's me.
+Rina: Theo. Good. Offsite. I'm thinking January, two nights, the twelve of us who can. Not the lake house.
+Dalia: Thank GOD.
+Ishan: I liked the lake house.
+Dalia: You liked the router.
+Ishan: It was a very good router.
+Rina: Company news. Anything in the press I should know about?
+Dalia: Nothing about us this week. There's a lot of noise this week about marketplaces and AI training on seller photos, people are asking us what our terms say.
+Rina: What do they say?
+Dalia: I think they say nothing? Which is either great or terrible.
+Theo: Jonah's got a draft listing policy on it. I'll get it in front of you this week.
+Rina: Good, I want to get ahead of it. It's in the goals note I sent around yesterday. Sellers trust us because we're small and we ask first. I don't want to lose that by accident.
+Ishan: I'll write up who can actually reach the photos today. I suspect the answer's longer than we'd like.
+Rina: Then write the long one.
+Peter: Can I raise Thanksgiving? The 26th is a holiday but the payment files still run. I need one person reachable from Tech.
+Ishan: You'll have one. I don't know who yet, they'll draw straws.
+Rina: Okay. Anything that's going to surprise me next week?
+Theo: I hope not.
+Rina: That's not a no.
+Theo: It's not a no. The thing I'd worry about is I don't know what buyers do with a new line on the bill. I have a view. I don't have data.
+Rina: You'll have data on the eleventh.
+Theo: Yes. That's sort of what I mean.
+Dalia: He's being gloomy. Sellers are going to love it.
+Ishan: It's the buyers who pay it.
+Rina: Alright. Go vote. Peter, stay a minute about the lease.
+=== 3
+title: PRD working session
+date: 4 14:00 14:45
+who: theo, jonah, marisol
+col: prod-prd
+topics: fees, seller_pricing, planning
+planned: 5
+---
+Theo: Right. Section 3, assumptions. Read me what you've got, Jonah.
+Jonah: "Assumption A1, pass-through. When the seller fee drops from 15% to 10%, sellers will lower their list prices because they can net the same on a cheaper listing. We expect [[60%::PRD assumption, share of sellers expected to reprice]] of active listings to be repriced within two weeks, by about [[6%::PRD assumption, size of price cut]] on average."
+Theo: Good. That's the one everything hangs on.
+Marisol: Where's sixty from?
+Jonah: It's, um. It's a judgment. We had a fee promo in the spring for new sellers and about that share put up cheaper listings.
+Marisol: New sellers. Who'd never had a price before.
+Jonah: Yes.
+Marisol: That isn't cutting a price. That's picking one.
+Theo: Fair. It's the closest thing we've got, though. And the arithmetic works out: five points off the fee is about six percent off the price for the same take-home. A rational seller does it, because they sell faster.
+Marisol: I've been answering rational sellers for four years.
+Theo: And?
+Marisol: They'll put the five points in their pocket and say thank you. Half of them don't know what our fee is. They look at what the last one sold for.
+Jonah: That's in the survey, right? Q6?
+Marisol: Q6, and the open text. [[71%::seller survey Q6, see survey workbook]] said they go by what similar items sold for. [[9%::seller survey Q6, see survey workbook]] mentioned fees at all.
+Theo: But that's how they set the first price. It isn't what they do when the fee changes. We didn't ask that.
+Marisol: No, we didn't. Because you told me not to ask hypotheticals.
+Theo: Which was right! People lie about hypotheticals, not on purpose.
+Marisol: So we've got no evidence on either side and the doc says sixty.
+Theo: The doc says assumption. It's labeled.
+Jonah: I could put a range. Forty to seventy.
+Theo: Does the case work at forty?
+Jonah: Sort of? On a listing that comes down, the buyer ends up paying about a dollar more on a forty dollar thing. On one that doesn't, it's three fifty more.
+Theo: And at zero?
+Jonah: At zero it's three fifty more for everybody. On forty.
+Theo: So at zero it's a price rise for the buyer.
+Marisol: Say that out loud again.
+Theo: I heard it. It's not going to be zero.
+Marisol: I didn't say zero. I said I don't see sixty.
+Theo: Let's do this. Keep sixty as the planning number. Add a check: share of listings repriced, looked at three days after launch. If it's low we'll know early.
+Jonah: What's low?
+Theo: Under twenty by the end of week one, we talk.
+Marisol: And what do we do when we talk?
+Theo: We'd have options. A prompt in the app, "your fee went down, want to lower your price?" One tap.
+Jonah: I had that in v0.6. It got cut.
+Theo: I know. It's a fast follow.
+Marisol: Everything's a fast follow this week.
+Theo: Put the survey in the appendix. Full question wording.
+Marisol: Appendix.
+Theo: Marisol, I'm not hiding it. I just don't want Peter reading one bar chart and stopping.
+Marisol: Okay. I've said my thing.
+Theo: You have, and I'd like it in the notes that you said it. Jonah, did you get the small order number?
+Jonah: About one in four orders is under twenty bucks. For those the buyer fee's more than ten percent of the item.
+Theo: One in four. Ugh. Is that a launch blocker?
+Jonah: I'd call it ugly, not blocking.
+Marisol: Those are the tickets I'm going to get, though. Somebody buys a twelve dollar tee and pays two-ten on top.
+Theo: Put it under open questions, owner me. Next, section 5, what the buyer sees. Wes wants it on the item page.
+Jonah: Item page, cart, review. That's R4. "The buyer sees the fee amount before they commit to buy."
+Theo: "Before they commit." Is that tight enough?
+Jonah: It's what Wes drew.
+Theo: Then it's fine. Refunds?
+Jonah: R7. Full buyer fee back, including the flat part.
+Theo: Good. Freeze it tomorrow as v1.3 and tell people to delete the old ones. They won't, but tell them.
+=== 4
+title: Design review: fee line and checkout screens
+date: 4 16:00 16:40
+who: wes, jonah, anneke
+col: prod-research
+topics: design, fee_display, checkout
+planned: 6
+---
+Wes: I've got three screens, I'll go fast. Item page, cart, review. Can everyone see my, is it sharing?
+Anneke: We see your email.
+Wes: Oh no. Okay. Now?
+Anneke: Now we see the item page. Also congratulations on the bike.
+Wes: Thank you. So. Under the price, small gray line: plus a dollar amount, "buyer fee." Actual dollars. I tried "fees apply" and everybody I showed it to made a face.
+Jonah: Is it the same size as shipping?
+Wes: Smaller than price, same as shipping. I don't want it to look like it's hiding. The whole point of showing it early is that it's boring by the time you pay.
+Anneke: The item page amount has to come from the fee service. So that's a call for every item view.
+Wes: Is that bad?
+Anneke: It's a lot of calls. Most item views don't turn into anything. I could batch them for the feed but not in a week.
+Wes: What if the item page is approximate? "About two forty."
+Anneke: Then Support gets "you said about two forty and charged me two forty-three."
+Jonah: We said no approximations.
+Wes: Okay, okay. Exact or nothing.
+Anneke: Cart I can do. Cart's the natural place. One call per cart.
+Wes: I'd fight for the item page though. In the hallway test, the people who saw it on the item page were fine. The person who didn't was grumpy for the rest of the session, and he's not a grumpy guy. It was Gus.
+Jonah: Gus isn't a real user.
+Wes: Gus buys more from us than anyone in this building.
+Anneke: I'm not against it. I'm telling you what fits. Let me look at what the item page costs, and I'll tell you by Friday's cut.
+Wes: And if it doesn't fit?
+Anneke: Then it's cart and review for now and item page next.
+Wes: Can we not say "next" like it's a real place?
+Jonah: Wes.
+Wes: I'm just saying. Moving on. Review screen. The row says "Buyer fee," a little i, tap it and you get one sentence. "Sellers pay less now, and buyers share the cost." I don't love that sentence.
+Anneke: It sounds like I'm being asked to donate.
+Wes: Right? What about "Covers payment, support and buyer protection."
+Jonah: Legal will want to see "protection."
+Wes: "Covers payment and support."
+Jonah: Fine. Send it to Marisol so the macro says the same thing.
+Wes: One more. Do we show the seller's fee to the buyer anywhere? So they know it went down?
+Jonah: No. It's not their business, and it's one more line on a screen that's got enough of them.
+Anneke: Thank you. Every line you don't draw is a line I don't load.
+Wes: Accessibility. The gray passes contrast in light mode, not in dark. I'll fix dark.
+Anneke: Screen reader order. Price, fee, shipping, total. Please don't put the total before the fee in the tree, we did that with tax once.
+Wes: Good catch, noted. Error state: if the fee service doesn't answer, what do we show?
+Anneke: We block the pay button and say "checking the total." We don't let anybody pay without the line.
+Jonah: For how long?
+Anneke: Two seconds then a retry. I'd rather lose a sale than charge something we didn't show.
+Wes: Can I put that on a poster.
+Jonah: Is there anything here that's different between the old cart and the new checkout in 4.2?
+Anneke: Layout, yes. The new checkout's its own flow. I'll walk you through it when it's on a device, I don't want to describe it badly.
+Jonah: Okay. When's it on a device?
+Anneke: Friday, if the week's kind.
+Wes: It's Wednesday. The week hasn't been kind.
+Jonah: So leaving with: cart and review are in, item page is in if it fits, Anneke says by Friday. No approximations. Wes writes it up in the design notes.
+Wes: With "item page recommended" in bold.
+Jonah: You can have bold.
+=== 5
+title: Fee model walk-through
+date: 5 11:00 11:40
+who: peter, lucia
+col: fin-fee-model
+topics: finance_model, fees, revenue
+planned: 6
+---
+Peter: Start me at the Assumptions tab, please. Slowly.
+Lucia: Okay. C4 is orders per day, [[490::October average from Finance's close, before the database window]]. C5 is average item, [[$38.40::October average from Finance's close, before the database window]]. Both October, both tied to the ledger. C6 is conversion change, zero, every month. C7 is item price change, zero, every month. C8 is the refund rate, three percent.
+Peter: Where did you get three?
+Lucia: October was three point one. I rounded, I can un-round.
+Peter: Un-round it. Now the revenue tab.
+Lucia: Classic is fifteen percent of the item, so [[$5.76::model: 15% of $38.40]]. Split is ten percent, three eighty-four, plus five percent, one ninety-two, plus the one fifty. [[$7.26::model: 10% plus 5% of $38.40 plus $1.50]]. Difference is a dollar fifty an order.
+Peter: Which is the flat fee, in effect. The two percentages cancel and we're left with the flat part.
+Lucia: Huh. Yes. I hadn't said it to myself that way.
+Peter: It's worth a sentence in the narrative. All of the lift is the dollar fifty. Go on.
+Lucia: Times [[490::October average from Finance's close, before the database window]], times thirty, [[$22,050::model: $1.50 x 490 orders x 30 days]] a month. Call it [[26%::model: 7.26 / 5.76]].
+Peter: And conversion is flat throughout.
+Lucia: Flat throughout. That's the part I'd want to show a range on. If completion goes down three points, or five, what happens?
+Peter: What would you base the range on?
+Lucia: Nothing. I'd just draw it.
+Peter: Then it's a picture of a guess. I don't like putting a number next to a thing we've never measured. People remember the number.
+Lucia: But zero's a number too.
+Peter: Zero is the absence of a claim.
+Lucia: I don't think it reads like that, Peter. I think it reads like "Finance says nothing happens."
+Peter: Hm.
+Lucia: I could do a break-even instead. How far could orders drop before we're worse off than Classic. That's not a guess, it's only division.
+Peter: That's better. How long would it take?
+Lucia: An hour. It's the bigger question of where it goes. If it's on the summary tab somebody will ask why, and you'll be in a meeting about it.
+Peter: When does Theo need it?
+Lucia: He asked for the model last night. I told him Friday morning.
+Peter: Then we leave it out of this version and state clearly that the base is held steady. I'll write it in the note in plain words. If somebody gives me an elasticity, I'll run it.
+Lucia: Who'd give you one?
+Peter: Product. Or Marketing. Somebody must have looked at what buyers do when a fee appears.
+Lucia: Has anybody asked them?
+Peter: I asked Theo for his inputs. He gave me rates.
+Lucia: So, no.
+Peter: I'm conscious of how this sounds. But I've been given the rates and a date, and a model with a made-up curve is worse than one that says what it doesn't know.
+Lucia: Okay. I'm going to keep the break-even in my own copy.
+Peter: Please do.
+Lucia: Refunds. Under Split we give the buyer fee back, so a refund costs us more than under Classic. It's small. Three percent of orders, three-something each.
+Peter: Put it in as its own row. I want to see it even when it's small.
+Lucia: And rebates, discounts, anything like that?
+Peter: None planned. Leave the row and put zero.
+Lucia: That's three zeros now.
+Peter: Lucia.
+Lucia: I'm only counting. Cash timing: seller payouts go out three to five days after the sale either way, so there's no timing difference, except we hold the buyer fee a little.
+Peter: Immaterial. Who else has the workbook?
+Lucia: You, me, and I'll put a note in the finance channel. Read-only for everyone else.
+Peter: Tomorrow I'll send Rina and Theo the headline with the caveat attached. In the same paragraph, not underneath it.
+Lucia: They're going to read the first sentence.
+Peter: They're adults.
+Lucia: They're adults in a hurry.
+Peter: Noted. Un-round the refund rate and send it to me by four.
+=== 6
+title: Fee service design review
+date: 5 15:30 16:15
+who: ishan, anneke, bashir, noor
+col: tech-release-gap
+topics: fees, checkout, rounding, infra
+planned: 6, 10
+---
+Ishan: Design doc, draft two. Anneke's the author, everyone else is here to be unpleasant.
+Anneke: Quick shape. Fee service takes item price and buyer id, looks up the policy that applies, returns two line items and a quote id. The quote id's good for thirty minutes. Payment won't take a charge without a live quote.
+Bashir: Thirty minutes is long. If we flip the policy at midnight you've got people paying the old one till half past.
+Anneke: That's on purpose. If we showed you a price, you get that price.
+Ishan: Agreed. Nobody's bill changes while they're holding it.
+Noor: How do I test midnight?
+Bashir: There's a clock override in staging.
+Noor: Is there a clock override in staging that works?
+Bashir: There will be by tomorrow.
+Ishan: Policy lookup. I want it keyed on policy id and buyer group, even though we only have one group today.
+Anneke: It's there. Group's on the user record. A or B, half and half, assigned at random. Right now both map to the same policy.
+Ishan: Good. We may never use it. I want it anyway.
+Bashir: You always want it anyway.
+Ishan: And I'm right about one time in three, which pays for the other two. Rounding?
+Anneke: Server, half up, once, after the flat part. App prints the string.
+Bashir: I lost that one.
+Anneke: You lost it gracefully.
+Noor: Edge cases. Zero dollar item?
+Anneke: Not allowed, minimum listing's five.
+Noor: Offer accepted after the cart was quoted?
+Anneke: New quote. Old one's voided.
+Noor: Two items from two sellers in one cart?
+Bashir: We don't do multi-seller carts.
+Noor: I know. I'm asking what happens if somebody finds a way.
+Bashir: Two quotes, two flat fees. Which is mean, but correct.
+Noor: I'll write that down as "mean but correct."
+Ishan: Now the app. Where do we ask for the quote?
+Anneke: Old cart, the one in 4.0 and 4.1, asks when the cart opens, because that's where shipping's computed. New checkout in 4.2 is a different flow. Address, then payment. It asks when the payment sheet comes up.
+Ishan: So later.
+Anneke: Later, yes. The new flow doesn't have a cart page in the old sense. I can add a call earlier, it's a couple of days with both platforms and the loading states. It's RFD-2231.
+Ishan: Cut's tomorrow noon.
+Anneke: I know when the cut is.
+Noor: Is 2231 a must?
+Anneke: The PRD says the buyer sees it before they commit. On the payment sheet they do see it before they tap pay. So strictly it passes.
+Ishan: Strictly.
+Anneke: I don't like strictly.
+Bashir: I could have it done Monday.
+Ishan: Monday's after the cut, and it's a checkout change with three days of soak instead of five. Tuesday's the launch.
+Noor: If you put a checkout change in after the cut I'd mark the release red. I'm not being difficult, that's just the rule.
+Ishan: Let's not decide tired. Scope meeting tomorrow afternoon. Anneke, bring the estimate. Bashir, bring what it'd break.
+Anneke: And load. If the item page asks too, that's maybe forty times the calls.
+Ishan: The item page isn't happening this release. I'll tell Wes.
+Anneke: I'll tell Wes. He'll take it better from me.
+Bashir: He won't take it well from anyone.
+Ishan: Monitoring. What do we alarm on?
+Bashir: Fee service errors, latency, quote mismatches.
+Ishan: Anything on checkout completion itself?
+Bashir: That's a product metric.
+Ishan: It's a metric. Put an alarm on it. Fifteen percent under baseline, baseline's the week before launch.
+Bashir: Who gets paged?
+Ishan: Me. Then we'll find out how many false ones there are.
+Noor: Dashboard or pager?
+Ishan: Both. Okay, out of time. Doc's approved with the section 6 question open.

@@ -1,0 +1,53 @@
+Meeting: Fees 2.0 kickoff
+Date: Monday, November 30, 2026
+Time: 10:00 to 10:40 Eastern
+Attendees: Theo Marlowe (VP Product), Jonah Feld (Senior PM, Checkout), Ishan Veras (VP Tech), Dalia Okafor (VP Marketing), Peter Lindqvist (VP Data and Finance), Marisol Quan (Head of Support), Lucia Prieto (Data and Finance Analyst)
+Recording owner: Theo Marlowe
+Item: rf-mtg-20
+Notice: Synthetic. Refoldly is a fictional company. Auto transcript, lightly cleaned.
+
+Theo: New page. I've got a draft with a lot of holes. I'd like to spend forty minutes making more holes.
+Marisol: Happy to help.
+Theo: The question. Can we lower what sellers pay without hurting them? I haven't put a fee in. There's a placeholder, seller at twelve percent and a buyer fee to be decided, and it's only there so there's something to shoot at.
+Peter: I'd take it out. People remember the number.
+Theo: You said that about your model.
+Peter: And I was right about it, sadly.
+Jonah: I'll make it a blank.
+Ishan: What do we know that's different from a month ago?
+Jonah: Sellers price off what sold, so we shouldn't count on prices dropping. 5.3% of the launch listings repriced by the time we rolled back. Buyers mind where they see it more than I thought. The big orders go first.
+Marisol: And a seller doesn't care about the rate. She cares what landed in her account.
+Theo: So the metric isn't the fee. It's payout per order.
+Peter: And it has to be watched by listing price band. The average hid it for three days.
+Dalia: Can I ask what's left to recover? Because I'm still under on ratings.
+Jonah: Through yesterday completion's 60.4%, base 62.0%. Payout per order $31.66, base $32.60. Rating yesterday 4.1, it was 4.5. So two of three, nearly.
+Dalia: The rating's going to take till January. It always does.
+Theo: I put a question in the draft in red. Has anyone seen this go wrong somewhere else? I looked last night for ten minutes and then my kid woke up.
+Ishan: We keep asking that at the end of meetings.
+Theo: I know. So I'm asking at the start. Dalia, you said at the retro you'd look in the research folder.
+Dalia: I did say that. I haven't. I've had the market, and the holiday. I'm pretty sure there's something, from early November. I'll look today.
+Theo: Today would be great.
+Peter: Who wrote it?
+Dalia: One of mine. I don't think I ever read it past the first page, if I'm honest.
+Jonah: Is it somewhere I can see?
+Dalia: It'd be in my folder, so no. Give me till this afternoon.
+Ishan: My constraint. Fee on the item page, or it doesn't ship. 4.3 makes that possible, it's in review at the stores. And a slice. Five percent of buyers, two weeks. I'm not negotiating that.
+Theo: You won't have to.
+Peter: Mine. Break-even on page one. And a payout floor, I'd like to see a version where a seller can't earn less than under Classic on the same item.
+Jonah: Like a guarantee?
+Peter: Like a guarantee, costed.
+Marisol: Mine. I see every customer sentence before it goes out, and I get a tag on day one.
+Jonah: There's a tag.
+Marisol: There's a tag now.
+Dalia: Mine's, I guess, ask sellers first. Gus has got a panel, they'd love to be asked. And no push.
+Theo: No push. Date?
+Ishan: No date.
+Theo: Rina said no date. I've got it in writing and I'm thinking of framing it.
+Peter: What would make us stop?
+Theo: Say more.
+Peter: Before we start. What result on the slice means we stop? Last time we said a judgment call, and we judged for six days.
+Jonah: Completion down five percent or payout per order down three, two days running?
+Ishan: On five percent of buyers that's forty starts a day. You'd be reading noise. You'd need the two weeks.
+Jonah: Then a longer slice, or a bigger one.
+Lucia: Sorry I'm late, I was closing the month. What did I miss?
+Theo: We have no numbers, no date and no fee.
+Lucia: That's the best plan we've had.

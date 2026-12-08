@@ -1,0 +1,17 @@
+{
+  "name": "co-x",
+  "private": true,
+  "type": "module",
+  "description": "Test tooling for Co-X. The app itself has no build step.",
+  "scripts": {
+    "test:frontend": "node --test 'tests/frontend/**/*.test.mjs'",
+    "test:e2e": "node tests/e2e/smoke.mjs",
+    "test:two-browsers": "node tests/e2e/two_browsers.mjs",
+    "test:roles": "node tests/e2e/roles.mjs",
+    "test:demo": "node tests/e2e/demo.mjs",
+    "test:data": "node tests/e2e/data.mjs"
+  },
+  "devDependencies": {
+    "playwright": "1.65.1"
+  }
+}

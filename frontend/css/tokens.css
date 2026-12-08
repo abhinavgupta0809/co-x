@@ -1,0 +1,35 @@
+/* Design tokens, ported from the Co-X Vaults artifact. Light by default,
+   dark from the OS unless the page says data-theme="light", or forced with data-theme="dark". */
+:root {
+  --bg: #EDF0F6; --panel: rgb(255 255 255 / .64); --solid: #FFFFFF; --sunk: rgb(118 118 128 / .10); --ink: #1C1C1E; --muted: #5A5A66; --line: rgb(60 60 67 / .13); --line-2: rgb(60 60 67 / .24);
+  --accent: #0071E3; --accent-text: #0058B9; --accent-ink: #FFFFFF; --accent-soft: rgb(0 113 227 / .11); --accent-fill: #0071E3; --bar-muted: rgb(60 60 67 / .16);
+  --good: #157A32; --good-soft: rgb(52 199 89 / .15); --warn: #A35200; --warn-soft: rgb(255 149 0 / .15); --bad: #C8001A; --bad-soft: rgb(255 59 48 / .12);
+  /* source badges: one hue per source type */
+  --src-slack: #6E3C8F; --src-email: #0F6CBD; --src-meeting: #5B5FC7; --src-pdf: #C5221F; --src-docx: #03787C; --src-other: #5A5A66;
+  --glass-edge: rgb(255 255 255 / .75); --glass-hi: inset 0 1px 0 rgb(255 255 255 / .85);
+  --shadow: 0 1px 2px rgb(20 30 60 / .06);
+  --blob1: rgb(0 113 227 / .26); --blob2: rgb(175 82 222 / .22); --blob3: rgb(255 149 0 / .16); --blob4: rgb(48 209 88 / .16);
+  --display: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Inter", "Segoe UI", system-ui, sans-serif;
+  --body: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Inter", "Segoe UI", system-ui, sans-serif;
+  --mono: "IBM Plex Mono", ui-monospace, Menlo, Consolas, monospace;
+  --ease-out: cubic-bezier(0.23, 1, 0.32, 1); --ease-drawer: cubic-bezier(0.32, 0.72, 0, 1);
+  color-scheme: light;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #06070B; --panel: rgb(36 36 44 / .52); --solid: #1C1C22; --sunk: rgb(118 118 128 / .20); --ink: #F5F5F7; --muted: #A6A6B0; --line: rgb(255 255 255 / .09); --line-2: rgb(255 255 255 / .17);
+  --accent: #0A84FF; --accent-text: #5AB0FF; --accent-ink: #FFFFFF; --accent-soft: rgb(10 132 255 / .20); --accent-fill: #0068D1; --bar-muted: rgb(255 255 255 / .16);
+  --good: #30D158; --good-soft: rgb(48 209 88 / .16); --warn: #FF9F0A; --warn-soft: rgb(255 159 10 / .16); --bad: #FF453A; --bad-soft: rgb(255 69 58 / .17);
+  --src-slack: #C095DE; --src-email: #6FAEEB; --src-meeting: #9A9DF0; --src-pdf: #FF8A80; --src-docx: #4FC1C4; --src-other: #A6A6B0;
+  --glass-edge: #25262F; --glass-hi: inset 0 1px 0 rgb(255 255 255 / .07);
+  --shadow: none;
+  --blob1: rgb(10 132 255 / .30); --blob2: rgb(191 90 242 / .26); --blob3: rgb(255 159 10 / .14); --blob4: rgb(48 209 88 / .14);
+  color-scheme: dark; } }
+:root[data-theme="dark"] {
+  --bg: #06070B; --panel: rgb(36 36 44 / .52); --solid: #1C1C22; --sunk: rgb(118 118 128 / .20); --ink: #F5F5F7; --muted: #A6A6B0; --line: rgb(255 255 255 / .09); --line-2: rgb(255 255 255 / .17);
+  --accent: #0A84FF; --accent-text: #5AB0FF; --accent-ink: #FFFFFF; --accent-soft: rgb(10 132 255 / .20); --accent-fill: #0068D1; --bar-muted: rgb(255 255 255 / .16);
+  --good: #30D158; --good-soft: rgb(48 209 88 / .16); --warn: #FF9F0A; --warn-soft: rgb(255 159 10 / .16); --bad: #FF453A; --bad-soft: rgb(255 69 58 / .17);
+  --src-slack: #C095DE; --src-email: #6FAEEB; --src-meeting: #9A9DF0; --src-pdf: #FF8A80; --src-docx: #4FC1C4; --src-other: #A6A6B0;
+  --glass-edge: #25262F; --glass-hi: inset 0 1px 0 rgb(255 255 255 / .07);
+  --shadow: none;
+  --blob1: rgb(10 132 255 / .30); --blob2: rgb(191 90 242 / .26); --blob3: rgb(255 159 10 / .14); --blob4: rgb(48 209 88 / .14);
+  color-scheme: dark; }

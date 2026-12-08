@@ -1,0 +1,60 @@
+Meeting: PRD working session
+Date: Wednesday, November 4, 2026
+Time: 14:00 to 14:45 Eastern
+Attendees: Theo Marlowe (VP Product), Jonah Feld (Senior PM, Checkout), Marisol Quan (Head of Support)
+Recording owner: Theo Marlowe
+Item: rf-mtg-03
+Notice: Synthetic. Refoldly is a fictional company. Auto transcript, lightly cleaned.
+
+Theo: Right. Section 3, assumptions. Read me what you've got, Jonah.
+Jonah: "Assumption A1, pass-through. When the seller fee drops from 15% to 10%, sellers will lower their list prices because they can net the same on a cheaper listing. We expect 60% of active listings to be repriced within two weeks, by about 6% on average."
+Theo: Good. That's the one everything hangs on.
+Marisol: Where's sixty from?
+Jonah: It's, um. It's a judgment. We had a fee promo in the spring for new sellers and about that share put up cheaper listings.
+Marisol: New sellers. Who'd never had a price before.
+Jonah: Yes.
+Marisol: That isn't cutting a price. That's picking one.
+Theo: Fair. It's the closest thing we've got, though. And the arithmetic works out: five points off the fee is about six percent off the price for the same take-home. A rational seller does it, because they sell faster.
+Marisol: I've been answering rational sellers for four years.
+Theo: And?
+Marisol: They'll put the five points in their pocket and say thank you. Half of them don't know what our fee is. They look at what the last one sold for.
+Jonah: That's in the survey, right? Q6?
+Marisol: Q6, and the open text. 71% said they go by what similar items sold for. 9% mentioned fees at all.
+Theo: But that's how they set the first price. It isn't what they do when the fee changes. We didn't ask that.
+Marisol: No, we didn't. Because you told me not to ask hypotheticals.
+Theo: Which was right! People lie about hypotheticals, not on purpose.
+Marisol: So we've got no evidence on either side and the doc says sixty.
+Theo: The doc says assumption. It's labeled.
+Jonah: I could put a range. Forty to seventy.
+Theo: Does the case work at forty?
+Jonah: Sort of? On a listing that comes down, the buyer ends up paying about a dollar more on a forty dollar thing. On one that doesn't, it's three fifty more.
+Theo: And at zero?
+Jonah: At zero it's three fifty more for everybody. On forty.
+Theo: So at zero it's a price rise for the buyer.
+Marisol: Say that out loud again.
+Theo: I heard it. It's not going to be zero.
+Marisol: I didn't say zero. I said I don't see sixty.
+Theo: Let's do this. Keep sixty as the planning number. Add a check: share of listings repriced, looked at three days after launch. If it's low we'll know early.
+Jonah: What's low?
+Theo: Under twenty by the end of week one, we talk.
+Marisol: And what do we do when we talk?
+Theo: We'd have options. A prompt in the app, "your fee went down, want to lower your price?" One tap.
+Jonah: I had that in v0.6. It got cut.
+Theo: I know. It's a fast follow.
+Marisol: Everything's a fast follow this week.
+Theo: Put the survey in the appendix. Full question wording.
+Marisol: Appendix.
+Theo: Marisol, I'm not hiding it. I just don't want Peter reading one bar chart and stopping.
+Marisol: Okay. I've said my thing.
+Theo: You have, and I'd like it in the notes that you said it. Jonah, did you get the small order number?
+Jonah: About one in four orders is under twenty bucks. For those the buyer fee's more than ten percent of the item.
+Theo: One in four. Ugh. Is that a launch blocker?
+Jonah: I'd call it ugly, not blocking.
+Marisol: Those are the tickets I'm going to get, though. Somebody buys a twelve dollar tee and pays two-ten on top.
+Theo: Put it under open questions, owner me. Next, section 5, what the buyer sees. Wes wants it on the item page.
+Jonah: Item page, cart, review. That's R4. "The buyer sees the fee amount before they commit to buy."
+Theo: "Before they commit." Is that tight enough?
+Jonah: It's what Wes drew.
+Theo: Then it's fine. Refunds?
+Jonah: R7. Full buyer fee back, including the flat part.
+Theo: Good. Freeze it tomorrow as v1.3 and tell people to delete the old ones. They won't, but tell them.

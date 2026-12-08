@@ -1,0 +1,387 @@
+=== 1
+file: Split_Fees_PRD_v1.3.docx
+title: Split Fees: product requirements
+author: jonah
+owner: theo
+date: 5 17:00
+col: prod-prd
+topics: fees, seller_pricing, fee_display, launch
+outcome: reversed@20
+planned: 6, 10, 13, 17, 24
+meta: Version | 1.3 (frozen)
+meta: Status | Approved for launch
+meta: Approver | Theo Marlowe, VP Product
+meta: Replaces | v0.8 and everything before it
+---
+# 1. Why we're doing this
+Sellers say our 15% fee is the first thing new people ask about. A lower seller fee is the clearest reason we can give someone to list with us instead of putting the item in a drawer. We can't lower it and stay where we are on revenue unless part of the cost moves to the buyer.
+Split Fees lowers the seller fee to 10% and adds a buyer fee of 5% of the item price plus $1.50. Both are charged on the item price only, never on shipping.
+# 2. Goals and what we won't do
+| Goal | How we'll know | Target |
+| Sellers earn more per sale | Seller payout per order | Up from the baseline week |
+| More supply | New listings per day | Up [[10%::PRD target]] by the end of the month |
+| Checkout doesn't suffer | Checkout completion | Within a few points of the baseline week |
+| Support can cope | Fee tickets per day | No more than double |
+We won't change payout timing, shipping rates or bulk seller rates in this release. Bulk rates were in v0.6 and are parked.
+# 3. Assumptions
+| Id | Assumption | Basis | What changes if it's wrong |
+| A1 | Pass-through: sellers lower list prices when their fee drops, because they can net the same on a cheaper listing. [[60%::PRD assumption, share of sellers expected to reprice]] of active listings repriced within two weeks, by about [[6%::PRD assumption, size of price cut]] | Judgment, plus a spring promo for new sellers | The buyer fee lands on top of today's price |
+| A2 | Buyers accept a fee they can see | Hallway test, five people | Completion drops |
+| A3 | Sellers understand a lower fee as good news | Seller survey, appendix | Messaging work wasted |
+| A4 | Top sellers don't need a separate rate | Conversations, not measured | We lose a few of them |
+A1 carries the case. If it holds, the buyer pays close to what they pay now and the seller nets more.
+Marisol Quan disagreed with the A1 number in the November 4 working session and asked that it be recorded. Her view is that sellers will keep the difference.
+# 4. Requirements
+| Id | Requirement | Priority |
+| R1 | Fee rules are read from a policy record by id, so rules can change without an app release | Must |
+| R2 | Seller fee is 10% of item price, rounded to the cent | Must |
+| R3 | Buyer fee is 5% of item price plus $1.50, rounded to the cent | Must |
+| R4 | The buyer sees the fee amount before they commit to buy | Must |
+| R5 | The seller's payout screen shows the new fee as soon as the policy changes | Must |
+| R6 | Receipts list the buyer fee on its own line | Must |
+| R7 | A full refund returns the whole buyer fee, flat part included | Must |
+| R8 | Buyers can be split into two groups with different policies | Should |
+| R9 | One-tap prompt to the seller to lower the asking price | Later |
+# 5. What each side sees
+On a [[$40.00::worked example]] item under Classic the seller nets [[$34.00::worked example: 85% of $40]] and the buyer pays [[$40.00::worked example]]. Under Split Fees, if the seller comes down to [[$37.60::worked example: $40 less 6%]], the seller nets [[$33.84::worked example: 90% of $37.60]] and the buyer pays [[$40.98::worked example: 37.60 + 1.88 + 1.50]]. If the seller doesn't move, the seller nets [[$36.00::worked example: 90% of $40]] and the buyer pays [[$43.50::worked example: 40 + 2.00 + 1.50]].
+# 6. Measures and checks
+- The same five numbers every morning: completion, orders, payout per order, average item price, tickets.
+- Share of listings repriced, checked three days after launch. Under [[20%::PRD check on A1]] by the end of week one means we talk.
+- Baseline is the mean of November 3 to 9.
+# 7. Open questions
+| Question | Owner | Due |
+| About one in four orders is under $20. For those the buyer fee is more than [[10%::small order share of price, follows from the fee formula]] of the item. Cap it, drop the flat part, or leave it? | Theo | Before launch |
+| Do we test on a slice of buyers first? | Theo | Nov 6 |
+| Who owns the fast follow on R9? | Jonah | Nov 24 |
+| Does the item page show the fee, or only cart and review? | Wes, Anneke | Nov 6 |
+# 8. Change log
+| Version | Date | What changed |
+| 0.6 | Oct 22 | First complete draft. Bulk rates, seller reprice prompt |
+| 0.8 | Oct 30 | Buyer fee [[4%::v0.8 draft fee, superseded by v1.3]] plus [[$1.00::v0.8 draft fee, superseded by v1.3]]. Prompt moved to later |
+| 1.2 | Nov 4 | Buyer fee 5% plus $1.50 after Finance review |
+| 1.3 | Nov 5 | Frozen. R7 and R8 added |
+# Appendix: survey question 6
+"When you set a price for an item, what do you mostly go by?" [[212::seller survey sample size]] responses. Similar items that sold, [[71%::seller survey Q6, see survey workbook]]. Gut feel, [[12%::seller survey Q6, see survey workbook]]. What's left after fees, [[9%::seller survey Q6, see survey workbook]]. Something else, [[8%::seller survey Q6, see survey workbook]].
+=== 2
+file: Split_Fees_GTM_Plan.docx
+title: Split Fees go-to-market plan
+author: dalia
+owner: dalia
+date: 6 18:30
+col: mkt-campaign
+topics: campaign, launch, fees, seller_community
+outcome: failed@15
+planned: 7, 9, 10, 13, 20, 30
+meta: Version | 2
+meta: Status | Approved by Rina on Nov 6
+meta: Team | Camille Dufresne (lifecycle), Gus Abernathy (community)
+---
+# The one-liner
+Keep More of every sale.
+Sellers get one clear reason to list again. We say it the same way everywhere for three weeks, then we stop.
+# Who we're talking to
+| Audience | What they care about | What we say | Where |
+| Lapsed sellers (no listing in 60 days) | Is it worth my Saturday | You keep 90% now | Email, paid social |
+| Active sellers | Will my stuff move | More listings from people like you | In-app card, email |
+| Top sellers ({{n_top}} of them) | Are you on my side | A call from Gus before the email | Phone |
+| Buyers | What's this line on my bill | Nothing proactive. FAQ only | Help center |
+The buyer row is thin on purpose. I don't want to open with a fee. Camille would like a buyer message and we haven't agreed.
+# Calendar
+| Date | What | Owner | Reach |
+| Sat Nov 7 | Columbus meetup. No fee talk | Gus | About 40 people |
+| Mon Nov 9 | FAQ final | Camille | Help center |
+| Tue Nov 10, 9 am | Seller email, in-app card, paid social starts | Camille | Sellers |
+| Fri Nov 13, noon | Push: Keep More of every sale | Camille | Everyone, buyers included |
+| Fri Nov 20 | Seller story with Renata, if she says yes | Gus | Social |
+| Mon Nov 30 | Wrap-up and read-out | Dalia | Internal |
+# Budget
+| Line | Amount | Note |
+| Paid social | [[$12,500::GTM budget line]] | Most of it in the first ten days |
+| Creative | [[$2,800::GTM budget line]] | Agency, already spent |
+| Seller events | [[$1,700::GTM budget line]] | Columbus plus one market table |
+| Held back | [[$1,000::GTM budget line]] | For whatever we forgot |
+| Total | [[$18,000::campaign budget, stated assumption]] | Through Nov 30 |
+# What we expect
+Sixty new sellers in the first week, and a visible lift in new listings. We don't have a forecast for buyers.
+# Risks
+- "Lower fees" reads wrong to a buyer who's about to be charged one. The push goes to both. Open between me and Camille.
+- Sellers have heard fee promises from other places and they look for the catch. Gus wants us to say the buyer fee out loud.
+- If the numbers change after Thursday we reprint everything.
+# Open questions
+1. Do we split the Nov 13 push? (Dalia, by Monday)
+2. Can we see the buyer's fee line on a real phone before the push? (Camille to ask Jonah)
+3. Is "keep 90%" right for sellers who buy their own labels? (Gus, checking)
+=== 3
+file: Split_Fees_Launch_Kit_Messaging_and_FAQ.pdf
+title: Split Fees launch kit: messaging and seller FAQ
+author: camille
+owner: dalia
+date: 9 12:15
+col: mkt-launch
+topics: launch, fees, support
+planned: 10
+meta: Version | Final for Nov 10
+meta: Reviewed by | Marisol Quan (Support), Legal by email
+---
+# Part 1. Messaging
+## The announcement, one sentence
+Starting November 10, your selling fee drops from 15% to 10%.
+## Say, don't say
+| Say | Don't say |
+| You keep 90% of the item price | You'll earn more on every sale |
+| Buyers pay a small fee at checkout | There's no catch |
+| Same payout timing as before | Faster payouts |
+| We lowered our fee | We're cheaper than anyone |
+Marisol asked for the second row and she's right. If a seller asks who pays, the answer is in the same breath.
+## Email, seller version (9 am)
+Subject: Your fee just went down
+Hi. From today we take 10% of your item price, not 15%. That's it. A [[$40::worked example]] jacket used to pay you [[$34::worked example: 85% of $40]] and now pays you [[$36::worked example: 90% of $40]] when it sells at the same price. Buyers pay a small fee at checkout to share the cost. Nothing else about how you get paid has changed.
+## In-app card
+Your fee is 10% now. See your next payout.
+# Part 2. Seller FAQ
+1. What's changing? The selling fee goes from 15% to 10% of the item price.
+2. Who pays for that? Buyers pay a fee of 5% of the item price plus $1.50.
+3. When does the buyer see it? The fee is shown before the buyer checks out.
+4. Do I need to change my prices? No. Your listings stay as they are.
+5. Does the fee apply to shipping? No.
+6. What if the item is refunded? The buyer gets the whole fee back, including the $1.50. Your payout is reversed as it is today.
+7. Is there a limit on the fee? Not at the moment.
+8. Is this permanent? It's how fees work from November 10. We'll tell you ahead of time about any change.
+9. I sell a lot. Is there a special rate? Not in this release.
+10. Why does my payout screen look different? It shows the new fee line from the moment the change goes live.
+# Part 3. Where each piece lives
+| Piece | Place | Owner | Last change |
+| Email | Lifecycle tool, send scheduled | Camille | Nov 9 |
+| In-app card | App config | Camille | Nov 8 |
+| FAQ | Help center | Marisol | Nov 9 |
+| Support macros | Support tool, copied from FAQ 1 to 6 | Marisol | Nov 9 |
+# Still open
+- FAQ 3 follows requirement R4. I haven't seen it on a phone. Asked Jonah on the 6th.
+- FAQ 7, if a cap gets decided.
+=== 4
+file: Fee_Service_Engineering_Design.docx
+title: Engineering design: fee service and checkout
+author: anneke
+owner: ishan
+date: 6 16:50
+col: tech-release-gap
+topics: fees, checkout, fee_display, rounding, app_release
+outcome: failed@14
+planned: 10, 13
+meta: Version | 1.0
+meta: Status | Approved by Ishan Veras on Nov 6
+meta: Reviewers | Bashir Nouri, Noor Haddad
+---
+# 1. Summary
+A small service returns the fees for an item. The app shows what it's given. The rules live in a policy table, so a change of rules is a change of id and not a release.
+# 2. Policy record
+| Field | Example | Note |
+| policy_id | 2 | |
+| seller_fee_pct | 0.10 | |
+| buyer_fee_pct | 0.05 | |
+| buyer_fee_flat | 1.50 | |
+| applies_to_group | all | Or A, or B. Group is set on the user, half and half, at random |
+| starts_on, ends_on | Nov 10, empty | Dates are Eastern |
+# 3. Quote flow
+1. App sends item price and buyer id.
+2. Service finds the policy for that buyer's group and the current time.
+3. Service returns the buyer fee line, the seller fee line and a quote id.
+4. Payment refuses a charge without a live quote. A quote lives for 30 minutes.
+A new offer voids the old quote. If the policy changes while a quote is live, the quote wins. We charge what we showed.
+# 4. Rounding
+Computed once, on the server, half up to the cent, after adding the flat part. The app prints the string it's handed. Bashir preferred computing in the app for display. We decided against it because odd prices give one-cent differences.
+# 5. Failure
+| Failure | What the buyer sees | What we log |
+| Service slow (over 2 seconds) | "Checking the total", pay button off, one retry | fee_slow |
+| Service down | Pay button stays off | fee_down, pages on-call |
+| Quote expired | New quote, total updates | quote_expired |
+| Mismatch at payment | Payment refused | quote_mismatch, pages on-call |
+# 6. Where the app asks for a quote
+| App | Asks when | First screen with the fee |
+| 4.0, 4.1 | Cart opens | Cart |
+| 4.2 (new checkout) | Payment sheet opens | Payment sheet, the last screen |
+## 6.1 Why 4.2 is later
+The new checkout goes item, address, payment. There's no cart page in the old sense, and shipping is computed from the address, so the first place that needed a total was payment.
+## 6.2 The fix
+RFD-2231. Ask for the quote when the buyer taps buy, show the line on the address page, and handle loading and retry. Two days for both platforms, plus a day of test.
+## 6.3 Decision, Nov 6
+Deferred to 4.3. The store cut was noon today and launch is Tuesday Nov 10. R4 in the PRD says the buyer sees the fee before they commit, and on the payment sheet they do. This is a known gap and I, Ishan, made the call.
+Anneke's objection, word for word: "I don't like strictly. Buyers look at one price for two minutes and then we ask for another one. I can't tell you what it costs because nobody's measured it. I want it in."
+## 6.4 What we'd look for
+Share of abandoned checkouts by step and by app version. If payment rises on 4.2 and not on 4.1, it's this.
+# 7. Item page
+Not in this release. Every item view would need a quote, about 40 times the calls. Batching for the feed is possible and isn't a week's work. Told Wes on Nov 6. He was disappointed and polite.
+# 8. Alarms
+| Alarm | Threshold | Goes to |
+| Fee service errors | [[1%::alarm setting]] for 5 minutes | On-call |
+| Latency p95 | [[200::alarm setting]] ms | On-call |
+| Checkout completion | 15% under the Nov 3 to 9 mean | Ishan |
+# 9. Rollout and switch-back
+Policy 2 starts at 12:01 am on Nov 10. Switch-back is a new policy row with the Classic rates. Minutes, no release. 4.2 goes out in phases and is planned wide on Nov 13.
+# 10. Open
+- No flag for the new checkout. Removed in September. Should we add it back in 4.3? (Anneke)
+- Load test at holiday volume (Bashir, next week)
+=== 5
+file: Fee_Model_Narrative.pdf
+title: Fee model: what it says and what it doesn't
+author: peter
+owner: peter
+date: 6 08:30
+col: fin-fee-model
+topics: finance_model, fees, revenue, conversion
+outcome: failed@16
+meta: Version | 1.0
+meta: Workbook | Fee_Model.xlsx
+meta: Prepared by | Lucia Prieto and Peter Lindqvist
+---
+# 1. The question
+What happens to fee revenue if the seller fee goes from 15% to 10% and buyers pay 5% plus $1.50?
+# 2. The answer, with its condition
+If nothing else changes, revenue per order goes from [[$5.76::model: 15% of $38.40]] to [[$7.26::model: 10% plus 5% of $38.40 plus $1.50]], or [[26%::model: 7.26 / 5.76]] more. At [[490::October average from Finance's close, before the database window]] orders a day that's [[$22,050::model: $1.50 x 490 orders x 30 days]] a month before refunds.
+The condition matters. The model holds conversion flat and holds the item price flat, in all twelve months. We had no measurement of either and have not made one up.
+# 3. Inputs
+| Input | Value | Source |
+| Orders per day | [[490::October average from Finance's close, before the database window]] | October close, tied to ledger |
+| Average item price | [[$38.40::October average from Finance's close, before the database window]] | October close, tied to ledger |
+| Change in checkout conversion | [[0%::model assumption]] | Held flat. No evidence either way |
+| Change in average item price | [[0%::model assumption]] | Held flat. No evidence either way |
+| Refund rate | [[3.1%::October refund rate]] | October close |
+| Rebates and discounts | [[$0::model assumption]] | None planned |
+# 4. How an order works
+| | Classic | Split Fees |
+| Seller fee | [[$5.76::model: 15% of $38.40]] | [[$3.84::model: 10% of $38.40]] |
+| Buyer fee, percent part | [[$0.00::Classic has no buyer fee]] | [[$1.92::model: 5% of $38.40]] |
+| Buyer fee, flat part | [[$0.00::Classic has no buyer fee]] | $1.50 |
+| Total to us | [[$5.76::model: 15% of $38.40]] | [[$7.26::model: 10% plus 5% of $38.40 plus $1.50]] |
+| Seller keeps | [[$32.64::model: 85% of $38.40]] | [[$34.56::model: 90% of $38.40]] |
+| Buyer pays, before shipping | [[$38.40::October average from Finance's close, before the database window]] | [[$41.82::model: 38.40 + 1.92 + 1.50]] |
+The two percentage changes cancel. All of the lift is the flat $1.50.
+# 5. Refunds
+Under Split Fees a refund returns the buyer fee too, so each refunded order costs us more than today. At [[3.1%::October refund rate]] that takes about [[$684::model: 3.1% of 14,700 orders x $1.50]] a month off the lift. It's on its own row in the workbook.
+# 6. What this isn't
+- It isn't a forecast of buyer behavior.
+- It doesn't include marketing cost.
+- It has no range. A range drawn without data would be read as a finding.
+# 7. Who should challenge it
+| Topic | Person | Asked? |
+| Buyer reaction to a new fee | Product or Marketing | Not yet |
+| Seller reaction | Support | Not yet |
+| Refund handling | Tech | Yes, confirmed Nov 4 |
+# 8. Open
+Whether a break-even belongs on the summary tab. Lucia thinks so. I've left it out of v1.0 and would add it on request.
+=== 6
+file: Marketing_Research_Memo_Fee_Switches.pdf
+title: Research memo: what happened when rivals switched fees
+author: camille
+owner: dalia
+date: 4 18:40
+col: mkt-rival-memo
+topics: rival, fees, seller_community, seller_pricing
+outcome: ignored@10
+planned: 10
+meta: Status | Private to Marketing
+meta: To | Dalia Okafor
+meta: Opened by | No views recorded besides the author
+meta: Memo number | M-07
+---
+# Short version
+Two resale marketplaces moved part of the fee from the seller to the buyer in 2024. Both went back, one fully within a month and one partly within two. I think we should read this before November 10.
+# What happened
+| Company | Change | What followed | How long |
+| Poshmark | Replaced a [[20%::public fact, TechCrunch 2024-10-21]] seller fee with fees split between buyer and seller. The change period began October 3, 2024 | Sellers objected. The old fees returned on October 24, 2024 | 21 days |
+| Mercari | Tried a similar switch in March 2024 | Partly reversed. Sources differ on how complete it was | Within two months |
+# Why it went wrong, as reported
+Poshmark found buyers spent about the same in total, but more of that total went to fees. So the money came out of what sellers received. Nobody had to be angry at the fee for the sellers to lose. The buyer's wallet didn't grow.
+I haven't found reporting on where in the app the fee was shown, or on how sellers priced afterwards. I don't want to guess at either.
+# What I think it means for us
+1. A lower seller rate doesn't mean higher seller earnings. If buyers have a number in mind, the fee comes out of the item.
+2. Sellers judge by what lands in the account. They won't compare rates.
+3. Any message that promises sellers more will age badly if earnings fall while it's running.
+4. The two public examples were short. Neither company waited long to go back. We should know in advance what would make us go back.
+# What I'd ask before launch
+| Question | For | Why |
+| What do we expect buyers to spend in total, before and after? | Finance | It's the number that moved elsewhere |
+| What's the earliest sign that sellers are earning less? | Product | Payout per order, daily |
+| Can we hold our launch messages until we've seen a week? | Dalia | Cheap to wait |
+# How sure I am
+The dates and the reversal are from published reporting. The reason is as Poshmark described it to the press. The part about us is my reading. I did this in an afternoon, with two articles and one search result I couldn't open.
+# Sources (public, real)
+- TechCrunch, October 21, 2024, on Poshmark reversing its selling fee change. https://techcrunch.com/2024/10/21/poshmark-reverses-decision-to-lower-selling-fees-after-sellers-experience-drop-in-sales
+- Modern Retail, on Poshmark's reversal and buyer spending. https://www.modernretail.co/operations/poshmark-reverses-new-fee-structure-after-seller-backlash/
+- Value Added Resource, on Mercari's later fee changes (search result, not opened). https://www.valueaddedresource.net/mercari-backtracks-on-fee-changes/
+=== 7
+file: CEO_Board_Note_Nov_3.docx
+title: Note to self and the board file: the November 10 commitment
+author: rina
+owner: rina
+date: 3 21:15
+col: ceo-board
+topics: board, launch, fees
+outcome: failed@20
+planned: 9, 10, 17, 18
+meta: Audience | Rina, board file
+meta: Next board call | Wed Nov 18
+---
+# What I said
+At the October 20 meeting Ingrid Halvorsen asked when we'd show a better take per order. I said Split Fees would be live by November 10, so we'd have a week of results for the November 18 call. I promised the date in the room. Nobody here had costed it.
+# Why I said it
+| Reason | Honest weight |
+| The round conversation in January needs one proof point | High |
+| Thanksgiving week is a bad time to change fees | Medium |
+| I wanted to leave the room with a date | Higher than I'd like |
+# What I haven't told the team
+That it's a board commitment. They know it holds and they don't know why. Theo asked for the 17th this morning and I said no without a reason. If I tell them, they'll build to the promise and stop telling me what's wrong. If I don't, they can't weigh it. I've picked the second and I'm not sure.
+# What the board expects on the 18th
+| Number | Today | What I implied |
+| Take per order | [[$5.76::October average, Finance]] | Over [[$7.00::board expectation, stated by Rina]] |
+| Seller earnings | Steady | Up |
+| Checkout | Steady | No change |
+Peter's model should land this week. If it says what I think it says, the first row is fine on paper.
+# What would make me call Ingrid early
+- Checkout falling in a way Ishan can't explain in a day.
+- Sellers leaving. She was one of our first hundred sellers and she'd hear it before I did.
+# Open
+1. Do I tell the team before launch? Leaning no. Ask me again on the 9th.
+2. What's the smallest version of "live by the 10th" that's still true?
+=== 8
+file: Fee_Line_Design_Notes.docx
+title: Design notes: showing the buyer fee
+author: wes
+owner: theo
+date: 6 11:30
+col: prod-research
+topics: design, fee_display, checkout
+outcome: ignored@14
+meta: Round | 3
+meta: Status | Handed to engineering
+meta: Files | Fee line / round 3 / item, cart, review
+---
+# The idea
+A fee is boring if you've seen it three times by the time you pay. So show it early, show the exact amount, and never make it look like it's hiding.
+# Screens
+| Screen | What's shown | Weight | State |
+| Item page | "+ [[$2.40::worked example: $18 item]] buyer fee" under the price | Small, gray, same as shipping | Recommended |
+| Cart | Buyer fee row | Same as shipping row | Required |
+| Review | Buyer fee row, info icon, one sentence | Same as shipping row | Required |
+The recommended row is recommended in the sense that I'd stand on a chair about it.
+# Hallway test, Nov 4
+Five people, one flow, no prompting.
+| Person | Noticed on | What they did | What they said |
+| 1 | Item page | Bought | "Okay." |
+| 2 | Item page | Bought | "It's a buck, whatever." |
+| 3 | Item page | Bought | Nothing |
+| 4 | Item page | Asked what it's for, then bought | "As long as I know." |
+| 5 (Gus) | Review | Bought, grumbled | "Where did that come from?" |
+Five people isn't research. The one who missed it early is the only one who minded.
+# Copy
+Chosen: "Covers payment and support." Rejected: "Sellers pay less and buyers share the cost" (sounds like a donation), "Fees apply" (made faces), "Buyer protection" (Legal).
+# Accessibility
+- Reading order: price, fee, shipping, total.
+- Dark mode gray failed contrast in round 2, fixed.
+- The info icon is a real button with a label.
+# Error and loading
+"Checking the total", pay button off. We don't let anyone pay without the line. Anneke's words: she'd rather lose a sale than charge something we didn't show.
+# Open
+1. Does the item page fit in this release? Anneke says by Friday's cut.
+2. The new checkout in 4.2 has its own layout. I haven't seen the fee row on a device yet.
+3. Small orders. On an eight dollar shirt the fee line is louder than the price. No idea what to do with that.

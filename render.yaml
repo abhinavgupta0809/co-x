@@ -1,0 +1,27 @@
+# Render Blueprint for Co-X. In Render: New > Blueprint, then pick your copy of this repo.
+# Values marked sync:false are entered in the Render dashboard, never in this file.
+services:
+  - type: web
+    name: co-x
+    runtime: python
+    # The free plan sleeps after 15 idle minutes. "starter" (paid) stays awake.
+    plan: free
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.11.9
+      - key: OPENAI_API_KEY
+        sync: false
+      # Postgres connection string. Leave unset to use SQLite on the instance
+      # (free-plan disk is wiped on each deploy and restart, so state resets).
+      - key: COX_DATABASE_URL
+        sync: false
+      # Output of tools/make_codes.py (the COX_CODE_HASHES=... value only).
+      - key: COX_CODE_HASHES
+        sync: false
+      - key: COX_HTTPS
+        value: "1"
+    buildCommand: pip install -r requirements.txt
+    # Exactly one worker. The chat queue, post lock, startup recovery and schema
+    # upgrade all assume a single process. Don't raise it.
+    startCommand: uvicorn app.main:app --host 0.0.0.0 --port $PORT --proxy-headers --forwarded-allow-ips='*' --workers 1
+    healthCheckPath: /health

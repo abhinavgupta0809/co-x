@@ -1,0 +1,46 @@
+Meeting: Launch check-in, two full days
+Date: Thursday, November 12, 2026
+Time: 16:00 to 16:30 Eastern
+Attendees: Theo Marlowe (VP Product), Jonah Feld (Senior PM, Checkout), Ishan Veras (VP Tech), Dalia Okafor (VP Marketing), Lucia Prieto (Data and Finance Analyst), Marisol Quan (Head of Support)
+Recording owner: Theo Marlowe
+Item: rf-mtg-11
+Notice: Synthetic. Refoldly is a fictional company. Auto transcript, lightly cleaned.
+
+Theo: Two full days in the bag, third one running. Lucia, read us the five.
+Lucia: Completion, 59.8% Tuesday and 56.5% yesterday, base week was 62.0%. Orders, 475 and 462, base is about 499 a day. Payout per order, $31.96 and $30.88, base $32.60. Item price, $35.52, $34.31, base $38.35. Tickets, 63 and 67, base 54.
+Theo: So completion's down about two points, then about five and a half.
+Lucia: Yes. It's still above where the alarm would sit, that's fifteen percent off, so around fifty-three.
+Ishan: Fifty-two point seven.
+Lucia: Thank you.
+Dalia: Okay but it's a launch. People are learning it. Seller side's great, we've had a really good week for sign-ups.
+Marisol: What's good?
+Dalia: I'll get you the number. Gus has it. It felt good.
+Theo: What worries me isn't the level, it's that the second day's worse than the first. I'd expected the reverse. Day one is when people are startled.
+Jonah: Veterans Day, though. Yesterday was a half holiday.
+Theo: Does that make people buy fewer clothes?
+Jonah: I don't know. I'm offering it.
+Ishan: Nothing on the server side. Errors are in the usual band. Speed's fine.
+Theo: Is there anything different about who's checking out?
+Ishan: Different how?
+Theo: New people, returning people, iPhone, Android.
+Jonah: I cut it by platform. iPhone's down more than Android over the two days. I don't know why, and it could be noise. I haven't cut anything else.
+Lucia: I can do states, tenure, seller tier. Takes me an afternoon.
+Theo: Do that, please. Monday's okay.
+Lucia: Payout per order's the one Peter keeps asking about. We cut the seller fee, it ought to go up about six percent if prices hold. It's down five.
+Theo: Item price is the reason, right? It's lower.
+Lucia: It's lower. I can't tell you why it's lower. Could be mix. Wednesday had a lot of kids' stuff.
+Dalia: Back to school's over.
+Lucia: I didn't say it was a theory, Dalia.
+Marisol: My tickets are fine. 18 yesterday, I said I could cover double, it's more than triple, and we're coping because Jonah's been typing. But the tone is changing. Tuesday was "what is this." Today it's "I'm not paying this."
+Theo: Because of the amount?
+Marisol: They don't say. Mostly they say it once and log off.
+Jonah: I'll read a batch tonight.
+Theo: We said three full days before anyone touches anything. That's tomorrow morning. Does anybody want to break that?
+Ishan: No. I'd want to know what we'd be touching.
+Dalia: No, and we've got a big day tomorrow.
+Marisol: I'd like to break it. But I can't tell you what with, so.
+Theo: Okay. Jonah, the three-day check from the requirements, is that moving?
+Jonah: Yeah, it's on my list. It'll be tomorrow or the weekend.
+Theo: Then we meet Monday the sixteenth with all of it. If the alarm goes before that, we meet before that.
+Ishan: It won't go on noise. Fifteen's a lot.
+Theo: Famous last words. Thanks, all.

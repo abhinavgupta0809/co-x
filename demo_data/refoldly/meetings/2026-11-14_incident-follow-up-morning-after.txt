@@ -1,0 +1,57 @@
+Meeting: Incident follow-up, morning after
+Date: Saturday, November 14, 2026
+Time: 10:00 to 10:45 Eastern
+Attendees: Rina Castellan (CEO), Theo Marlowe (VP Product), Ishan Veras (VP Tech), Anneke Visser (Staff Engineer, Mobile), Lucia Prieto (Data and Finance Analyst), Jonah Feld (Senior PM, Checkout), Wes Tanaka (Product Designer)
+Recording owner: Ishan Veras
+Item: rf-mtg-13
+Notice: Synthetic. Refoldly is a fictional company. Auto transcript, lightly cleaned.
+
+Rina: Theories allowed. Anneke first.
+Anneke: It's the last screen. In 4.2 the new checkout doesn't ask for the fee until the payment sheet. So you look at one price for two minutes and then you're asked for another one. On 4.1 the fee's on the cart page.
+Lucia: The split's in the email. 43.6% on 4.2, 60.5% on 4.1. Same day, same fee.
+Anneke: And of the people on 4.2 who left, 77% left on payment. In the baseline week it was 34%.
+Wes: That's not what I drew.
+Anneke: No.
+Wes: I'm not, I'm only saying it. It was on the item page.
+Theo: When did we know it'd be on the payment sheet?
+Ishan: The sixth. I deferred it. It's RFD-2231, it's in the design doc section 6, and it was on Noor's list that I told you to read.
+Theo: Item eleven. "Known gap, fee first shown on payment sheet." I read it at eleven at night and I thought, fine, they see it before they pay.
+Ishan: So did I. R4 says "before they commit."
+Theo: I wrote R4.
+Rina: Okay. Nobody needs to bleed on a Saturday. Is that the whole thing?
+Ishan: No.
+Rina: Why not?
+Ishan: Because 4.1 is also a bit down, and because it doesn't explain the sellers. If it was only a late screen, fewer people would buy, and the ones who bought would pay the usual price. But the item price dropped. $29.19 on Friday, the base was $38.35.
+Lucia: And it's mix and discount, both. Orders of sixty dollars and up were 8.7% of orders on Friday. Base was 17.0%.
+Jonah: So the big ones walked away at the last screen, and the rest came in with lower offers.
+Lucia: That fits. I can't prove the offers part from the tables, I can only see what they paid.
+Theo: I can tell you what didn't happen. Sellers didn't come down. 210 listings out of 8,195 that were live at launch. That's 2.6%.
+Rina: What did we expect?
+Theo: 60% in two weeks.
+Rina: We're four days in.
+Theo: We're not going to get from three to sixty, Rina.
+Jonah: So the fee didn't replace anything. It got added.
+Rina: Say it simply, for me.
+Theo: We told sellers they'd keep more. We assumed they'd use that to lower prices. They didn't. Buyers got a fee on top, and on the new app they got it at the last second. Some quit. The rest took it out of the offer. So the seller's share went up, of a smaller number.
+Rina: How much did they lose?
+Lucia: $26.27 per order on Friday, $32.60 in the base week. It's down 19.4%.
+Rina: And we'd sent everybody a message that day.
+Jonah: At noon. "Keep More."
+Rina: Is it still running?
+Jonah: As far as I know.
+Rina: I'll call Dalia.
+Ishan: The half pause. It's been ten hours, so don't read it yet. Group B started on policy 4 at 12:03.
+Theo: Can Anneke just fix the screen?
+Anneke: Two days, then store review, then a week for people to update. It wouldn't reach most people before Thanksgiving.
+Ishan: And I asked for no app changes until Monday. I'd still like that.
+Theo: Agreed. I'm thinking out loud.
+Wes: Can we put a line on the item page from the server? The description's server text, isn't it?
+Anneke: That's a hack. It would work, and it's a hack. The amount would have to be computed at render and cached by price. Let me think about whether I'd hate myself.
+Ishan: Not this weekend.
+Rina: Monday at ten, then. I want the gap between the groups and I want to know what it would take to go all the way back. Who's helping Marisol?
+Jonah: I am till noon. You said you were too.
+Rina: I'm logging in now. What's the macro say?
+Jonah: It says the fee's shown before you check out.
+Rina: Is that true?
+Anneke: Not on 4.2.
+Rina: Then don't send it.

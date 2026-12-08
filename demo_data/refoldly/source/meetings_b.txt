@@ -1,0 +1,330 @@
+=== 7
+title: Split Fees launch planning (Marketing)
+date: 6 10:00 10:45
+who: dalia, camille, gus
+col: mkt-campaign
+topics: campaign, launch, seller_community
+planned: 7, 9, 10, 13
+---
+Dalia: Okay! Rina's fine with the line. Keep More of every sale. I want to walk through the calendar, then Gus can ruin it.
+Gus: I've only got two ruins.
+Dalia: Tuesday the tenth, seller email at nine, in-app card for sellers, paid posts start. Then Friday the thirteenth at noon, the push to everybody. Camille's got all the assets.
+Camille: Eleven sizes. The email's had one review. Marisol sent back a page of notes.
+Dalia: Good notes or Marisol notes?
+Camille: Both. She wants "keep more" to come with the number. "You keep ninety percent." Which, I actually think is better?
+Dalia: It's less pretty.
+Camille: It's more true.
+Gus: Is it ninety? What about the label cost?
+Camille: Label's the buyer's.
+Gus: Right. Then it's ninety.
+Dalia: Put ninety in the email body and leave the headline alone. Next. Paid. [[$18,000::campaign budget, stated assumption]] through the thirtieth, most of it on the first ten days.
+Gus: Is that aimed at sellers or everybody?
+Dalia: Lookalikes of sellers, mainly. Some of it leaks to buyers because a lot of our people are both.
+Camille: That's my thing. The push on the thirteenth goes to both too. For a buyer who never sells anything, "lower fees" is, like, wrong? They're about to get charged a fee.
+Dalia: It's a small fee, though. And it comes off the seller's side, so it sort of evens out?
+Camille: Does it?
+Dalia: Theo's team's done the thinking on buyers. I haven't seen it, and I haven't asked.
+Gus: Ruin number one. I asked four sellers in Columbus's group chat, hypothetically, what they'd do with five extra points. All four said coffee.
+Dalia: Four's not a sample.
+Gus: No, it's a coffee order.
+Camille: So can I do two versions of the push? Sellers get Keep More. Buyers get nothing, or something plain about the new line on the bill.
+Dalia: I don't want to send buyers a message that says surprise, there's a fee. They'll see it in checkout with the amount, Wes has it on the item page.
+Camille: Are we sure that's shipping?
+Dalia: That's what the drawings say.
+Camille: I'd like to see it on a phone before the thirteenth.
+Dalia: Ask Jonah. Okay, I hear you on the segments, I want to think about it over the weekend. Leave it as all users for now in the scheduler.
+Camille: The scheduler's default is how things happen.
+Dalia: I know how things happen, Camille.
+Gus: Ruin number two. Sellers hear "lower fees" and they've heard that before from other places, and they go looking for what we took away. If we don't say "buyers pay a small fee" in the same message, they'll find out from a buyer in a chat and it'll look like we hid it.
+Dalia: It's in the FAQ. Question two.
+Gus: Nobody reads question two.
+Dalia: Then you can say it out loud. In Columbus you say nothing, after the tenth you say it as plain as you want. Deal?
+Gus: Deal.
+Camille: Measurement. What's a win?
+Dalia: Seller sign-ups and new listings. I'd love sixty new sellers in the first week.
+Camille: And if buyers get weird?
+Dalia: Define weird.
+Camille: Complaint replies to the push. Rating. I can watch the replies in the hour after.
+Dalia: Watch the replies. If it's ugly you call me, don't Slack me, I'm in back to back on Friday.
+Gus: You're always in back to back on Friday.
+Dalia: Okay. FAQ. I need that final by Monday the ninth. Who's got the rate line?
+Camille: It still says the old buyer fee in the tracker, by the way. Row 14.
+Dalia: Ugh, I'll fix it. Five and one fifty.
+Camille: Please do, because somebody's going to copy from it.
+Dalia: Yep. Gus, the panel of top sellers, did you get quotes?
+Gus: Three. Renata's is the best one. "I'd list more if I felt like you were on my side." That's the whole thing, honestly.
+Dalia: Oh I love that. Can we use it?
+Gus: She said ask her after she sees it work.
+Dalia: Fair. Right, I have to run. Camille, you and I on Monday about the segments.
+=== 8
+title: 4.2 scope cut
+date: 6 15:00 15:35
+who: ishan, anneke, bashir, noor
+col: tech-release-gap
+topics: app_release, checkout, fee_display, fees
+planned: 9, 10, 11, 12, 13, 16
+---
+Noor: Cut was noon. I've got four things people still want in. Upload retry, dark mode contrast, RFD-2231, and somebody's typo. Typo's in, it's a string.
+Ishan: Dark mode?
+Noor: String plus a color. I'll allow it.
+Ishan: Upload retry is out, we agreed yesterday. So it's 2231.
+Anneke: Estimate's two days. Quote on cart open for the new checkout, loading state, retry state, both platforms. Plus a day of test that Noor doesn't have.
+Noor: I really don't.
+Bashir: Server side's nothing. It's the same call, earlier. The load's about three times what we have on that endpoint. Not a worry.
+Ishan: So what does it look like without it?
+Anneke: Open the item, no fee. Tap buy, address page, no fee. Payment sheet comes up and the total's higher than the number you've been looking at for two minutes. The row's there, it's labeled, it's exact. It's just on the last screen.
+Ishan: And on 4.1?
+Anneke: 4.1 has it on the cart page, because the old cart asks for the quote. So for a few days the older app's better than the new one, which is embarrassing.
+Bashir: Ship 4.1 to everyone, problem solved.
+Ishan: What share's on 4.2 on launch day?
+Noor: A few percent. I bump it Wednesday the eleventh, Thursday the twelfth, then wide on Friday the thirteenth. By the sixteenth it's nearly everybody.
+Ishan: So most people don't meet it for the first three days.
+Anneke: They meet it on day four. That's not better, it's later.
+Ishan: I know. I'm thinking about the date. If we hold 4.2, what do we lose?
+Noor: The new payments library. Old one stops being supported at the end of the month. I'd be nervous holding it much past the twentieth.
+Ishan: And if we hold the fee policy instead?
+Anneke: That's Rina.
+Ishan: That's Rina, and I've asked once, and it's a no. I can ask again with this.
+Anneke: Would you?
+Ishan: What's the ask? "Please move a company date because a row is one screen late." I don't have a number. If you could tell me it costs two points of completion I'd go up there now.
+Anneke: I can't tell you that. Nobody's measured it. I can tell you I'd be annoyed.
+Ishan: That's what I've got too.
+Bashir: Could we turn off the new checkout by flag and keep the rest of 4.2?
+Anneke: There's no flag for it. We took it out in September to simplify.
+Bashir: Simplify.
+Anneke: You approved it.
+Bashir: I approve a lot of things.
+Noor: I need an answer. I've got the store submission at four.
+Ishan: Okay. It's deferred to 4.3, target the week after next. The PRD line is technically met. I'm writing in the design doc that it's a known gap, that I made the call, and what we'd look for. Anneke, I want your name off it.
+Anneke: I don't want my name off it. I want it in.
+Ishan: It's not going in.
+Anneke: Then put down that I said so.
+Ishan: I will. Word for word. Are we telling Product?
+Anneke: Jonah should know.
+Ishan: I'll mention it at go / no-go.
+Noor: Will you?
+Ishan: It'll be on the list. Along with nineteen other things.
+Noor: I'm adding a line to my checklist. "Known gap, fee first shown on payment sheet, accepted by Ishan, RFD-2231."
+Ishan: That's fair. What do we watch?
+Anneke: Where people quit, by step, by version. If payment jumps on 4.2 and not on 4.1, that's us.
+Ishan: Can you see that daily?
+Anneke: From the sessions table, yes. Somebody has to look though.
+Ishan: You look.
+Anneke: I'm off Monday and Tuesday next week. My sister.
+Ishan: Then Bashir looks.
+Bashir: I'm doing the signing cert thing, but sure. I'll look.
+Noor: Submitting at four. Last call.
+Ishan: Submit it.
+=== 9
+title: Split Fees go / no-go
+date: 9 15:00 15:40
+who: theo, jonah, ishan, dalia, peter, marisol, rina
+col: prod-split-fees
+topics: launch, planning, fees
+planned: 10, 11, 12, 13
+---
+Theo: Forty minutes, seven areas. I'll call it, you say green, yellow, red, and one sentence. Tech.
+Ishan: Green. Fee service has been up in staging for four days with no errors. There's a list of known gaps in Noor's checklist, twenty items, none of them block.
+Theo: Anything on there I'd care about?
+Ishan: You'd care about several in a perfect world. Read the list.
+Theo: I'll read it tonight. Product.
+Jonah: Green. v1.3 is frozen. Small order question's still open, it's about one in four orders under twenty bucks, and we decided to launch without a cap.
+Marisol: Theo decided.
+Theo: I decided. Finance.
+Peter: Green on the rates. The model's done and it says what it says. I'd refer people to the note that goes with it.
+Rina: Is the revenue lift still what you sent me?
+Peter: On the assumptions stated, yes.
+Rina: Okay.
+Theo: Marketing.
+Dalia: Green green green. Seller email's scheduled for nine, in-app card's up at midnight, and there's more coming on Friday. The FAQ's final as of this morning.
+Marisol: The FAQ says the fee's shown before checkout. I want to check that's right, because my macros copy it.
+Theo: That's the requirement. R4.
+Marisol: I know it's the requirement. Is it what happens?
+Jonah: Wes's drawings have it on the item page, cart and review.
+Marisol: Anneke's not here?
+Ishan: She's out today and tomorrow. It's displayed before you pay, yes.
+Marisol: Okay. Before you pay. Fine, I'll leave the macro.
+Theo: Support.
+Marisol: Yellow. I'm short one from Thursday. I've got cover for double the fee tickets. If it's more than that I'll need people from your side of the house, and I'd like names now.
+Jonah: Me.
+Dalia: Gus.
+Marisol: Gus can have the nice ones.
+Theo: Legal.
+Jonah: Green, by email. Receipt wording's approved. They asked us to keep the old terms page up for thirty days.
+Theo: Last one, switch-back. If we need Classic again, what does it take?
+Ishan: A policy id change. Minutes. No release.
+Rina: Good. Who decides?
+Theo: I'd suggest me, you and Ishan. Any two.
+Peter: I'd like to be told before, not after. There'll be money to count.
+Theo: Told before. Yes.
+Rina: What would make you pull it?
+Theo: I don't have a hard number. Checkout completion's been about {{cc8|0}}. A few points down on day one wouldn't scare me, new fees make people pause. If it's down fifteen percent or more from the baseline week, Ishan's alarm goes off and we talk that day.
+Ishan: The alarm's on completion, and only on completion. Payout per order's next to it on the dashboard.
+Peter: It's in this morning's definitions. One alert. I'd rather argue about one.
+Rina: And if it's down ten percent for a week?
+Theo: Then it's a judgment call and you'll have my judgment.
+Rina: Okay.
+Peter: May I ask an odd question. Has anyone outside this company tried this?
+Theo: Split fees? Plenty of people charge both sides.
+Peter: I mean switched. From one to the other.
+Theo: I don't know. Jonah?
+Jonah: I looked at who charges what today. I didn't look at switches.
+Dalia: We've got some old research around, I'd have to dig. Not for today.
+Rina: Not for today. Anything else? Say it now.
+Marisol: Eat something tomorrow. All of you.
+Theo: Then it's go. Policy two at 12:01. I'll be up.
+Jonah: I'll be up.
+Ishan: I'll be asleep, and Bashir will be up.
+=== 10
+title: Launch day standup
+date: 10 11:00 11:25
+who: theo, jonah, marisol, camille, noor, bashir
+col: prod-split-fees
+topics: launch, support, checkout
+planned: 11, 13
+---
+Theo: Eleven hours in. Quick round. Bashir.
+Bashir: Fee service is boring. No errors, no quote mismatches. Two people tried to pay with a quote older than thirty minutes and got a new one, which is correct.
+Noor: 4.2's out to a sliver. No crash change. Store reviews, I've seen three, all about something else. One man's very upset about the icon.
+Jonah: What's wrong with the icon?
+Noor: It's "smug."
+Theo: Marisol.
+Marisol: {{feetixsofar10_11}} fee tickets by eleven. Yesterday all day was {{feetix9}}. So nothing much yet. Mostly "what's this." Two sellers wrote in to say thanks, which I'd like to frame because it's never happened.
+Camille: Seller email went at nine. Opens look good. I've had, like, forty replies, most of them hearts. One asked if buyers know.
+Theo: What'd you say?
+Camille: I said buyers see it in checkout. Which is what the FAQ says.
+Theo: Good. Jonah, the funnel.
+Jonah: It's early. By ten it was too few people to say. I'll say something tomorrow.
+Theo: Give me the bad guess.
+Jonah: A touch lower than a normal Tuesday. One point, maybe two. It's, what, a few hundred people.
+Theo: Okay. Nobody tweaks anything on that.
+Marisol: Can I raise the small orders now that it's live? I have a woman who bought an eight dollar kid's shirt and paid a dollar ninety on top. She's done the division. She sent me the division.
+Theo: I saw. It's a fair complaint.
+Marisol: Is there anything I can offer her?
+Theo: You can refund the fee as a courtesy, up to, let's say ten of those today. Tag them so we can count.
+Marisol: What tag?
+Theo: "Small order."
+Marisol: I'll use fees and charges with a note, I don't have a new tag and nobody's going to make me one by lunch.
+Jonah: I can make you one by Thursday.
+Marisol: By Thursday it'll be a habit. Never mind.
+Bashir: Is anyone else seeing the orders feed lag? It's a few minutes behind for me.
+Noor: It's always behind at eleven. The warehouse job runs.
+Theo: Is the warehouse job a thing that could make the numbers wrong?
+Bashir: Late. Not wrong.
+Theo: Okay. Camille, anything else from your side this week?
+Camille: It's on the Marketing calendar. Dalia's got the details, I'd ask her.
+Theo: I'll ask her. Noor, what's the 4.2 plan?
+Noor: A bit more tomorrow, a bit more Thursday, wide on Friday.
+Theo: Wide on a Friday?
+Noor: I noticed that this morning too. I raised it. Ishan's view is that the store doesn't know what day it is.
+Theo: The store doesn't. We do, though. We'd be three days into a fee change.
+Noor: They're separate things that happen to the same people in the same week.
+Theo: Hm. Can you move wide to Monday?
+Noor: I could. It's Ishan's call, and the old payments library's got an end date.
+Theo: I'll ask him. Put it down as an open question for me.
+Jonah: You've got four of those now.
+Theo: I'm aware, thank you.
+Marisol: Who's on after six tonight from Product?
+Jonah: Me till nine.
+Marisol: Bring snacks.
+Theo: Same time tomorrow. Nice work, honestly. It's a calm launch.
+Noor: Don't say calm.
+=== 11
+title: Launch check-in, two full days
+date: 12 16:00 16:30
+who: theo, jonah, ishan, dalia, lucia, marisol
+col: prod-split-fees
+topics: launch, checkout, payouts, support
+planned: 13, 16
+---
+Theo: Two full days in the bag, third one running. Lucia, read us the five.
+Lucia: Completion, {{cc10}} Tuesday and {{cc11}} yesterday, base week was {{cc_base}}. Orders, {{orders10}} and {{orders11}}, base is about {{orders_base}} a day. Payout per order, {{pp10}} and {{pp11}}, base {{pp_base}}. Item price, {{ip10}}, {{ip11}}, base {{ip_base}}. Tickets, {{tix10}} and {{tix11}}, base {{tix_base}}.
+Theo: So completion's down about two points, then about five and a half.
+Lucia: Yes. It's still above where the alarm would sit, that's fifteen percent off, so around fifty-three.
+Ishan: Fifty-two point seven.
+Lucia: Thank you.
+Dalia: Okay but it's a launch. People are learning it. Seller side's great, we've had a really good week for sign-ups.
+Marisol: What's good?
+Dalia: I'll get you the number. Gus has it. It felt good.
+Theo: What worries me isn't the level, it's that the second day's worse than the first. I'd expected the reverse. Day one is when people are startled.
+Jonah: Veterans Day, though. Yesterday was a half holiday.
+Theo: Does that make people buy fewer clothes?
+Jonah: I don't know. I'm offering it.
+Ishan: Nothing on the server side. Errors are in the usual band. Speed's fine.
+Theo: Is there anything different about who's checking out?
+Ishan: Different how?
+Theo: New people, returning people, iPhone, Android.
+Jonah: I cut it by platform. iPhone's down more than Android over the two days. I don't know why, and it could be noise. I haven't cut anything else.
+Lucia: I can do states, tenure, seller tier. Takes me an afternoon.
+Theo: Do that, please. Monday's okay.
+Lucia: Payout per order's the one Peter keeps asking about. We cut the seller fee, it ought to go up about six percent if prices hold. It's down five.
+Theo: Item price is the reason, right? It's lower.
+Lucia: It's lower. I can't tell you why it's lower. Could be mix. Wednesday had a lot of kids' stuff.
+Dalia: Back to school's over.
+Lucia: I didn't say it was a theory, Dalia.
+Marisol: My tickets are fine. {{feetix11}} yesterday, I said I could cover double, it's more than triple, and we're coping because Jonah's been typing. But the tone is changing. Tuesday was "what is this." Today it's "I'm not paying this."
+Theo: Because of the amount?
+Marisol: They don't say. Mostly they say it once and log off.
+Jonah: I'll read a batch tonight.
+Theo: We said three full days before anyone touches anything. That's tomorrow morning. Does anybody want to break that?
+Ishan: No. I'd want to know what we'd be touching.
+Dalia: No, and we've got a big day tomorrow.
+Marisol: I'd like to break it. But I can't tell you what with, so.
+Theo: Okay. Jonah, the three-day check from the requirements, is that moving?
+Jonah: Yeah, it's on my list. It'll be tomorrow or the weekend.
+Theo: Then we meet Monday the sixteenth with all of it. If the alarm goes before that, we meet before that.
+Ishan: It won't go on noise. Fifteen's a lot.
+Theo: Famous last words. Thanks, all.
+=== 12
+title: Incident call: checkout drop
+date: 13 20:30 21:10
+who: rina, theo, ishan, dalia, peter, marisol, anneke
+col: tech-incident
+topics: incident, checkout, support
+planned: 14, 16
+---
+Rina: Thirty minutes. Ishan, facts.
+Ishan: Checkout completion at 8 pm is {{ccsofar13_20}} for the day. A normal day is {{cc_base|0}}. The alarm went at 2 this afternoon on the rolling number. Servers are healthy, payments are healthy. The drop's on the buyer's side of the glass.
+Rina: Orders?
+Ishan: We're getting plenty of starts. {{startssofar13_17}} by five. They're not finishing.
+Peter: Payout per order is {{ppsofar13_20}} as of eight. The base week was {{pp_base}}. I want to repeat that we lowered the seller fee.
+Marisol: {{feetixsofar13_20}} fee tickets as of eight. I've got three people on it and Jonah.
+Dalia: Sellers are writing to Gus directly. They're saying offers are coming in low. I don't have a count.
+Rina: I said no causes. I'm going to hold to that, because I can hear five of them coming. What can we turn off tonight?
+Theo: The policy. All buyers back to Classic, or some of them.
+Ishan: All of them is one change. Half is also one change. The buyer groups exist already, A and B, random.
+Rina: Why would we do half?
+Ishan: Because if we turn it all off and tomorrow's better, we won't know if it's the fee, or the weekend, or something else that moved today. Half tells us.
+Marisol: Half the people keep getting hurt so we can learn something.
+Ishan: Yes.
+Marisol: I want to make sure someone said that.
+Theo: I'm with Marisol in my gut and Ishan in my head. If it isn't the fee and we roll back, we've thrown away the launch and we still have the problem.
+Rina: How long would half need?
+Peter: We take about eight hundred starts a day. Four hundred a side. If the gap's anything like today you'd see it in two days.
+Ishan: Three to be decent about it.
+Dalia: So Monday.
+Rina: Anneke, you've been quiet.
+Anneke: I've got one thing I'm checking in the sessions table. I don't have it yet, the warehouse is behind. I'd rather not say half a thing on a call like this.
+Rina: Tomorrow?
+Anneke: Tomorrow morning.
+Rina: Peter, what does a week of this cost us?
+Peter: I won't give you a number tonight. Fee revenue's lower than base today, but not by as much as you'd think, because each order carries the buyer fee. The sellers are the ones losing.
+Rina: That's worse.
+Peter: I think so too.
+Rina: Is there anything else of ours that's live and making this louder?
+Dalia: We've got messages out today. I can look at pulling things.
+Rina: Look tonight.
+Dalia: Okay.
+Theo: What do we tell people? Customers, I mean.
+Marisol: The truth? "We're seeing problems with checkout and we've paused the new fee for some buyers while we look."
+Dalia: "Some buyers" is going to make a person ask which.
+Marisol: Then they'll ask.
+Rina: Use Marisol's. Decision. Half pause at midnight. Group B back on Classic. Ishan owns it, Bashir does the switch. We meet tomorrow at ten with whatever exists.
+Ishan: One rule please. No app changes this weekend, no prompts, no experiments. If two things move I can't read it.
+Theo: Agreed.
+Rina: And nobody writes a theory in the company channel. Incident channel, facts. Theories tomorrow, out loud.
+Marisol: Can I get two more people on tickets tomorrow?
+Rina: You can get me from nine till noon.
+Marisol: I'm going to hold you to that.
+Peter: Are we telling sellers anything tonight?
+Rina: Not until we can tell them something true. Go eat.

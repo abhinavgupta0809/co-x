@@ -1,0 +1,22 @@
+/* Access screen */
+.ac { display: grid; gap: 16px; }
+.ac h2 { font-size: 18px; }
+.ac h3 { font-size: 15px; }
+.ac-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 2px; }
+.ac-row { display: flex; align-items: center; justify-content: space-between; gap: 10px 16px; flex-wrap: wrap; padding: 10px 0; border-top: 1px solid var(--line); }
+.ac-row:first-child { border-top: 0; }
+.ac-main { display: grid; gap: 2px; min-width: 0; flex: 1 1 260px; }
+.ac-main .muted { font-size: 12.5px; }
+.ac-rooms { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 12px; }
+.ac-room { background: var(--sunk); border-radius: 16px; padding: 14px; display: grid; gap: 8px; align-content: start; min-width: 0; }
+.ac-room p { font-size: 12.5px; }
+.ac-reads { list-style: none; margin: 4px 0 0; padding: 0; display: grid; gap: 6px; }
+.ac-reads li { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 2px 8px; align-items: center; font-size: 13px; }
+.ac-reads li > span:first-child { font-weight: 600; overflow-wrap: anywhere; }
+.ac-reads li > .muted { grid-column: 1; font-size: 12px; }
+.ac-reads li > .chip { grid-column: 2; grid-row: 1 / span 2; }
+.ac-note { font-size: 12.5px; }
+.ac-act { display: grid; gap: 2px; padding: 9px 0; border-top: 1px solid var(--line); font-size: 13.5px; }
+.ac-act:first-child { border-top: 0; }
+.ac-act .muted { font-size: 12px; }
+@media (max-width: 600px) { .ac-row .seg { width: 100%; } .ac-row .segbtn { flex: 1; } }

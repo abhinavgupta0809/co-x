@@ -1,0 +1,59 @@
+Meeting: Rollback decision
+Date: Thursday, November 19, 2026
+Time: 15:00 to 15:40 Eastern
+Attendees: Rina Castellan (CEO), Theo Marlowe (VP Product), Ishan Veras (VP Tech), Dalia Okafor (VP Marketing), Peter Lindqvist (VP Data and Finance), Marisol Quan (Head of Support)
+Recording owner: Rina Castellan
+Item: rf-mtg-17
+Notice: Synthetic. Refoldly is a fictional company. Auto transcript, lightly cleaned.
+
+Rina: I'd like to finish this in half an hour. Theo, your recommendation.
+Theo: Full rollback at midnight, Classic for everyone. Rebate tomorrow. Then we take ten days and do a proper look back.
+Rina: Against?
+Ishan: None.
+Dalia: None. Wish it'd been Monday.
+Marisol: None. Same.
+Peter: For, with the rebate attached. I wouldn't support one without the other.
+Rina: Numbers, quickly.
+Ishan: Paused group, fourteenth through eighteenth, 55.8%. Live, 46.1%. Nearly ten points, every day, same direction.
+Peter: Payout per order, same days. $27.42 paused, $25.37 live. Base is $32.60. Both are down, the live one by more.
+Rina: Why is paused down?
+Peter: Item prices. The better listings are gone and they're gone for everyone.
+Rina: Will they come back?
+Dalia: Some said they would. I'd like to be able to call them tonight and say it's done.
+Rina: You can call them tonight and say it's done tomorrow.
+Dalia: I'll take it.
+Rina: Options on the rebate.
+Peter: A, two dollars per Split sale. B, three. C, make-whole, which we can't compute cleanly. I recommend B.
+Rina: Theo, you wanted to raise something.
+Theo: Buyers paid the fee. We're sending money to sellers. I think somebody should say out loud why.
+Rina: Okay. Why?
+Peter: Buyers saw the total before paying and many left. Those who stayed accepted it. Anyone who objects can get it back through Support, and that's dozens of people so far. Sellers were told they'd earn more and earned less, without a choice.
+Theo: The 4.2 people saw it on the last screen.
+Rina: I hear you. Sellers first. If a buyer asks, give it back, no argument. Marisol, can you do that?
+Marisol: With a macro and a limit, yes.
+Rina: No limit. Through the end of the month.
+Peter: May I have a limit?
+Rina: Twenty-five dollars a person.
+Peter: Thank you.
+Rina: Ishan, the mechanics.
+Ishan: Policy 5 at 12:00. Both groups. Same as Classic, new id so the history's clean. Noor tests iOS and Android on 4.1 and 4.2. The rollback plan's in the folder. I'd ask that nobody schedule anything for tomorrow morning.
+Rina: And the screen?
+Ishan: RFD-2231 goes in 4.3. With no buyer fee it doesn't show anything, but I don't want it to be missing the next time.
+Theo: If there's a next time.
+Rina: There'll be one. Not this month. I'm going to say something and I'd like it minuted. The date was mine. I gave the tenth to the board in October. I knew it when you asked me for the seventeenth, Theo, and I didn't tell you why. If I had, you'd have fought me, and you'd have been right to.
+Theo: I might not have fought.
+Ishan: I'd have fought.
+Rina: I know you would. Last night I told Halvorsen the same thing.
+Dalia: Thank you for saying it.
+Rina: Marisol, staffing for tomorrow.
+Marisol: Full house, plus Jonah, plus two from Dalia's side.
+Rina: Plus me, nine to noon again.
+Marisol: You're slow, but you're polite.
+Rina: I'll take slow. Peter, rebate batch tomorrow afternoon, money by?
+Peter: Tuesday the twenty-fourth.
+Rina: Dalia, the seller note. Short. Don't make it cute.
+Dalia: No cute. "We got this wrong. Fees are back to what they were. Three dollars for every sale since the tenth, no need to ask."
+Rina: That's the note. Send me nothing else.
+Peter: "Every Split Fees sale." Paused buyers' orders were on Classic, so "every sale since the tenth" isn't quite right.
+Dalia: Ugh. Yes. Thank you.
+Rina: Good catch. Done. Go.

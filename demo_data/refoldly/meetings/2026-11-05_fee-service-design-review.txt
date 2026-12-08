@@ -1,0 +1,61 @@
+Meeting: Fee service design review
+Date: Thursday, November 5, 2026
+Time: 15:30 to 16:15 Eastern
+Attendees: Ishan Veras (VP Tech), Anneke Visser (Staff Engineer, Mobile), Bashir Nouri (Backend Engineer, Payments), Noor Haddad (Release and QA Manager)
+Recording owner: Ishan Veras
+Item: rf-mtg-06
+Notice: Synthetic. Refoldly is a fictional company. Auto transcript, lightly cleaned.
+
+Ishan: Design doc, draft two. Anneke's the author, everyone else is here to be unpleasant.
+Anneke: Quick shape. Fee service takes item price and buyer id, looks up the policy that applies, returns two line items and a quote id. The quote id's good for thirty minutes. Payment won't take a charge without a live quote.
+Bashir: Thirty minutes is long. If we flip the policy at midnight you've got people paying the old one till half past.
+Anneke: That's on purpose. If we showed you a price, you get that price.
+Ishan: Agreed. Nobody's bill changes while they're holding it.
+Noor: How do I test midnight?
+Bashir: There's a clock override in staging.
+Noor: Is there a clock override in staging that works?
+Bashir: There will be by tomorrow.
+Ishan: Policy lookup. I want it keyed on policy id and buyer group, even though we only have one group today.
+Anneke: It's there. Group's on the user record. A or B, half and half, assigned at random. Right now both map to the same policy.
+Ishan: Good. We may never use it. I want it anyway.
+Bashir: You always want it anyway.
+Ishan: And I'm right about one time in three, which pays for the other two. Rounding?
+Anneke: Server, half up, once, after the flat part. App prints the string.
+Bashir: I lost that one.
+Anneke: You lost it gracefully.
+Noor: Edge cases. Zero dollar item?
+Anneke: Not allowed, minimum listing's five.
+Noor: Offer accepted after the cart was quoted?
+Anneke: New quote. Old one's voided.
+Noor: Two items from two sellers in one cart?
+Bashir: We don't do multi-seller carts.
+Noor: I know. I'm asking what happens if somebody finds a way.
+Bashir: Two quotes, two flat fees. Which is mean, but correct.
+Noor: I'll write that down as "mean but correct."
+Ishan: Now the app. Where do we ask for the quote?
+Anneke: Old cart, the one in 4.0 and 4.1, asks when the cart opens, because that's where shipping's computed. New checkout in 4.2 is a different flow. Address, then payment. It asks when the payment sheet comes up.
+Ishan: So later.
+Anneke: Later, yes. The new flow doesn't have a cart page in the old sense. I can add a call earlier, it's a couple of days with both platforms and the loading states. It's RFD-2231.
+Ishan: Cut's tomorrow noon.
+Anneke: I know when the cut is.
+Noor: Is 2231 a must?
+Anneke: The PRD says the buyer sees it before they commit. On the payment sheet they do see it before they tap pay. So strictly it passes.
+Ishan: Strictly.
+Anneke: I don't like strictly.
+Bashir: I could have it done Monday.
+Ishan: Monday's after the cut, and it's a checkout change with three days of soak instead of five. Tuesday's the launch.
+Noor: If you put a checkout change in after the cut I'd mark the release red. I'm not being difficult, that's just the rule.
+Ishan: Let's not decide tired. Scope meeting tomorrow afternoon. Anneke, bring the estimate. Bashir, bring what it'd break.
+Anneke: And load. If the item page asks too, that's maybe forty times the calls.
+Ishan: The item page isn't happening this release. I'll tell Wes.
+Anneke: I'll tell Wes. He'll take it better from me.
+Bashir: He won't take it well from anyone.
+Ishan: Monitoring. What do we alarm on?
+Bashir: Fee service errors, latency, quote mismatches.
+Ishan: Anything on checkout completion itself?
+Bashir: That's a product metric.
+Ishan: It's a metric. Put an alarm on it. Fifteen percent under baseline, baseline's the week before launch.
+Bashir: Who gets paged?
+Ishan: Me. Then we'll find out how many false ones there are.
+Noor: Dashboard or pager?
+Ishan: Both. Okay, out of time. Doc's approved with the section 6 question open.

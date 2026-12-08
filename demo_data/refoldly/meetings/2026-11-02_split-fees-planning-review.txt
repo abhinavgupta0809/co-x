@@ -1,0 +1,61 @@
+Meeting: Split Fees planning review
+Date: Monday, November 2, 2026
+Time: 10:00 to 10:50 Eastern
+Attendees: Theo Marlowe (VP Product), Jonah Feld (Senior PM, Checkout), Ishan Veras (VP Tech), Dalia Okafor (VP Marketing), Peter Lindqvist (VP Data and Finance)
+Recording owner: Theo Marlowe
+Item: rf-mtg-01
+Notice: Synthetic. Refoldly is a fictional company. Auto transcript, lightly cleaned.
+
+Theo: Okay, we've got fifty minutes and I'd like to use forty. v0.8 is on the screen. Seller fee goes from 15% to 10%, buyer pays 4% plus a dollar. Who hates it?
+Peter: I don't hate it. I can't support it. At that buyer rate we take in less per order than I'd need to call this anything but a discount.
+Theo: How much less?
+Peter: I'd rather not do it live.
+Jonah: You're going to do it live.
+Peter: On a forty dollar item, Classic gives us six dollars. Ten percent gives us four. Your buyer fee gives us two sixty. So six sixty against six. That's before anything goes wrong.
+Dalia: That's more, though? You said less.
+Peter: I said less than I'd need. Sixty cents is a rounding error with a launch attached to it.
+Ishan: Can I ask the boring one. Do we charge the buyer fee on shipping?
+Theo: No. Item price only.
+Ishan: And on refunds it comes back in full, flat part included?
+Theo: I'd assumed yes.
+Peter: So had I, and I'd like it written down. If we keep the dollar on a refund we'll be in an argument with every card network by Christmas.
+Jonah: I'll put it in the requirements. Full refund includes the whole buyer fee.
+Dalia: Can we talk about who tells sellers, because I've got Columbus on Saturday and I'm going to be standing in a room with forty of them.
+Theo: You tell them nothing on Saturday.
+Dalia: I know that. I'm asking who tells them on the tenth. Is it the app, is it an email, is it me with a megaphone?
+Theo: App notice at launch, email the same morning. You own both.
+Dalia: Fine. Then I need the final number by Thursday, not Friday, because the email needs two reviews and one of them is Marisol, and she's, you know.
+Jonah: Thorough.
+Dalia: Thorough. Thank you.
+Ishan: My turn. There's a new checkout in 4.2. The cut is Friday noon. Fee service is a server thing and doesn't care about the app, but the screens do care. I've got Anneke and Bashir and that's all I've got. If the buyer side changes again after Thursday I can't promise the app.
+Theo: It'll change once more. Then it's frozen.
+Ishan: Once.
+Theo: Once. I said decimals, not shape.
+Peter: Rina said decimals until Thursday.
+Theo: So Thursday. Peter, give me a buyer fee that makes you comfortable, and I'll tell you whether I can look a buyer in the eye.
+Peter: Five percent and a dollar fifty.
+Dalia: Ooh.
+Theo: On a fifteen dollar shirt that's two and a quarter. That's, uh. That's fifteen percent of the shirt.
+Jonah: Do we cap it? Or drop the flat part under twenty bucks?
+Peter: Then you've lost the part that pays for the small orders.
+Theo: I don't want to settle the small orders here. Jonah, look at how many orders are under twenty and bring it to me. If it's big we revisit.
+Jonah: Can it wait till after launch?
+Theo: No. Well. Bring me the number and I'll decide if it waits.
+Ishan: Are we testing this on a slice first? Ten percent of buyers, a week?
+Theo: I'd love to. With the tenth as the date we don't have the week.
+Ishan: Why is it the tenth?
+Theo: Rina's date. I asked, she said it holds.
+Ishan: That isn't a reason, it's a, whatever. Fine. But I want the switch to be a policy id, so we can turn it off without a release.
+Theo: Agreed. That one's not negotiable from my side either.
+Dalia: What does the seller see in their payout screen, by the way? Do they see the new number right away?
+Jonah: Yes, seller fee line changes the moment the policy does.
+Dalia: Okay, good, because that's the happy part.
+Peter: Are we measuring anything on day one? I don't want to hear "it went well."
+Theo: Checkout completion, orders, payout per order, tickets. Same four every morning.
+Peter: And average item price.
+Theo: Five every morning.
+Jonah: I'll set that up with Lucia.
+Peter: With Lucia and me. We own the definitions. One dashboard, please, not six.
+Theo: So: shape is yes. Decimals by Thursday. Ishan gets one more change. Dalia owns the notice. Small orders is open, and nobody leaves thinking it's closed.
+Ishan: And the slice test?
+Theo: Open too. I don't love it either.

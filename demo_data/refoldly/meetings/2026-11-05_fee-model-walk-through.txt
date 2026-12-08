@@ -1,0 +1,55 @@
+Meeting: Fee model walk-through
+Date: Thursday, November 5, 2026
+Time: 11:00 to 11:40 Eastern
+Attendees: Peter Lindqvist (VP Data and Finance), Lucia Prieto (Data and Finance Analyst)
+Recording owner: Peter Lindqvist
+Item: rf-mtg-05
+Notice: Synthetic. Refoldly is a fictional company. Auto transcript, lightly cleaned.
+
+Peter: Start me at the Assumptions tab, please. Slowly.
+Lucia: Okay. C4 is orders per day, 490. C5 is average item, $38.40. Both October, both tied to the ledger. C6 is conversion change, zero, every month. C7 is item price change, zero, every month. C8 is the refund rate, three percent.
+Peter: Where did you get three?
+Lucia: October was three point one. I rounded, I can un-round.
+Peter: Un-round it. Now the revenue tab.
+Lucia: Classic is fifteen percent of the item, so $5.76. Split is ten percent, three eighty-four, plus five percent, one ninety-two, plus the one fifty. $7.26. Difference is a dollar fifty an order.
+Peter: Which is the flat fee, in effect. The two percentages cancel and we're left with the flat part.
+Lucia: Huh. Yes. I hadn't said it to myself that way.
+Peter: It's worth a sentence in the narrative. All of the lift is the dollar fifty. Go on.
+Lucia: Times 490, times thirty, $22,050 a month. Call it 26%.
+Peter: And conversion is flat throughout.
+Lucia: Flat throughout. That's the part I'd want to show a range on. If completion goes down three points, or five, what happens?
+Peter: What would you base the range on?
+Lucia: Nothing. I'd just draw it.
+Peter: Then it's a picture of a guess. I don't like putting a number next to a thing we've never measured. People remember the number.
+Lucia: But zero's a number too.
+Peter: Zero is the absence of a claim.
+Lucia: I don't think it reads like that, Peter. I think it reads like "Finance says nothing happens."
+Peter: Hm.
+Lucia: I could do a break-even instead. How far could orders drop before we're worse off than Classic. That's not a guess, it's only division.
+Peter: That's better. How long would it take?
+Lucia: An hour. It's the bigger question of where it goes. If it's on the summary tab somebody will ask why, and you'll be in a meeting about it.
+Peter: When does Theo need it?
+Lucia: He asked for the model last night. I told him Friday morning.
+Peter: Then we leave it out of this version and state clearly that the base is held steady. I'll write it in the note in plain words. If somebody gives me an elasticity, I'll run it.
+Lucia: Who'd give you one?
+Peter: Product. Or Marketing. Somebody must have looked at what buyers do when a fee appears.
+Lucia: Has anybody asked them?
+Peter: I asked Theo for his inputs. He gave me rates.
+Lucia: So, no.
+Peter: I'm conscious of how this sounds. But I've been given the rates and a date, and a model with a made-up curve is worse than one that says what it doesn't know.
+Lucia: Okay. I'm going to keep the break-even in my own copy.
+Peter: Please do.
+Lucia: Refunds. Under Split we give the buyer fee back, so a refund costs us more than under Classic. It's small. Three percent of orders, three-something each.
+Peter: Put it in as its own row. I want to see it even when it's small.
+Lucia: And rebates, discounts, anything like that?
+Peter: None planned. Leave the row and put zero.
+Lucia: That's three zeros now.
+Peter: Lucia.
+Lucia: I'm only counting. Cash timing: seller payouts go out three to five days after the sale either way, so there's no timing difference, except we hold the buyer fee a little.
+Peter: Immaterial. Who else has the workbook?
+Lucia: You, me, and I'll put a note in the finance channel. Read-only for everyone else.
+Peter: Tomorrow I'll send Rina and Theo the headline with the caveat attached. In the same paragraph, not underneath it.
+Lucia: They're going to read the first sentence.
+Peter: They're adults.
+Lucia: They're adults in a hurry.
+Peter: Noted. Un-round the refund rate and send it to me by four.

@@ -1,0 +1,59 @@
+Meeting: Split Fees retro
+Date: Tuesday, November 24, 2026
+Time: 13:00 to 13:50 Eastern
+Attendees: Theo Marlowe (VP Product), Jonah Feld (Senior PM, Checkout), Ishan Veras (VP Tech), Anneke Visser (Staff Engineer, Mobile), Dalia Okafor (VP Marketing), Peter Lindqvist (VP Data and Finance), Lucia Prieto (Data and Finance Analyst), Marisol Quan (Head of Support)
+Recording owner: Theo Marlowe
+Item: rf-mtg-18
+Notice: Synthetic. Refoldly is a fictional company. Auto transcript, lightly cleaned.
+
+Theo: House rules. We talk about what we knew and when, not who's smart. Jonah's typing. Alert's off since yesterday, so let's do this while it still stings.
+Jonah: I've got five things on the board. One, pass-through didn't happen. Two, the fee showed on the last screen in 4.2. Three, Keep More went to buyers. Four, the model held conversion flat. Five, the date.
+Peter: I'd add a six. Nobody owned the sum of one to five.
+Jonah: Six, nobody owned the sum.
+Theo: How much was each?
+Lucia: You can't split it cleanly. I can give you the screen, because we've got two app versions on the same day. Under Split on Friday, 4.2 finished 43.6% and 4.1 finished 60.5%. So the late screen's most of the completion drop.
+Peter: Of completion. Not of payout.
+Lucia: Not of payout. I agree.
+Anneke: So if I'd got two more days, would we be sitting here?
+Ishan: I'd decided. It isn't yours.
+Anneke: I'm asking the question though.
+Theo: I think we'd be sitting here a few weeks later. Quieter. Prices still wouldn't have come down, and buyers would still have paid more. 4.1 was only a point or two under, but item price on 4.1 was drifting too.
+Lucia: A little. I wouldn't hang a hat on it.
+Dalia: I disagree with Theo. If it'd been on the item page from the start I think people shrug. I've seen it, people accept fees they see early.
+Marisol: Buyers shrug. Do sellers get paid more?
+Dalia: They get ninety percent.
+Marisol: Of what, though.
+Dalia: Right. Okay.
+Peter: I dispute the sentence in the draft that says the fee caused most of it. We know the live group did worse. We don't know how much of the paused group's gap was listings leaving, which the fee also caused, only indirectly.
+Jonah: I'll write "the late screen explains most of the completion drop. We can't split the payout drop."
+Peter: I can sign that.
+Theo: What worked?
+Ishan: The switch. Policy ids, groups on the user record. Minutes to pause, minutes to roll back.
+Marisol: Having one person from Product typing tickets. Jonah learned more in two nights than from any read-out.
+Jonah: I learned I type slowly.
+Peter: The rebate. 2,692 rows, no errors, and it was unasked for.
+Dalia: Yeah. Six of nine sellers I called brought that up before I did.
+Theo: What did we have that we didn't use?
+Marisol: Q6.
+Anneke: My objection in section 6. It's in the doc word for word. Nobody outside Tech had read the doc.
+Peter: Lucia's break-even. She'd worked it out on the fifth and I left it off.
+Dalia: Camille. Twice.
+Ishan: Noor, about Friday.
+Theo: That's six people who had it right. Nothing joined them up.
+Jonah: So what's the change? I don't want "communicate better."
+Ishan: For anything that touches price: one page, five boxes. Every assumption with a name on it, and who'd notice if it's wrong.
+Marisol: And someone from outside the team reads it.
+Peter: And a break-even, always, even an ugly one.
+Dalia: And no all-users send in the same week as a price change.
+Theo: And a slice test. I gave that up too easily.
+Anneke: And the fee on the item page. Not "before they commit."
+Theo: And that. Jonah, are those actions or feelings?
+Jonah: Four of them are actions. Owners go in the doc.
+Theo: Does anyone want to try again? Rina asked me.
+Peter: Not this quarter.
+Dalia: Sellers would want to be asked first.
+Ishan: I'd do it behind a slice. I'd actually like to.
+Theo: Okay. If it starts it'd be the thirtieth, and it starts with a blank page and no date. And somebody please look at whether anyone else has tried this. I said that before launch too, and I never followed it up.
+Dalia: I'll look in the research folder.
+Theo: Thanks. Pie?
+Jonah: Pie's tomorrow.

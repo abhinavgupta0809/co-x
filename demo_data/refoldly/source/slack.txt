@@ -1,0 +1,144 @@
+=== T01 | product-split-fees | prod-split-fees | fees, launch
+theo 2 09:05 | planning review at 10, room 3. v0.8 is pinned. bring objections, not adjectives
+jonah 2 09:07 | does it need to cover the bulk seller thing or are we parking that
+theo 2 09:11 | parking. (I'll regret it)
+=== T02 | checkout-eng | tech-checkout | fees, checkout
+bashir 2 14:20 | fee service skeleton is up in staging. policy id in, two line items out. don't look at the naming
+anneke 2 14:26 | I looked at the naming
+bashir 2 14:26 | I know you did
+=== T03 | general | ceo-company | offsite, office
+rina 3 08:40 | polls are open till 8 tonight in PA. go vote, take whatever time you need
+wes 3 08:52 | also someone left a whole rotisserie chicken in the second floor fridge and it's not a drill
+=== T04 | product-research | prod-research | research, seller_pricing
+marisol 3 11:02 | survey closed. [[212::seller survey sample size]] responses. the open text is better than the numbers honestly
+jonah 3 11:09 | favorite?
+marisol 3 11:12 | "I price it at what the last one went for minus a dollar so mine goes first." like nine versions of that
+=== T05 | dm-finance | fin-private | pay
+peter 4 17:10 | Lucia, the comp band review (file name Tolliver) stays with you and me until Rina signs. Please move it off the shared drive today.
+=== T06 | dm-marketing | mkt-off | vendor, legal
+dalia 4 18:22 | ok the Juniperra situation: she's posting our clothes without the agreement signed. do NOT reply to her, legal has it, I'll tell you when
+=== T07 | dm-product | prod-off | hiring
+theo 5 08:45 | Marisol, about swapping one agent req for a content person. I've called it the Halfmoon swap in my notes. Nothing's agreed and Peter hasn't seen it, so not a word please
+=== T08 | dm-marketing | mkt-private | vendor
+dalia 5 12:30 | Camille between us: I'm not renewing Cobaltine when the agency contract's up in January. they're lovely and they're slow. don't let it change how you work with them this month
+=== T09 | product-split-fees | prod-split-fees | fees, versions
+jonah 5 16:15 | v1.3 is out. buyer fee is 5% + $1.50 now, NOT the old one. seller 10%. if you have v0.8 open please close the tab
+gus 5 16:21 | tab closed. was the old one in the meetup handout
+jonah 5 16:22 | gus
+gus 5 16:24 | it was not in the meetup handout. it was nearly in the meetup handout
+=== T10 | release-train | tech-platform | app_release
+noor 5 15:02 | 4.2 cut is tomorrow at noon. anything not merged goes to 4.3 and no I can't hold it for lunch
+anneke 5 15:10 | upload retry isn't going to make it
+noor 5 15:11 | ok. 4.3. thank you for saying it today and not tomorrow at 11:58
+=== T11 | checkout-eng | tech-release-gap | fees, checkout, fee_display
+anneke 6 16:31 | so RFD-2231 goes to 4.3. fee line on the old cart page works because 4.1's cart already asks for a quote. new checkout doesn't until you hit the last screen
+ishan 6 16:38 | It's deferred, with my name on it. Cut date beats polish. Note it in the design doc, section 6
+bashir 6 16:40 | for the record I could've done it by Wednesday
+ishan 6 16:41 | Wednesday is after the cut.
+=== T12 | launch-gtm | mkt-campaign | campaign, launch
+camille 6 12:10 | Keep More banner sizes are in the folder, 11 of them, I'm seeing double
+dalia 6 12:14 | they're GORGEOUS. the green one for the push pls
+camille 9 10:20 | reminder the push on the 13th is set to all users. last chance to split out buyers @plan:13
+dalia 9 10:24 | keeping it one send. love you for asking twice
+=== T13 | ops-platform | tech-platform | infra, incident_minor
+anneke 7 09:52 | image uploads are erroring. anyone near a laptop? it's every large photo
+noor 7 09:58 | seeing it. listing flow is basically dead for android
+bashir 7 10:31 | on it, sorry, was poolside and not in the fun way
+bashir 7 13:05 | fixed. expired cert on the old bucket
+=== T14 | seller-community | mkt-sellers | events, seller_community
+gus 7 15:40 | columbus meetup done. 41 people came, 38 rsvp'd. renata's denim talk ran 25 min over and nobody left
+dalia 7 15:46 | 41!!!! did the pretzels survive
+gus 7 15:47 | we had hummus this time. I grew as a person
+=== T15 | fees-finance | fin-fee-model | finance_model, fees
+lucia 5 13:12 | Peter asked me to put it here: the workbook assumes flat conversion all 12 months. it's cell C6 on the Assumptions tab if you want to play with it
+peter 5 13:30 | Please play with a copy.
+=== T16 | support-floor | prod-support | support, launch
+marisol 9 16:05 | macros for tomorrow are approved. three of them. please don't improvise about money, ping me instead
+marisol 9 16:06 | and eat dinner before your shift on the 10th, I mean it @plan:10
+=== T17 | product-split-fees | prod-split-fees | launch
+theo 10 00:08 | policy 2 is live. first order with a buyer fee just went through, [[$14::first Nov 10 order, item price in orders table]]
+jonah 10 00:09 | going to bed. nobody touch anything
+=== T18 | checkout-eng | tech-platform | app_release, infra
+noor 10 06:14 | 4.2 is rolling, small slice. crash free is fine
+bashir 10 11:40 | fee service p95 is 80ms, we budgeted [[200::latency budget in ms]]. I'd like a small parade
+=== T19 | launch-gtm | mkt-launch | seller_community, launch
+gus 10 13:02 | seller chat is all clapping emojis. one guy posted a screenshot of his payout with a crown on it
+dalia 10 13:05 | framing that
+=== T20 | general | ceo-company | launch
+rina 11 08:30 | Day one done. Thank you. Veterans Day today, if you're off, be off.
+=== T21 | support-floor | prod-support | support, fees
+marisol 11 17:20 | fee questions yesterday: {{feetix10}}. today will be a bit more. nobody's on fire
+=== T22 | fees-finance | fin-data | revenue, fees
+lucia 12 09:50 | item price again: {{ip11}} yesterday, {{ip10}} the day before. base week was {{ip_base}}
+peter 12 09:58 | Two days is a pattern in a gossip column. Let's see tomorrow.
+=== T23 | product-split-fees | prod-split-fees | launch, checkout
+jonah 12 10:02 | completion yesterday {{cc11}}. base {{cc_base}}. lower, not crazy
+theo 12 10:15 | three full days before we touch anything, we said. (I'm watching it too)
+=== T24 | release-train | tech-platform | app_release
+noor 13 08:02 | 4.2 wide release is on. most people will have it by lunch
+=== T25 | launch-gtm | mkt-campaign | campaign, launch
+camille 13 12:01 | Keep More push is out to everyone
+camille 13 14:40 | replies are... not great. a lot of "keep more of what"
+dalia 13 14:43 | on calls till 4, forward me the worst ten?
+=== T26 | support-floor | prod-support | support, fees, incident
+marisol 13 16:50 | queue check: close to half of it is fees. I need two more people tonight
+marisol 13 17:04 | {{feetixsofar13_17}} fee tickets since midnight. all of yesterday was {{feetix12}}
+jonah 13 17:06 | I can do 6 to 9. tell me what to say
+=== T27 | incident-nov13 | tech-incident | incident, checkout
+ishan 13 17:20 | Opening this channel. Facts only in here. Completion so far today {{ccsofar13_17}}, we'd expect about {{cc_base|0}}.
+noor 13 17:24 | server errors are normal. nothing's down. people are just stopping
+anneke 13 17:26 | I've got something to check, back in an hour
+bashir 13 21:02 | pause switch tested in staging, group B only. flipping at midnight
+=== T28 | incident-nov13 | tech-incident | incident, experiment
+bashir 14 00:03 | group B is on policy 4. group A still on 3. verified with two test buyers each
+lucia 14 09:20 | Friday's numbers are in email. short version: 4.2 finished {{cc42_13}}, 4.1 finished {{cc41_13}}
+anneke 14 09:31 | yeah. it's where the fee shows. 2231
+jonah 14 09:40 | so 4.1 people saw the same fee and mostly bought anyway?
+anneke 14 09:42 | they saw it earlier
+=== T44 | product-split-fees | prod-split-fees | seller_pricing, fees
+jonah 14 10:15 | pulled it. listings live at launch that have dropped their price since: {{repriced_13}} of {{live_at_launch}}
+theo 14 10:31 | ok. I need to go for a walk
+=== T29 | seller-community | mkt-sellers | seller_churn, seller_community
+gus 14 18:20 | someone just messaged me mid-pull. coats, all of them. I'm a bit sick about it
+dalia 14 18:31 | call her not text
+=== T30 | incident-nov13 | tech-incident | incident, experiment
+lucia 17 09:12 | pause read, 14th through 16th: paused group {{ccB_14_16}}, live group {{ccA_14_16}}. same days, same app mix
+ishan 17 09:20 | That's the answer to "is it the fee." It isn't the whole answer. Paused still isn't back to {{cc_base|0}}.
+theo 17 09:24 | people remember a bad checkout. (also the good listings are gone)
+=== T31 | fees-finance | fin-recovery | rebate, payouts
+lucia 18 15:05 | rebate math draft is in the folder. B is three bucks a sale
+peter 18 15:30 | Thank you. Nobody quote a total until the batch has run.
+=== T32 | random | ceo-company | office
+wes 18 12:12 | who ordered 40 tote bags that say "refoldy"
+gus 18 12:15 | in my defense the proof was small
+=== T33 | general | ceo-company | rollback
+rina 19 18:10 | Decision made: full rollback at midnight, seller rebate tomorrow. Full note in the morning. Please don't post about it tonight. @plan:20
+=== T34 | incident-nov13 | tech-incident | rollback
+bashir 20 00:02 | policy 5 live for everyone. rolled back
+noor 20 00:06 | checked iOS and android, 4.1 and 4.2. no fee line anywhere. going to sleep
+=== T35 | support-floor | prod-support | support, rebate
+marisol 20 18:40 | payout questions today are mostly "what is this three dollars." best question we've had all month
+=== T36 | seller-community | mkt-sellers | seller_community, rebate
+gus 21 10:05 | renata relisted one jacket. one! she said the other two are "on probation"
+dalia 21 10:09 | honestly fair
+=== T37 | checkout-eng | tech-platform | infra
+anneke 24 08:15 | checkout alert cleared overnight. yesterday was the second day inside 10%
+bashir 24 08:17 | do I get my weekend back retroactively
+=== T38 | product-split-fees | prod-fees-retro | rollback, research
+jonah 24 16:20 | retro doc is up. please fight in the comments and not in here
+peter 24 16:41 | I dispute the line that says the fee caused most of it. We don't know the share. Commented.
+wes 24 16:44 | I dispute the font
+=== T39 | fees-finance | fin-recovery | rebate, payouts
+lucia 24 10:02 | rebate money left at 9. {{rebate_n}} payments
+=== T40 | random | ceo-company | office
+lucia 28 09:10 | black friday: {{orders27}} orders, best day of the month
+gus 25 15:30 | whoever's still here, pie in the kitchen. it's store bought, I'm not a hero
+=== T41 | release-train | tech-platform | app_release, fee_display
+noor 25 11:00 | 4.3 in review with the stores. 2231 is in it. yes I checked twice
+=== T42 | seller-community | mkt-sellers | events
+gus 28 17:30 | holiday market: sold 61 pieces off one table, 5 sellers, zero arguments
+dalia 28 17:38 | PROUD
+=== T43 | product-fees2 | prod-fees2 | fees_2, fees
+theo 30 09:02 | new channel. Fees 2.0. draft's thin on purpose
+jonah 30 09:10 | first question for the group: what do we already know that we forgot
+theo 30 09:13 | that's the whole project honestly

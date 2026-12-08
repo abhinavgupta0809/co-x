@@ -1,0 +1,55 @@
+Meeting: Investigation review
+Date: Monday, November 16, 2026
+Time: 10:00 to 10:50 Eastern
+Attendees: Theo Marlowe (VP Product), Ishan Veras (VP Tech), Dalia Okafor (VP Marketing), Peter Lindqvist (VP Data and Finance), Lucia Prieto (Data and Finance Analyst), Anneke Visser (Staff Engineer, Mobile)
+Recording owner: Ishan Veras
+Item: rf-mtg-14
+Notice: Synthetic. Refoldly is a fictional company. Auto transcript, lightly cleaned.
+
+Ishan: Two full days of half pause. Lucia.
+Lucia: Saturday and Sunday together. Paused group finished 54.8%, live group 46.3%. That's about eight and a half points. Same app mix, same days, random groups.
+Ishan: So the fee's real, whatever else is real.
+Theo: And paused is still under base.
+Lucia: 62.0% is base, so paused is about seven points under. That's the part I can't pin on the policy.
+Dalia: People are cross. I'd be cross. You don't un-see it.
+Peter: May I ask what "cross" is in units?
+Dalia: One-star reviews, Peter. Rating was 4.5 before launch, it was 3.2 on Saturday.
+Peter: From how many ratings?
+Lucia: Fifty-ish a day. It moves around. It isn't moving around that much though.
+Anneke: There's also stock. Gus says the good listings went. 88 Friday, 143 Saturday, 160 Sunday. Base is 11 a day. The ones leaving average around eighty dollars. If you take the coats off the shelf you sell more t-shirts.
+Lucia: Which drops payout per order for both groups. They're all shopping the same shelf.
+Theo: That's a good point. So group B isn't a clean "before."
+Ishan: It was never going to be. It's a clean comparison between the groups. It's not a time machine.
+Peter: I need to say my part. The model held conversion flat. I said it in the note but I also put a number on the front page. I've asked for it to be marked superseded.
+Theo: It wasn't only you. My 60% was the reason yours could look flat.
+Peter: I didn't know about your sixty.
+Theo: It's in the PRD.
+Peter: I had the rates. I never had the PRD.
+Dalia: I didn't have it either. I had "Theo's team's done the thinking," and I never asked what the thinking was.
+Anneke: I had the screen and I didn't know you were sending a push.
+Ishan: I knew about the push and the wide release. I didn't put them in the same sentence.
+Dalia: Camille did. I overruled her.
+Theo: So five of us each had a fifth of it.
+Peter: And the date. I'd like to understand why the date couldn't move.
+Ishan: That's not for this room.
+Theo: It's kind of for this room. But okay, not today.
+Dalia: Keep More's off, by the way. Since last night. I should've pulled it Friday.
+Ishan: Thank you. Does that mean something else moved over the weekend, for the read?
+Dalia: It was off at six on Sunday.
+Ishan: Both groups saw the same thing, so it's fine for the gap. It's not fine for the level.
+Lucia: I'll mark it.
+Theo: What do we recommend? Fix or roll back?
+Anneke: If you fix the screen, 4.2 starts behaving like 4.1. 4.1 under Split was 60.5% on Friday, so a point and a half under base. That's the optimistic case.
+Peter: And sellers?
+Anneke: I don't know about sellers.
+Peter: With prices where they are, the buyer still pays more and somebody absorbs it. A nicer screen doesn't change who.
+Theo: I think the honest answer is the fix makes it a smaller mistake.
+Dalia: Sellers won't wait for a screen. Gus has people on the phone every night.
+Ishan: The fix lands about the 26th for most people. Rollback is one line.
+Theo: I'd like three more days of data and then I'd like to be told to roll back, by which I mean I'd like to recommend it on Thursday.
+Ishan: Why not now?
+Theo: Because Peter needs to cost a rebate. If we roll back without one we've just taken the money.
+Peter: I can have options by Wednesday night.
+Ishan: Then Thursday the nineteenth. I'd go sooner, I'm on record.
+Dalia: Me too.
+Theo: Noted, both. Also I have to write something to everyone tonight about the PRD. I'd rather it came from me.

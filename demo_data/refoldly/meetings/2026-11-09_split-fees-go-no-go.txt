@@ -1,0 +1,60 @@
+Meeting: Split Fees go / no-go
+Date: Monday, November 9, 2026
+Time: 15:00 to 15:40 Eastern
+Attendees: Theo Marlowe (VP Product), Jonah Feld (Senior PM, Checkout), Ishan Veras (VP Tech), Dalia Okafor (VP Marketing), Peter Lindqvist (VP Data and Finance), Marisol Quan (Head of Support), Rina Castellan (CEO)
+Recording owner: Theo Marlowe
+Item: rf-mtg-09
+Notice: Synthetic. Refoldly is a fictional company. Auto transcript, lightly cleaned.
+
+Theo: Forty minutes, seven areas. I'll call it, you say green, yellow, red, and one sentence. Tech.
+Ishan: Green. Fee service has been up in staging for four days with no errors. There's a list of known gaps in Noor's checklist, twenty items, none of them block.
+Theo: Anything on there I'd care about?
+Ishan: You'd care about several in a perfect world. Read the list.
+Theo: I'll read it tonight. Product.
+Jonah: Green. v1.3 is frozen. Small order question's still open, it's about one in four orders under twenty bucks, and we decided to launch without a cap.
+Marisol: Theo decided.
+Theo: I decided. Finance.
+Peter: Green on the rates. The model's done and it says what it says. I'd refer people to the note that goes with it.
+Rina: Is the revenue lift still what you sent me?
+Peter: On the assumptions stated, yes.
+Rina: Okay.
+Theo: Marketing.
+Dalia: Green green green. Seller email's scheduled for nine, in-app card's up at midnight, and there's more coming on Friday. The FAQ's final as of this morning.
+Marisol: The FAQ says the fee's shown before checkout. I want to check that's right, because my macros copy it.
+Theo: That's the requirement. R4.
+Marisol: I know it's the requirement. Is it what happens?
+Jonah: Wes's drawings have it on the item page, cart and review.
+Marisol: Anneke's not here?
+Ishan: She's out today and tomorrow. It's displayed before you pay, yes.
+Marisol: Okay. Before you pay. Fine, I'll leave the macro.
+Theo: Support.
+Marisol: Yellow. I'm short one from Thursday. I've got cover for double the fee tickets. If it's more than that I'll need people from your side of the house, and I'd like names now.
+Jonah: Me.
+Dalia: Gus.
+Marisol: Gus can have the nice ones.
+Theo: Legal.
+Jonah: Green, by email. Receipt wording's approved. They asked us to keep the old terms page up for thirty days.
+Theo: Last one, switch-back. If we need Classic again, what does it take?
+Ishan: A policy id change. Minutes. No release.
+Rina: Good. Who decides?
+Theo: I'd suggest me, you and Ishan. Any two.
+Peter: I'd like to be told before, not after. There'll be money to count.
+Theo: Told before. Yes.
+Rina: What would make you pull it?
+Theo: I don't have a hard number. Checkout completion's been about 62%. A few points down on day one wouldn't scare me, new fees make people pause. If it's down fifteen percent or more from the baseline week, Ishan's alarm goes off and we talk that day.
+Ishan: The alarm's on completion, and only on completion. Payout per order's next to it on the dashboard.
+Peter: It's in this morning's definitions. One alert. I'd rather argue about one.
+Rina: And if it's down ten percent for a week?
+Theo: Then it's a judgment call and you'll have my judgment.
+Rina: Okay.
+Peter: May I ask an odd question. Has anyone outside this company tried this?
+Theo: Split fees? Plenty of people charge both sides.
+Peter: I mean switched. From one to the other.
+Theo: I don't know. Jonah?
+Jonah: I looked at who charges what today. I didn't look at switches.
+Dalia: We've got some old research around, I'd have to dig. Not for today.
+Rina: Not for today. Anything else? Say it now.
+Marisol: Eat something tomorrow. All of you.
+Theo: Then it's go. Policy two at 12:01. I'll be up.
+Jonah: I'll be up.
+Ishan: I'll be asleep, and Bashir will be up.

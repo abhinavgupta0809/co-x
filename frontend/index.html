@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Co-X</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Crect width=%2232%22 height=%2232%22 rx=%228%22 fill=%22%230071E3%22/%3E%3Ctext x=%2216%22 y=%2221%22 font-family=%22system-ui%22 font-size=%2213%22 font-weight=%22700%22 fill=%22white%22 text-anchor=%22middle%22%3ECX%3C/text%3E%3C/svg%3E">
+  <meta name="description" content="Co-X: a shared workspace where a team asks questions across its own Slack, email, meetings and documents, with sources.">
+  <script>
+    // Apply the saved theme before first paint so there's no flash.
+    try { const t = localStorage.getItem('cox-theme'); if (t === 'light' || t === 'dark') document.documentElement.dataset.theme = t; } catch (e) {}
+  </script>
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/app.css">
+  <link rel="stylesheet" href="css/views/sources.css">
+  <link rel="stylesheet" href="css/views/access.css">
+  <link rel="stylesheet" href="css/views/topics.css">
+  <link rel="stylesheet" href="css/views/chat.css">
+  <link rel="stylesheet" href="css/views/home.css">
+  <link rel="stylesheet" href="css/views/data.css">
+  <link rel="stylesheet" href="css/views/competition.css">
+  <link rel="stylesheet" href="css/views/draft.css">
+</head>
+<body>
+  <div class="app">
+    <aside class="rail" id="rail" aria-label="Views"></aside>
+    <div class="mainwrap">
+      <header class="topbar"><div class="wrap in" id="topbar"></div></header>
+      <main class="wrap" id="main" tabindex="-1">
+        <div class="loading"><span class="spin" aria-hidden="true"></span>Loading Co-X…</div>
+      </main>
+    </div>
+  </div>
+  <div id="drawer"></div>
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+  <noscript><p style="padding:20px">Co-X needs JavaScript turned on.</p></noscript>
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>

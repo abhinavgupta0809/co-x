@@ -1,0 +1,55 @@
+Meeting: Half-pause readout, reforecast and rebate options
+Date: Wednesday, November 18, 2026
+Time: 11:00 to 11:45 Eastern
+Attendees: Peter Lindqvist (VP Data and Finance), Lucia Prieto (Data and Finance Analyst), Theo Marlowe (VP Product)
+Recording owner: Peter Lindqvist
+Item: rf-mtg-16
+Notice: Synthetic. Refoldly is a fictional company. Auto transcript, lightly cleaned.
+
+Peter: Two parts. Where did the payout go, and what would we give back. Lucia.
+Lucia: I tried to split Friday's payout drop into price and fee. Base week, average item $38.35, seller keeps eighty-five percent, $32.60. Friday, average item $29.19, seller keeps ninety, $26.27. So the fee cut alone would've added about a dollar ninety an order. The lower item price took away about eight twenty-five.
+Theo: So it's not close.
+Lucia: It's not close. And of the item price drop I can say some is mix. Fewer big orders. I can't say how much is mix and how much is people offering less for the same coat, because each thing only sells once. There's no same coat.
+Peter: Could you estimate it?
+Lucia: By category. If I hold the category mix to the base week, I get part of the drop back. It's a rough cut and it wouldn't survive you.
+Peter: Then label it rough and keep it out of the note.
+Theo: I'd like it in the note, labeled rough.
+Peter: I've had my fill of labeled guesses this month, Theo.
+Theo: That's fair. Keep it out.
+Lucia: The half pause through yesterday. Completion, paused 55.5%, live 46.3%. Payout per order, paused $27.28, live $25.48.
+Theo: So I can say the fee costs sellers the difference between those two.
+Peter: You can't. Both groups buy off one set of listings. When the live group drives a coat away, the paused group can't buy it either. The gap understates it.
+Theo: Then what's the right number?
+Lucia: There isn't one. Completion I'd defend. Payout I'd describe.
+Peter: The definition stays as it was on the ninth, too. Nobody changes a metric in the week we need it.
+Peter: The rebate.
+Lucia: Through yesterday there's around twenty-five hundred Split Fees orders, I'll count again on the day. Option A two dollars, option B three dollars, option C make-whole.
+Theo: What does a make-whole look like?
+Lucia: Each seller's October average payout per order, minus what they got. A third of them have no October. Some are up, because they sold one nice thing. Do we take money back from those people?
+Theo: Obviously not.
+Lucia: So then it's a floor, and it gets expensive, and I can't explain it on one line.
+Peter: And B?
+Lucia: Three dollars. Under Split the buyer fee averaged about three dollars an order, so you can say "we're giving sellers roughly what we charged buyers."
+Theo: That's neat. Is it true?
+Lucia: It's about three oh nine. I'd say roughly.
+Peter: I'd say nothing of the kind in public. It invites the buyer to ask why it isn't coming to them.
+Theo: Huh. Why isn't it?
+Peter: I beg your pardon?
+Theo: Why isn't it going to the buyers? They're who paid it.
+Peter: They saw a total and agreed to it. The sellers didn't agree to lower offers.
+Theo: I'm not sure a buyer on 4.2 would put it that way.
+Peter: Buyers who complain are getting refunds through Support. I'd cost that separately.
+Lucia: Fee complaint refunds are in the refund table, it's dozens, not hundreds.
+Theo: Okay. I'll leave it, but I'd like it raised tomorrow. Rina should say no to it, not us.
+Peter: Agreed.
+Theo: What about revenue? If we go back to Classic we're at fifteen percent of a smaller item.
+Lucia: Right. Yesterday fees were $1,849 against $2,872 in the base. Going back doesn't fix that the next day. Price has to come back, and price comes back when the coats come back.
+Peter: I'd plan on two to three weeks. I can't support that with anything but judgment.
+Theo: Labeled?
+Peter: Very labeled.
+Lucia: Do I build the batch for B now?
+Peter: Build it, don't run it. Friday the twentieth if it's approved. And no totals in chat until it has run.
+Lucia: People will ask.
+Peter: They may ask. A number that changes twice is worse than one that arrives late.
+Theo: You should put that on a mug.
+Lucia: He's got it on a mug.

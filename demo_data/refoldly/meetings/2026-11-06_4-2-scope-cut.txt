@@ -1,0 +1,59 @@
+Meeting: 4.2 scope cut
+Date: Friday, November 6, 2026
+Time: 15:00 to 15:35 Eastern
+Attendees: Ishan Veras (VP Tech), Anneke Visser (Staff Engineer, Mobile), Bashir Nouri (Backend Engineer, Payments), Noor Haddad (Release and QA Manager)
+Recording owner: Ishan Veras
+Item: rf-mtg-08
+Notice: Synthetic. Refoldly is a fictional company. Auto transcript, lightly cleaned.
+
+Noor: Cut was noon. I've got four things people still want in. Upload retry, dark mode contrast, RFD-2231, and somebody's typo. Typo's in, it's a string.
+Ishan: Dark mode?
+Noor: String plus a color. I'll allow it.
+Ishan: Upload retry is out, we agreed yesterday. So it's 2231.
+Anneke: Estimate's two days. Quote on cart open for the new checkout, loading state, retry state, both platforms. Plus a day of test that Noor doesn't have.
+Noor: I really don't.
+Bashir: Server side's nothing. It's the same call, earlier. The load's about three times what we have on that endpoint. Not a worry.
+Ishan: So what does it look like without it?
+Anneke: Open the item, no fee. Tap buy, address page, no fee. Payment sheet comes up and the total's higher than the number you've been looking at for two minutes. The row's there, it's labeled, it's exact. It's just on the last screen.
+Ishan: And on 4.1?
+Anneke: 4.1 has it on the cart page, because the old cart asks for the quote. So for a few days the older app's better than the new one, which is embarrassing.
+Bashir: Ship 4.1 to everyone, problem solved.
+Ishan: What share's on 4.2 on launch day?
+Noor: A few percent. I bump it Wednesday the eleventh, Thursday the twelfth, then wide on Friday the thirteenth. By the sixteenth it's nearly everybody.
+Ishan: So most people don't meet it for the first three days.
+Anneke: They meet it on day four. That's not better, it's later.
+Ishan: I know. I'm thinking about the date. If we hold 4.2, what do we lose?
+Noor: The new payments library. Old one stops being supported at the end of the month. I'd be nervous holding it much past the twentieth.
+Ishan: And if we hold the fee policy instead?
+Anneke: That's Rina.
+Ishan: That's Rina, and I've asked once, and it's a no. I can ask again with this.
+Anneke: Would you?
+Ishan: What's the ask? "Please move a company date because a row is one screen late." I don't have a number. If you could tell me it costs two points of completion I'd go up there now.
+Anneke: I can't tell you that. Nobody's measured it. I can tell you I'd be annoyed.
+Ishan: That's what I've got too.
+Bashir: Could we turn off the new checkout by flag and keep the rest of 4.2?
+Anneke: There's no flag for it. We took it out in September to simplify.
+Bashir: Simplify.
+Anneke: You approved it.
+Bashir: I approve a lot of things.
+Noor: I need an answer. I've got the store submission at four.
+Ishan: Okay. It's deferred to 4.3, target the week after next. The PRD line is technically met. I'm writing in the design doc that it's a known gap, that I made the call, and what we'd look for. Anneke, I want your name off it.
+Anneke: I don't want my name off it. I want it in.
+Ishan: It's not going in.
+Anneke: Then put down that I said so.
+Ishan: I will. Word for word. Are we telling Product?
+Anneke: Jonah should know.
+Ishan: I'll mention it at go / no-go.
+Noor: Will you?
+Ishan: It'll be on the list. Along with nineteen other things.
+Noor: I'm adding a line to my checklist. "Known gap, fee first shown on payment sheet, accepted by Ishan, RFD-2231."
+Ishan: That's fair. What do we watch?
+Anneke: Where people quit, by step, by version. If payment jumps on 4.2 and not on 4.1, that's us.
+Ishan: Can you see that daily?
+Anneke: From the sessions table, yes. Somebody has to look though.
+Ishan: You look.
+Anneke: I'm off Monday and Tuesday next week. My sister.
+Ishan: Then Bashir looks.
+Bashir: I'm doing the signing cert thing, but sure. I'll look.
+Noor: Submitting at four. Last call.
+Ishan: Submit it.

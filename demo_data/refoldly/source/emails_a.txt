@@ -1,0 +1,446 @@
+=== 1
+from: theo
+to: ishan, dalia, peter, rina
+date: 1 19:42
+subject: Split Fees: numbers to argue with before tomorrow
+col: prod-split-fees
+topics: fees, launch
+planned: 2, 10
+---
+Evening all, sorry for the Sunday note.
+
+For tomorrow's planning review, here's where v0.8 landed (it's the version Jonah and I finished Friday):
+
+- seller fee 15% -> 10%
+- buyer fee [[4%::v0.8 draft fee, superseded by v1.3]] plus [[$1.00::v0.8 draft fee, superseded by v1.3]], on every order
+- Classic stays in the config so we can switch back by policy id
+
+I expect us to move on the buyer side. Peter already thinks it's too thin, and he's probably right (don't let that go to your head, Peter).
+
+What I need tomorrow: a yes or no on the shape, not the decimals. Two questions I can't answer alone. How fast can checkout show a second fee line on both platforms? And who owns telling sellers?
+
+Theo
+=== 2
+from: rina
+to: theo, ishan, dalia, peter
+date: 2 07:31
+subject: Re: Split Fees: numbers to argue with before tomorrow
+col: ceo-company
+topics: fees, launch
+planned: 10
+---
+Shape is fine. Argue decimals until Thursday, not after.
+
+The 10th holds. I know that's tight. Bring me the plan that fits it and tell me what falls out.
+
+R
+=== 3
+from: ishan
+to: noor, anneke, bashir
+date: 2 11:06
+subject: App 4.2 contents and the phased release
+col: tech-platform
+topics: app_release, infra
+planned: 10, 16
+---
+Three things.
+
+1. 4.2 goes to the stores for review by Friday. Phased release starts Tuesday the 10th. We control the percentage per day and I'd like to be at everyone by the 16th.
+2. 4.0 is still about 5% of visits. [[5%::Ishan's round estimate of 4.0 visits, database share is about 5.5%]] is enough that we can't drop its API yet.
+3. Image upload. The retry queue isn't done. If it isn't merged by Thursday it goes out in 4.3. I won't hold the train for it.
+
+Noor owns the go / no-go checklist. If it's not on her list it isn't in the release.
+
+Ishan
+=== 4
+from: peter
+to: theo
+cc: lucia
+date: 2 16:20
+subject: Inputs for the fee model
+col: fin-ops
+topics: fees, finance_model
+planned: 4
+---
+Theo,
+
+To have a model ready for Wednesday I need the following from your side, in writing please:
+
+1. Final seller and buyer rates. v0.8 uses a [[4%::v0.8 draft fee, superseded by v1.3]] buyer fee. I won't model two versions.
+2. Whether the buyer fee is refunded with the order. I've assumed yes.
+3. Whether top sellers get any special rate.
+
+For reference, October averaged [[490::October average from Finance's close, before the database window]] orders a day at an average item price of [[$38.40::October average from Finance's close, before the database window]]. Lucia reconciled both to the ledger.
+
+Regards,
+Peter
+=== 5
+from: dalia
+to: gus, camille
+date: 2 17:55
+subject: seller meetup in Columbus, who's in?
+col: mkt-sellers
+topics: events, seller_community
+planned: 7
+---
+Gus, Camille,
+
+Columbus is Saturday the 7th, 11 to 3, at the old print shop on Gay Street. We've got [[38::RSVP count from the event page]] RSVPs and Renata (the one who sells the mended Levi's) said she'll do a short talk on photographing denim. She's SO good at this.
+
+Need: one of you to bring the garment rack, someone to own name tags, and snacks that aren't just pretzels this time.
+
+No fee talk from us yet please. If somebody asks, "we'll have news soon" and leave it.
+
+xo D
+=== 6
+from: rina
+to: peter
+date: 3 08:12
+subject: Lease counter
+col: ceo-off
+topics: office
+---
+Landlord came back at the same rent with two free months. I want three and the right to sublet. Don't mention Marrowgate to anyone, if they hear we're touring it we lose the leverage.
+
+R
+=== 7
+from: peter
+to: theo, ishan, dalia, rina
+cc: lucia, jonah, marisol
+date: 9 09:20
+subject: Metric definitions for launch week
+col: fin-data
+topics: metrics, data_quality, launch
+planned: 10
+---
+All,
+
+Dashboards and definitions sit with Lucia and me, so before tomorrow, here is what each number means. Please use these words and no others.
+
+- Checkout start: one row in checkout_sessions. Opening a cart twice is two starts.
+- Checkout completion: completed starts over all starts, by the day the checkout began.
+- Item price: what the buyer agreed to pay, not the list price. Shipping is never in it.
+- Seller payout per order: item price less the seller fee, sale payouts only, by the day of the order. Refunds don't change it.
+- Fee revenue: buyer fee plus seller fee, before refunds.
+- Refunds: by the day the money went back, which is not the day of the order.
+- Baseline: the mean of the seven daily values for November 3 to 9. It's frozen tonight and I won't re-open it.
+
+One alert, on checkout completion only. It turns on at 15% below baseline and off after two days running within 10%. Payout per order is shown next to it and doesn't trigger anything. Dalia asked for an alert on rating too. With about thirty ratings a day I'd be paging people about noise.
+
+If your own sheet disagrees with the dashboard, send me the sheet. Don't average the two.
+
+Regards,
+Peter
+=== 8
+from: theo
+to: marisol, jonah
+date: 4 09:25
+subject: Wording for the survey read-out
+col: prod-research
+topics: research, seller_pricing
+---
+Marisol, Jonah,
+
+The seller survey came back at [[212::seller survey sample size]] responses, which is decent for us. Before we quote it anywhere, please carry the question text with the percentage. "Would you be open to a lower seller fee?" isn't a finding, it's a birthday present.
+
+The one I'd pay attention to is Q6, where most sellers say they set prices by looking at what similar things sold for, and hardly any mention our fee. I don't fully know what that does to us yet. (I'd like it in the appendix, not the headline, until Jonah's had a look.)
+
+T
+=== 9
+from: anneke
+to: ishan
+cc: bashir
+date: 4 13:48
+subject: fee service: where rounding lives
+col: tech-checkout
+topics: fees, checkout, rounding
+---
+Ishan,
+
+Bashir and I disagree and it's going to bite us if we leave it.
+
+Bashir wants the app to compute the buyer fee for display and the server to compute it for the charge. I want the server to compute it once and the app to print whatever string it's handed. With 5% plus a flat amount you'll get one-cent differences on odd prices and then Support gets screenshots.
+
+I'm going with server-only unless you say otherwise by tonight. It costs us one extra call on the cart screen.
+
+A
+=== 10
+from: ishan
+to: anneke
+cc: bashir
+date: 4 21:17
+subject: Re: fee service: where rounding lives
+col: tech-checkout
+topics: fees, checkout, rounding
+---
+Server only. Round half up, to the cent, once, after adding the flat part. Put it in the design doc so we don't have this talk in January.
+
+Bashir, your point about the extra call is fair. Cache it for the cart's lifetime.
+
+Ishan
+=== 11
+from: wes
+to: jonah, theo
+date: 5 10:02
+subject: Fee line, third round
+col: prod-research
+topics: design, fee_display
+---
+Third round is in the design notes. Short version for people who won't open it:
+
+- Item page: small line under the price. "+ buyer fee" with the amount, not a tooltip.
+- Cart: its own row, same weight as shipping.
+- Review: same row, no surprises.
+
+We tested it on five people in the hallway. Four noticed the fee on the item page and kept going. The one who didn't notice it there was annoyed later. I know five people is five people!
+
+Wes
+=== 12
+from: marisol
+to: theo
+date: 5 15:37
+subject: Support staffing for launch week
+col: prod-support
+topics: support, launch
+planned: 10, 12
+---
+Theo,
+
+We run about {{tix3}} tickets a day right now ({{tix3}} on Tuesday, {{tix4}} yesterday) and five of those are fee questions. I can cover double the fee questions without overtime. I can't cover ten times.
+
+So two asks. Macros approved by Monday, and a person on your side who answers within an hour on the 10th when we don't know. I don't want my team guessing about money.
+
+Also: Dev starts maternity leave on the 12th. We knew that, I'm just reminding everybody it's the same week.
+
+Marisol
+=== 13
+from: peter
+to: rina
+cc: theo
+date: 6 08:50
+subject: Fee model complete
+col: fin-fee-model
+topics: fees, finance_model, revenue
+---
+Rina, Theo,
+
+The fee model is complete and the workbook is in the Finance folder with a short narrative.
+
+Headline: at [[490::October average from Finance's close, before the database window]] orders a day and an average item of [[$38.40::October average from Finance's close, before the database window]], revenue per order goes from [[$5.76::model: 15% of $38.40]] to [[$7.26::model: 10% plus 5% of $38.40 plus $1.50]]. That is [[$22,050::model: $1.50 x 490 orders x 30 days]] a month, or [[26%::model: 7.26 / 5.76]] more.
+
+Please note what the model is and isn't. It's a rate change applied to a steady base. Conversion is held flat in every month, and so is the item price. I had no evidence to do otherwise in the time available. If somebody gives me an elasticity I'll put it in.
+
+Regards,
+Peter
+=== 14
+from: dalia
+to: camille
+date: 6 11:29
+subject: Keep More is a go!!
+col: mkt-campaign
+topics: campaign, launch, fees
+planned: 10, 13
+---
+Camille!
+
+Rina signed off on the line. "Keep More of every sale." It's short, sellers get it in one second, and the top-seller panel loved it.
+
+Plan: paid social from the 10th, seller email on the 10th, and the big one, the push to all buyers and sellers, Friday the 13th at noon (yes yes, I know, Friday the 13th). Budget is [[$18,000::campaign budget, stated assumption]] through the end of the month.
+
+Can you get the push built in both sizes by Tuesday? And please no asterisks on the creative. If we need an asterisk we've got the wrong line.
+
+D
+=== 15
+from: camille
+to: dalia
+date: 6 16:44
+subject: Re: Keep More is a go!!
+col: mkt-campaign
+topics: campaign, launch
+planned: 10, 13
+---
+Push is built, both sizes. One worry and then I'll stop.
+
+The push goes to buyers too. For a buyer, "lower fees" isn't what happens on the 13th, they get a new fee. I'd cut buyers from the send or write them a different line. Segmenting it is twenty minutes of work.
+
+Your call, I'm just the one who reads the replies.
+
+Camille
+=== 16
+from: bashir
+to: noor
+cc: anneke
+date: 7 13:20
+subject: image uploads failing since about 9 this morning
+col: tech-platform
+topics: infra, incident_minor
+---
+Noor, storage started refusing large uploads around 9. Expired signing cert on the old bucket. I've pointed new uploads at the second region, errors are dropping now. It isn't related to 4.2 or fees.
+
+Will write it up Monday. I was at my kid's swim meet for the first forty minutes, so thank Anneke for noticing.
+
+Bashir
+=== 17
+from: rina
+to: rina
+date: 8 20:15
+subject: notes to self, offsite
+col: ceo-private
+topics: offsite
+planned: 14
+---
+Offsite. Not the lake house again. Ask Tamsin at Quillhaven about January, 12 people, two nights.
+
+Talk to Ishan about coaching before the new year. He'll say no the first time.
+
+Draft the December letter by the 14th.
+=== 18
+from: theo
+to: ishan, dalia, peter, marisol, rina
+date: 9 18:05
+subject: Split Fees go / no-go: we're go
+col: prod-split-fees
+topics: launch, fees
+planned: 10
+---
+All,
+
+We're go for tomorrow, Tuesday Nov 10. Switch flips at 12:01 am Eastern, fee policy 2, all buyers.
+
+Final rates (v1.3, please delete older copies): seller 10%, buyer 5% plus $1.50. I still see the old [[4%::v0.8 draft fee, superseded by v1.3]] in the GTM tracker, Dalia, row 14.
+
+Our baseline week is clean: checkout completion was {{cc8}} yesterday and it's been within a point of that all week, and nothing strange in tickets apart from Saturday's uploads. If we see something odd I'd like us to look at three full days before anybody touches anything. Launches are noisy.
+
+Thank you. Truly. This was nine days of real work.
+
+Theo
+=== 19
+from: noor
+to: ishan, anneke, bashir
+date: 10 08:15
+subject: 4.2 phased release: day 1
+col: tech-platform
+topics: app_release
+planned: 11, 12, 13
+---
+4.2 is live at a small slice on both stores as of 6:10 am. Crash-free sessions look normal so far. Next steps if nothing burns: bigger slices Wednesday the 11th and Thursday the 12th, then the wide one on Friday the 13th.
+
+I'm not a fan of a wide release on a Friday. Writing that down so I can point at it.
+
+Noor
+=== 20
+from: gus
+to: dalia
+date: 10 14:50
+subject: first seller reactions
+col: mkt-sellers
+topics: seller_community, launch, fees
+---
+Calling it: happy. I've got the group chat open and it's mostly clapping hands. Renata says she'll list the three jackets she's been sitting on.
+
+Two people asked if there's a catch. I said sellers pay 10% instead of 15% and buyers pay a small fee now. One wrote back "ok so who eats that." I didn't have a great answer.
+
+Gus
+=== 21
+from: lucia
+to: peter
+date: 11 10:20
+subject: day one numbers
+col: fin-data
+topics: fees, revenue
+---
+Peter, yesterday, full day, from the orders table: {{orders10}} orders, fee revenue {{fr10|0}}, which is {{fpo10}} an order. Baseline week was {{fr_base|0}} a day and {{fpo_base}} an order. Checkout completion was {{cc10}} against a baseline of {{cc_base}}, so a bit lower, nothing I'd call a signal after one day.
+
+Average item price came in at {{ip10}} versus {{ip_base}}. It's one day. I'm only telling you because you always ask.
+
+L
+=== 22
+from: lucia
+to: peter
+cc: noor, jonah
+date: 12 08:40
+subject: Data check, Nov 1 to 11
+col: fin-data
+topics: data_quality, metrics
+---
+Morning. The check you asked for, first eleven days. {{starts_1_11}} checkout starts, {{orders_1_11}} orders.
+
+Passed:
+- every order has exactly one checkout and one sale payout, none missing, none doubled
+- no item sold twice
+- fee math re-done from the policy table, matches to the cent
+- checkout and payout totals match the raw rows
+
+Not wrong, but will fool you:
+- refunds read as nothing on the 1st and 2nd. October orders aren't in this set, so their refunds aren't either. Don't use those two days as a refund baseline.
+- the warehouse job at 11 am runs a few minutes late. Anything pulled between 11:00 and 11:20 is short.
+- ratings are about thirty a day. A single bad evening moves the average by a tenth or two. Read it weekly.
+
+Fixed: Jonah's sheet was counting cart reopens once. His starts were low, so his completion was about a point too high. He knows.
+
+Item price is still under. I've put it in the channel.
+
+L
+=== 23
+from: marisol
+to: jonah
+cc: theo
+date: 12 09:41
+subject: ticket read, first two days
+col: prod-support
+topics: support, launch, fees
+---
+Jonah,
+
+Fee tickets: {{feetix10}} Tuesday, {{feetix11}} Wednesday. We were at {{feetix_base}} a day before. So up, and inside what I said we could cover. Payout questions: {{paytix10}} and {{paytix11}}.
+
+Most of the fee ones are buyers asking "what is this charge." A few are angry. Nothing new in there, they just don't like it, which is sort of what you'd expect? The macro works for maybe two thirds of them. Two people replied to it with one rude word each, so there's that.
+
+Marisol
+=== 24
+from: dalia
+to: rina, theo
+date: 12 17:12
+subject: Friday is going to be fun
+col: mkt-campaign
+topics: campaign, launch
+planned: 13
+---
+Rina, Theo,
+
+Keep More is doing what we wanted. Seller email had our best open rate this quarter and the paid posts are getting shared by actual sellers, not just their moms.
+
+The noon push tomorrow goes to everyone. We talked about splitting buyers out and I decided against it, one message, one day, keep it simple. So expect a bump in traffic on Friday the 13th.
+
+D
+=== 25
+from: anneke
+to: ishan
+date: 13 14:26
+subject: RFD-2231, I think we need to talk about it
+col: tech-release-gap
+topics: fees, checkout, fee_display, app_release
+---
+Ishan,
+
+I know we deferred RFD-2231 knowingly. Reminder of what it is: in 4.2 the new checkout only asks the fee service for a quote on the last screen, so the buyer fee shows up when you're about to pay and not before. 4.1 goes through the old cart page and shows it earlier.
+
+Wide release went out this morning. If checkout looks bad today this is the first place I'd look. The fix is two days plus store review. I don't have proof yet, I'm just not comfortable being the only one thinking it.
+
+A
+=== 26
+from: peter
+to: theo
+date: 13 16:38
+subject: Seller payout per order today
+col: fin-ops
+topics: payouts, fees
+---
+Theo,
+
+I don't want to alarm anyone on partial data. As of 4 pm Lucia has seller payout per order clearly under the baseline week, and the baseline was {{pp_base}}. We lowered the seller fee by a third. Payout should be up, not down.
+
+I can't explain it from my side. Fee revenue per order is still slightly above Classic. Could you tell me what you're seeing in the funnel?
+
+Regards,
+Peter

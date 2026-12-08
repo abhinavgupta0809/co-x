@@ -1,0 +1,42 @@
+Meeting: Recovery and rebate check-in
+Date: Wednesday, November 25, 2026
+Time: 10:00 to 10:30 Eastern
+Attendees: Peter Lindqvist (VP Data and Finance), Lucia Prieto (Data and Finance Analyst), Marisol Quan (Head of Support), Gus Abernathy (Seller Community Manager)
+Recording owner: Peter Lindqvist
+Item: rf-mtg-19
+Notice: Synthetic. Refoldly is a fictional company. Auto transcript, lightly cleaned.
+
+Peter: Rebate first. Did it arrive?
+Lucia: Yesterday at nine. 2,692 payments, $8,076. Nothing bounced that I've seen.
+Marisol: I had a bump on payout questions Friday, 38, when the line showed up in the app, and 15 yesterday when the money did. Mostly "is this real."
+Gus: They thought it was phishing. Three people sent me a screenshot asking if we'd been hacked.
+Peter: That's not the reaction I'd hoped for.
+Gus: It's a compliment? They didn't expect it.
+Peter: Recovery. Lucia.
+Lucia: Through yesterday. Completion 59.3%, base 62.0%. Payout per order $30.66, base $32.60. Item price $36.08, base $38.35. So completion's most of the way there and payout's about two dollars short.
+Peter: Why's payout slower?
+Lucia: Same reason as always. Share of orders over sixty dollars. It's 13.6% now, it was 17.0% in the base week and 8.7% on the thirteenth. It comes back when the coats do.
+Gus: They're coming back one at a time. I've got sellers relisting a single thing to see what happens. It's like feeding birds.
+Marisol: Fee tickets are 15 a day now, from 82 at the worst. I've let two of my people take their days back.
+Peter: And the buyer goodwill refunds? Rina set twenty-five dollars a person.
+Marisol: I haven't got a clean count. They're in with regular refunds under fee complaint. Lucia can see them.
+Lucia: Between the tenth and the nineteenth there were 58 fee complaint refunds. I haven't run it since.
+Peter: Please run it through the end of the month. I'd like to close November with that on one line.
+Lucia: It'll be messy. Some of them would've been refunds anyway.
+Peter: Then one line and a footnote.
+Gus: Can I ask something that isn't numbers? Are we telling sellers when it's really done? Like, "you're back to where you were."
+Peter: They aren't back to where they were.
+Gus: Most of them don't know that. They look at the last sale.
+Marisol: I wouldn't tell people they've recovered. Let them find out.
+Peter: I agree with Marisol.
+Gus: Okay. I think I'd want to know, but okay.
+Peter: The forecast. I said two to three weeks. We're five days in and more than halfway on payout. Thanksgiving's going to muddy it.
+Lucia: Tomorrow'll be thin and Friday'll be loud. I'd not read either.
+Peter: I'd read Monday.
+Lucia: I'd read Monday too. It's the thirtieth, which is month end, so I'll be reading a lot of things.
+Marisol: Is there anything planned for fees that I should know about? I've got one person asking if it's coming back.
+Peter: I've heard there may be a new draft. I haven't seen it.
+Marisol: Could we have one rule, that I see the FAQ before it's printed?
+Peter: I'd support that. I'd also like the model read by someone who isn't me.
+Gus: I'll read it.
+Peter: That's kind, Gus. I meant someone who'd enjoy it.

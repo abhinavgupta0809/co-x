@@ -1,0 +1,150 @@
+{
+  "source": "Google Play public app pages (Android, US, English)",
+  "fetched": "2026-12-02",
+  "companies": {
+    "eBay": {
+      "package": "com.ebay.mobile",
+      "link": "https://play.google.com/store/apps/details?id=com.ebay.mobile&hl=en_US&gl=US",
+      "fetched": "2026-12-02",
+      "rating": 4.5,
+      "review_count_text": "5.03M reviews",
+      "reviews": [
+        {
+          "stars": 1,
+          "date": "2026-09-11",
+          "text": "ebay has been going downhill lately. on top of having to sift through tons of drop shipped listings, now theres tons of ai photos that misrepresent the way items actually look like in real life. i also had to pay a fee to cancel a sale, no…"
+        },
+        {
+          "stars": 1,
+          "date": "2026-08-28",
+          "text": "As a seller. This app is offensive. It is terribly inconvenient to list on. Ebay seems to have forgotten its place in this world. Ebay is a giant yardsale, and that is what people have come to know and expect of ebay. It's not Walmart. Its…"
+        },
+        {
+          "stars": 4,
+          "date": "2026-08-08",
+          "text": "Been a user for over a decade and the fees have become drastic. I sold a card for 160$ and got less than 100$ after fees. I use ebay for numerous things and it is a valuable tool but it has become a hindrance with the fees cutting into ear…"
+        }
+      ]
+    },
+    "Etsy": {
+      "package": "com.etsy.android",
+      "link": "https://play.google.com/store/apps/details?id=com.etsy.android&hl=en_US&gl=US",
+      "fetched": "2026-12-02",
+      "rating": 4.8,
+      "review_count_text": "2.21M reviews",
+      "reviews": [
+        {
+          "stars": 4,
+          "date": "2026-04-11",
+          "text": "I absolutely love Etsy and have almost completely migrated over from eBay. *BUT*, it's SO frustrating trying to find a specific past purchase (like, hey, I could use more of that same stuff I got four years ago) and having to scroll throug…"
+        },
+        {
+          "stars": 4,
+          "date": "2024-05-23",
+          "text": "Response to developer: My review was left in 2017. Why even bother responding to it 7 years later? I barely use your app now. I love Etsy and even have a shop. I almost always find what I am looking for and a good price. The only reason I…"
+        },
+        {
+          "stars": 3,
+          "date": "2024-04-24",
+          "text": "The company is fine, but the desktop site is better than the app. Sometimes my shopping cart says it's empty when I know it's full, and the desktop site says it's full. It also shows different search results for the same searches, even whe…"
+        }
+      ]
+    },
+    "Poshmark": {
+      "package": "com.poshmark.app",
+      "link": "https://play.google.com/store/apps/details?id=com.poshmark.app&hl=en_US&gl=US",
+      "fetched": "2026-12-02",
+      "rating": 4.6,
+      "review_count_text": "207K reviews",
+      "reviews": [
+        {
+          "stars": 3,
+          "date": "2026-08-14",
+          "text": "This is a good place to sell your wardrobe. I've sold over $1000 and bought quite a few items as well. some updates have affected sales like in the bundle setting not being able to switch to the seller side and make comments. Poshmark enco…"
+        },
+        {
+          "stars": 2,
+          "date": "2019-09-13",
+          "text": "Pictures take a long time to load, if they do at all, when opening a listing. I wish you could rate the Buyers because 90% don't bother to accept the package and Posh has to do it on the 4th day. Or it would be nice to lower the acceptance…"
+        },
+        {
+          "stars": 1,
+          "date": "2020-07-19",
+          "text": "User friendly, commission percentage is too high. Takes FOREVER to get your money, because no one ever \"accepts\" their delivery on the app. You have to wait 3 days after it's delivered and then you finally get paid. Also, I ship within 24…"
+        }
+      ]
+    },
+    "Depop": {
+      "package": "com.depop",
+      "link": "https://play.google.com/store/apps/details?id=com.depop&hl=en_US&gl=US",
+      "fetched": "2026-12-02",
+      "rating": 4.8,
+      "review_count_text": "165K reviews",
+      "reviews": [
+        {
+          "stars": 1,
+          "date": "2026-08-07",
+          "text": "I love depop, and I would love to give it a higher rating. But unfortunately, they have the worst customer service system I have ever seen with an app. It has now been about a week that I have been attempting to reach literally anyone to h…"
+        },
+        {
+          "stars": 4,
+          "date": "2026-09-17",
+          "text": "As a buyer, I've never had an issue with the app. But today I haven't been able to access my saved items. I've repeatedly gotten a message saying to check my internet connection, even though there is no issue with that. I uninstalled and r…"
+        },
+        {
+          "stars": 4,
+          "date": "2026-09-29",
+          "text": "I think the marketplace fee is a little high. I paid $1 fee for a $6 item. So marketplace fee, shipping & tax added an extra $2.48 to the $6. If I see something I want, I automatically add $3-$5 to it knowing that fees add up. It's still c…"
+        }
+      ]
+    },
+    "ThredUp": {
+      "package": "com.thredup.android",
+      "link": "https://play.google.com/store/apps/details?id=com.thredup.android&hl=en_US&gl=US",
+      "fetched": "2026-12-02",
+      "rating": 3.9,
+      "review_count_text": "70.2K reviews",
+      "reviews": [
+        {
+          "stars": 3,
+          "date": "2026-07-26",
+          "text": "I still like the service, but the app needs improvement. It goes blank or spins when viewing. Clearing cache, reinstalling etc. does not fix the problem. The filter button does not work. When I return to the search it always goes back to t…"
+        },
+        {
+          "stars": 2,
+          "date": "2024-06-23",
+          "text": "Thred up is a great option for finding top brands at cheaper prices. HOWEVER, there is a 3.99 restocking fee on top of $10.99 (or more) return shipping. If you don't love what you get you're still paying for it. Selling items to them is le…"
+        },
+        {
+          "stars": 2,
+          "date": "2024-07-27",
+          "text": "Right now, when I go to my saved searches, it automatically moves that particular search up or down to fit the screen. However, if I have a lot of brands on one of my searches and it moves it so the bottom bar hides \"see all\" and I cannot…"
+        }
+      ]
+    },
+    "Mercari": {
+      "package": "com.mercariapp.mercari",
+      "link": "https://play.google.com/store/apps/details?id=com.mercariapp.mercari&hl=en_US&gl=US",
+      "fetched": "2026-12-02",
+      "rating": 4.7,
+      "review_count_text": "622K reviews",
+      "reviews": [
+        {
+          "stars": 5,
+          "date": "2026-09-17",
+          "text": "LOVE this app!! Sooo addicting! UPDATE: I quit using the app for a few years for no reason. A couple months ago I re installed the app to sell some sneakers.they sold fast. BUT I haven't been able to do an instant cash out. I keep getting,…"
+        },
+        {
+          "stars": 4,
+          "date": "2026-06-30",
+          "text": "Update: the app works fine, but I hate getting alerts for items that I haven't \"liked.\" That is very annoying. 10/20/17--Recently got the Samsung Note 8, and now I can't sign in on the app. The sign-in works fine on the website in Chrome,…"
+        },
+        {
+          "stars": 1,
+          "date": "2026-09-22",
+          "text": "after years of witnessing the decline of this app it has reached a new bottom. high shipping prices, constant fees and taxes, every seller believes they sell gold, mercari has replaced customer support with AI and they allow scammers to co…"
+        }
+      ]
+    }
+  }
+}

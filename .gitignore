@@ -1,0 +1,29 @@
+# Secrets
+.env
+.env.*
+
+# Python virtual environment
+.venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Local databases and vector storage
+storage/
+chroma_db/
+
+# IDE
+.vscode/
+
+# Test cache
+.pytest_cache/
+# Frontend tooling
+node_modules/
+test-results/
+playwright-report/
+.DS_Store
+.cache/
+
+# Keep the template (the rule above hides .env.*)
+!.env.example

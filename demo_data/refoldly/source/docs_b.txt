@@ -1,0 +1,346 @@
+=== 9
+file: Incident_Report_Checkout_Drop.pdf
+title: Incident report: checkout drop of November 13
+author: anneke
+owner: ishan
+date: 18 17:30
+col: tech-incident
+topics: incident, checkout, fee_display, experiment, conversion
+outcome: failed@20
+planned: 19, 26
+meta: Severity | 1
+meta: Status | Open, decision due Nov 19
+meta: Reviewed by | Ishan Veras, Lucia Prieto (numbers)
+---
+# 1. Summary
+On Friday November 13 checkout completion fell to {{cc13}} against a baseline of {{cc_base}}, a drop of {{ccdrop13}}. Seller payout per order fell to {{pp13}} against {{pp_base}}, a drop of {{ppdrop13}}. Systems were healthy. Half of buyers went back to Classic fees at midnight on the 14th.
+# 2. Timeline (Eastern)
+| When | What |
+| Nov 6, 12:00 pm | 4.2 cut. RFD-2231 not in |
+| Nov 10, 12:01 am | Split Fees live for everyone |
+| Nov 10, 6:10 am | 4.2 starts its phased release |
+| Nov 13, 8:00 am | 4.2 wide release |
+| Nov 13, 12:00 pm | Keep More push to all users |
+| Nov 13, 2:00 pm | Completion alarm, rolling number |
+| Nov 13, 5:20 pm | Incident channel opened |
+| Nov 13, 8:30 pm | Call. Half pause agreed |
+| Nov 14, 12:03 am | Group B on policy 4 |
+| Nov 14, 9:15 am | Version split found in the sessions table |
+| Nov 15, 6:00 pm | Keep More paused |
+# 3. Impact
+| Measure | Baseline | Nov 13 |
+| Checkout completion | {{cc_base}} | {{cc13}} |
+| Seller payout per order | {{pp_base}} | {{pp13}} |
+| Average item price | {{ip_base}} | {{ip13}} |
+| Orders | {{orders_base}} a day | {{orders13}} |
+| Fee revenue | {{fr_base|0}} a day | {{fr13|0}} |
+| Fee tickets | {{feetix_base}} a day | {{feetix13}} |
+| Listings pulled | {{delist_base}} a day | {{delist13}} |
+# 4. What we found
+## 4.1 The late fee line
+Version 4.2 asks for the fee on the payment sheet. Version 4.1 asks on the cart.
+| Nov 13, under Split Fees | Completion |
+| App 4.1 | {{cc41_13}} |
+| App 4.2 | {{cc42_13}} |
+Of the {{lost42_13}} unfinished checkouts on 4.2, {{payaband42_13}} stopped at payment ({{payaband_pct42_13}}). In the baseline week payment was {{payaband_pct_base}} of unfinished checkouts. 4.2 went from {{share42_12}} of checkout starts on the 12th to {{share42_13}} on the 13th. That's why the first three days slid without reaching the alarm: {{ccdrop10}}, {{ccdrop11}} and {{ccdrop12}} under baseline.
+## 4.2 The half pause
+| Nov 14 to 16 | Completion |
+| Group B, Classic | {{ccB_14_16}} |
+| Group A, Split Fees | {{ccA_14_16}} |
+Groups are random and fixed before the incident, so the gap is the fee as shipped. Group B is still under baseline. We think that's listings leaving and buyers who remember, and we can't separate the two.
+## 4.3 Prices
+Sellers didn't lower list prices. By the end of the 15th, {{repriced_pct_15}} of listings live at launch had come down. The item price paid fell because larger orders stopped completing and offers came in lower. Orders of $60 and up were {{over60_13}} on the 13th and {{over60_base}} in the baseline week.
+# 5. Contributing factors
+| Factor | Owner | Known before launch? |
+| Fee shown on the last screen in 4.2 | Tech | Yes, accepted Nov 6 |
+| Pass-through assumption in the PRD | Product | Stated as an assumption, questioned once |
+| Keep More sent to buyers | Marketing | Questioned twice |
+| Model held conversion flat | Finance | Stated in the note |
+| Fixed launch date | CEO | Reason not shared |
+| Wide release and push on the same day | Tech, Marketing | No. Each side knew its own half |
+# 6. Unknowns
+- How much of the payout drop is mix and how much is lower offers. Each item sells once, so there's no like-for-like.
+- How long sellers take to relist.
+- Whether the fix to RFD-2231 alone would have been enough. 4.1 suggests it fixes completion. It says little about payout.
+# 7. Recommendations
+1. Decide between fix and rollback on November 19. The fix reaches most phones around the 26th.
+2. Add a flag for the new checkout.
+3. Alarm on completion by app version, not only the total.
+4. Don't schedule a wide release and an all-user message on one day.
+=== 10
+file: Rollback_Plan_Split_Fees.docx
+title: Rollback plan: Split Fees to Classic
+author: bashir
+owner: ishan
+date: 19 13:20
+col: tech-incident
+topics: rollback, fees, rebate, incident
+outcome: worked@20
+planned: 20, 24, 26
+meta: Version | 1.1
+meta: Decision needed from | Rina, Theo, Ishan (any two)
+meta: Data and Finance told | Yes, Peter, Nov 18
+---
+# 1. What we're doing
+Policy 5 (Classic rates, all buyers) becomes active at 12:00 am on Friday November 20. Policies 3 and 4 end at 11:59 pm on the 19th. No app release.
+# 2. Why a new id and not policy 1
+So history reads cleanly. Orders from the rollback are on 5, orders from before launch are on 1, and nobody has to remember which Classic they mean.
+# 3. Steps
+| Time | Step | Who | Check |
+| Nov 19, 9:00 pm | Dry run in staging with the clock override | Bashir | Two orders each, groups A and B |
+| 11:30 pm | Freeze deploys | Noor | Announced in release channel |
+| 11:45 pm | Policy row 5 written, start 12:00 am | Bashir | Second pair of eyes: Anneke |
+| 12:00 am | Active | | |
+| 12:05 am | Test purchase on 4.1 and 4.2, iOS and Android | Noor | No fee line, seller fee 15% |
+| 12:30 am | Quotes from before midnight have expired | Bashir | quote_mismatch at zero |
+| Nov 20, 9:00 am | Company note | Rina | |
+| Nov 20, 3:30 pm | Seller rebate batch | Lucia | Row count against Split Fees orders |
+# 4. What a buyer holding a quote sees
+Up to 30 minutes of buyers will pay the fee they were shown. That's on purpose. If one complains, Support refunds it.
+# 5. If it goes wrong
+| Problem | Do this |
+| Row 5 doesn't activate | Set group B's policy for both groups by hand. Same rates |
+| Fee line still shows on one platform | It's cached for the cart's lifetime. Wait 30 minutes before panicking |
+| Orders drop to zero | Back to rows 3 and 4, wake Ishan |
+# 6. Data notes
+- `orders.policy_id` is the source of truth for which fee was charged.
+- The half pause ran Nov 14 to 19. Group B on policy 4, group A on 3. Lucia's comparison depends on these staying as they are. Please don't tidy them.
+- Through the 18th: group B finished {{ccB_14_18}}, group A {{ccA_14_18}}.
+# 7. Rebate
+Finance recommends $3.00 for each Split Fees sale not already refunded. It's a payout row of type rebate, so it doesn't change payout per order. Money goes out on Nov 24.
+# 8. After
+- RFD-2231 stays in 4.3, expected in stores around Nov 26.
+- Keep rows 2 to 4. They're the only record of what we tried.
+- Bashir sleeps.
+=== 11
+file: Split_Fees_Retro.docx
+title: Split Fees retro: what we knew and when
+author: jonah
+owner: theo
+date: 24 16:00
+col: prod-fees-retro
+topics: retro, fees, rollback, fee_display, seller_pricing, conversion, campaign
+outcome: reversed@24
+planned: 30
+meta: Status | Draft 2, after comments
+meta: Facilitator | Theo Marlowe
+meta: In the room | Theo, Jonah, Ishan, Anneke, Dalia, Peter, Lucia, Marisol
+---
+# In one paragraph
+Split Fees ran from November 10 to 19 and was rolled back on the 20th. Checkout completion went from a baseline of {{cc_base}} to {{cc13}} on the 13th. Seller payout per order went from {{pp_base}} to {{pp13}}, even though the seller fee had been cut by a third. The late fee line explains most of the completion drop. We can't split the payout drop between mix, lower offers and listings leaving.
+# What we believed and what happened
+| We believed | Who held it | What happened |
+| Sellers would lower prices (pass-through), [[60%::PRD assumption, share of sellers expected to reprice]] of listings in two weeks | Product | {{repriced_pct_19}} by the 19th |
+| "Before they commit" was clear enough | Product, Tech | 4.2 showed the fee on the last screen |
+| Conversion would hold flat | Finance | Down {{ccdrop13}} on the 13th |
+| Lower fees is a message for everyone | Marketing | Buyers got it on the day many first met the fee |
+| The date was fixed | CEO | It was a promise to the board, and it could have moved |
+# What we had and didn't use
+1. Survey question 6, in an appendix.
+2. Anneke's objection in section 6.3 of the engineering design.
+3. Lucia's break-even, worked out on November 5. Orders could fall [[20.7%::model: 1 - 5.76/7.26]] at a steady item price before revenue was worse than Classic. Not published.
+4. Camille's two requests to split the push.
+5. Noor's note about a wide release on a Friday.
+6. Marisol's disagreement with the [[60%::PRD assumption, share of sellers expected to reprice]], recorded in the PRD.
+# Numbers, for the record
+| | Baseline | Nov 13 | Live group, 14 to 19 | Paused group, 14 to 19 |
+| Checkout completion | {{cc_base}} | {{cc13}} | {{ccA_14_19}} | {{ccB_14_19}} |
+| Seller payout per order | {{pp_base}} | {{pp13}} | {{ppA_14_19}} | {{ppB_14_19}} |
+Split Fees orders: {{split_orders}}. Fee revenue from them: {{split_rev|0}}. Seller rebate: {{rebate_n}} rows, {{rebate_total}}.
+# What worked
+- Policy ids and buyer groups. Minutes to pause, minutes to roll back.
+- A product manager typing tickets.
+- An unasked rebate.
+# Where we still disagree
+| Point | One view | Other view |
+| Would an early fee line have saved it? | Dalia: mostly yes, people shrug at fees they see early | Theo: no, prices still wouldn't have come down |
+| Did the fee cause the paused group's gap? | Peter: we can't say how much | Lucia: indirectly, through listings |
+| Should the rebate have gone to buyers? | Theo: at least in part | Peter: no |
+# Actions
+| Action | Owner | Due |
+| One page for any price change: each assumption, a name, and who'd notice if it's wrong | Jonah | Before the next PRD |
+| Break-even on page one of every model | Peter | Now |
+| Fee on the item page as a hard requirement | Anneke | 4.3 |
+| No all-user send in a price-change week | Dalia | Now |
+| Slice test before any fee change | Theo | Before the next launch |
+| Look for anyone else who's tried this | Dalia | Nov 30 |
+=== 12
+file: Fees_2.0_PRD_Draft.docx
+title: Fees 2.0: product requirements (draft)
+author: theo
+owner: theo
+date: 30 08:30
+col: prod-fees2
+topics: fees, fees_2, fee_display, seller_pricing, checkout
+meta: Version | 0.1
+meta: Status | Draft. Full of holes on purpose
+meta: Launch date | None
+---
+# 1. The question
+Can we lower what sellers pay us without sellers ending up with less?
+# 2. What we learned last time
+- The measure is seller payout per order, not the fee rate. It was {{pp_base}} in the baseline week and {{pp13}} on November 13.
+- Don't count on sellers lowering prices. {{repriced_pct_19}} of launch listings had by the time we rolled back.
+- Where the fee is shown matters. On the 13th, app 4.2 finished {{cc42_13}} of checkouts and 4.1 finished {{cc41_13}}.
+- Averages hid it. The large orders went first.
+# 3. Where we are today
+| Measure | Baseline (Nov 3 to 9) | Nov 29 |
+| Checkout completion | {{cc_base}} | {{cc29}} |
+| Seller payout per order | {{pp_base}} | {{pp29}} |
+| Average item price | {{ip_base}} | {{ip29}} |
+| Fee tickets a day | {{feetix_base}} | {{feetix29}} |
+# 4. Shape (placeholder, please shoot)
+| Piece | Placeholder | Doubt |
+| Seller fee | [[12%::Fees 2.0 placeholder]] | Enough to notice? |
+| Buyer fee | To be decided | Might be nothing |
+| Item page | Exact fee shown, or it doesn't ship | None |
+| Guarantee | Seller never nets less than under Classic on the same item | Cost unknown |
+# 5. Assumptions, with names
+| Assumption | Held by | Who'd notice if it's wrong |
+| Buyers accept a fee they see early | Dalia | Anneke, completion by app version |
+| Sellers care about the amount, not the rate | Theo | Gus |
+| Payout can be guarded with a floor | Peter | Lucia |
+| Large orders need different treatment | Nobody yet | Nobody yet |
+# 6. Requirements so far
+- F1. Fee visible on the item page, cart and review, exact amount.
+- F2. Slice test before anyone else sees it. Size and length to be decided.
+- F3. A stop rule written before the slice starts.
+- F4. No message to buyers or sellers during the slice.
+# 7. Open questions
+1. Has any other marketplace moved fees from seller to buyer, and what happened? We never looked. If there's research, I want it before section 4 gets a number.
+2. What did the live group's payout tell us that a floor would fix?
+3. Who pays for the floor?
+4. Do we want this at all, or do we want more supply some other way?
+=== 13
+file: Q4_Company_Goals_Seller_Trust.pdf
+title: Q4 company goals: seller trust
+author: rina
+owner: rina
+date: 2 15:10
+col: ceo-company
+topics: ai_training, seller_content, board_goal, seller_community
+meta: Audience | Leadership team
+meta: Review | With the board each quarter
+---
+# Why this is a company goal
+Sellers give us photos of their own homes, hands and closets. Marketplaces are changing what they do with seller content. On October 26 Etsy published terms that allow AI training on seller content. I don't have an opinion on their business. I do want us to decide ours before somebody asks.
+# Goal 3: we ask first
+| Item | Target | Owner | By |
+| Nobody trains a model on seller photos without the seller's yes | In the terms, in plain words | Theo | End of the quarter |
+| We can say who has access to seller photos | One page, true | Ishan | Mid-November |
+| Sellers hear it from us before the press | One email and one meetup | Dalia | End of the quarter |
+| No revenue assumed from photo data | Zero in the plan | Peter | Now |
+# The other two goals
+1. Take per order up without hurting sellers.
+2. Hire the two engineers we said we'd hire in August.
+# What I'd trade
+If goal 3 slows the listing assistant, slow the listing assistant. I told the board the same thing.
+# What I'm not sure about
+- Do we train on our own catalog for search? We do a little today, I think. Ishan, tell me.
+- Is "ask first" realistic for photos already here? Theo, Legal.
+- Can a seller change their mind? I'd like the answer to be yes.
+=== 14
+file: AI_Listing_Policy_Draft.docx
+title: AI and listings: policy draft
+author: jonah
+owner: theo
+date: 6 13:40
+col: prod-listing-policy
+topics: ai_training, seller_content, listings
+planned: 20
+meta: Version | 0.3
+meta: Status | Draft for Rina and Legal
+---
+# 1. What this covers
+Two different things that get mixed up: using AI to help a seller write a listing, and using a seller's listing to train AI.
+# 2. Draft rules
+| Case | Draft rule | Seller's choice |
+| Suggesting a title or category from the seller's own photo | Allowed | Off switch in settings |
+| Suggesting a price | Not in this version | |
+| Training our own search model on photos | Only with a yes | Opt in, can be withdrawn |
+| Training anyone else's model | Never | No option, because it's never |
+| AI-made photos of an item | Not allowed, item must be the real one | |
+| AI-edited backgrounds | Allowed if labeled | |
+# 3. Why opt in
+Our photos are people's homes. Opt out is easier for us and I think we'd regret it. I know opt in means a small training set, maybe too small to be useful. Ishan's view is that a small set we can defend is worth more than a big one we can't.
+# 4. What others do
+Etsy's October 26 terms allow AI training on seller content. That's as much as I'd say about anybody else without Legal.
+# 5. Words for sellers
+"We don't use your photos to train AI unless you say yes. You can change your mind at any time. If you do, we stop using them from that day."
+"From that day" is the honest part. We can't pull a photo back out of a model that's already trained. I'd rather say it than not.
+# 6. Open questions
+| Question | Owner | Status |
+| Photos uploaded before the policy | Legal | Asked Nov 5 |
+| Does background removal use an outside service today? | Ishan | Waiting on the photo access page |
+| Who enforces "the item must be the real one"? | Marisol | No idea yet |
+| When do we publish? | Theo | Aim for Nov 20, not firm |
+=== 15
+file: Seller_Photo_Access_Review.pdf
+title: Who can reach seller photos today
+author: bashir
+owner: ishan
+date: 9 11:45
+col: tech-platform
+topics: ai_training, seller_content, infra, security
+meta: Version | 1.0
+meta: Asked for by | Rina, Q4 goal 3
+---
+# Short answer
+More people and systems than we'd like. None of it is secret, some of it is habit.
+# Who and what
+| Who or what | Access | Why | Keep? |
+| Photo service | Read, write | It's the photo service | Yes |
+| Search indexing job | Read, resized copies | Visual search | Yes, but see below |
+| Background removal (outside vendor) | Read, one photo at a time, deleted after a day per contract | Listing tool | Yes, check the contract |
+| Analytics export | File names only, no images | Reporting | Yes |
+| Engineers on call | Read, all | Debugging | Narrow it |
+| Old bucket | Read, all engineers | Nobody remembers | Remove |
+| Support tool | Read, the photo in the ticket | Tickets | Yes |
+# Do we train on photos?
+A little. The visual search model was tuned in June on [[40,000::count from the June tuning run, stated by Tech]] resized photos from our own catalog. Nobody asked sellers. The June terms don't mention it either way. No outside company has received photos for training.
+# The old bucket
+It's the one whose signing cert expired on Saturday. Uploads were still pointed at it as a first choice. There were {{imgerr7}} failed uploads that day because of it. New uploads go to the second region now and the old bucket should be emptied and closed.
+# What I'd change
+1. On-call access through a request that expires after four hours.
+2. A training flag on each photo, default no, so "ask first" can be enforced by code and not by memory.
+3. Retrain visual search without photos from sellers who haven't said yes. Two weeks of work.
+4. Close the old bucket.
+# What I couldn't confirm
+- Whether the vendor really deletes after a day. The contract says so. I can't see their side.
+- Who else had a copy of the June set. Two laptops, probably. I've asked.
+=== 16
+file: Seller_Signup_Plan_Q4.docx
+title: Seller sign-up plan, Q4
+author: gus
+owner: dalia
+date: 5 14:20
+col: mkt-sellers
+topics: ai_training, seller_content, seller_community, seller_signup
+planned: 7, 28
+meta: Version | 1
+meta: Status | Agreed with Dalia
+---
+# The idea
+People who make or mend clothes are looking for a place that treats their photos as theirs. We can be that place if it's true. I'd like to say it out loud, after Theo's policy is final and not a day before.
+# Who
+| Group | Where they are | Why they'd come | How many we think |
+| Vintage denim people | Meetups, small forums | They already know Renata | 40 to 60 |
+| Makers who sell elsewhere and are uneasy about AI training on their photos | Craft groups | We ask first | [[100::Gus's guess]] or more |
+| Closet cleaners | Neighborhood groups | It's close by | Too many to count, low value each |
+# What we'd do
+| What | When | Owner | Cost |
+| Columbus meetup | Nov 7 | Gus | [[$600::event budget]] |
+| "Your photos are yours" page, needs the policy first | When Theo says | Camille | Time only |
+| Strip District holiday market table | Nov 28 | Gus | [[$350::event budget]] |
+| Ten calls a week to makers | Weekly | Gus | My voice |
+# Why now
+Etsy's terms from October 26 allow AI training on seller content, and it comes up in every conversation I have with makers. I'm not going to say anything about Etsy in public. I'm going to answer the question "what do you do with my photos" and I need a true answer.
+# Target
+[[120::sign-up target]] new sellers by the end of the year from these three groups. We had {{n_sellers}} sellers at the end of October.
+# What could go wrong
+- We say "ask first" and it turns out we haven't been. Waiting on Bashir's access page for that.
+- Dalia wants to hold it until the launch noise is over. Fine by me.
+- The Strip District table only fits five sellers.
+# Open
+1. Do we have a yes from Legal to say "we don't train on your photos"? Not yet.
+2. Who answers makers who ask for it in writing?

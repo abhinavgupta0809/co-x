@@ -1,0 +1,434 @@
+=== 13
+title: Incident follow-up, morning after
+date: 14 10:00 10:45
+who: rina, theo, ishan, anneke, lucia, jonah, wes
+col: tech-incident
+topics: incident, checkout, fee_display
+planned: 16
+---
+Rina: Theories allowed. Anneke first.
+Anneke: It's the last screen. In 4.2 the new checkout doesn't ask for the fee until the payment sheet. So you look at one price for two minutes and then you're asked for another one. On 4.1 the fee's on the cart page.
+Lucia: The split's in the email. {{cc42_13}} on 4.2, {{cc41_13}} on 4.1. Same day, same fee.
+Anneke: And of the people on 4.2 who left, {{payaband_pct42_13|0}} left on payment. In the baseline week it was {{payaband_pct_base|0}}.
+Wes: That's not what I drew.
+Anneke: No.
+Wes: I'm not, I'm only saying it. It was on the item page.
+Theo: When did we know it'd be on the payment sheet?
+Ishan: The sixth. I deferred it. It's RFD-2231, it's in the design doc section 6, and it was on Noor's list that I told you to read.
+Theo: Item eleven. "Known gap, fee first shown on payment sheet." I read it at eleven at night and I thought, fine, they see it before they pay.
+Ishan: So did I. R4 says "before they commit."
+Theo: I wrote R4.
+Rina: Okay. Nobody needs to bleed on a Saturday. Is that the whole thing?
+Ishan: No.
+Rina: Why not?
+Ishan: Because 4.1 is also a bit down, and because it doesn't explain the sellers. If it was only a late screen, fewer people would buy, and the ones who bought would pay the usual price. But the item price dropped. {{ip13}} on Friday, the base was {{ip_base}}.
+Lucia: And it's mix and discount, both. Orders of sixty dollars and up were {{over60_13}} of orders on Friday. Base was {{over60_base}}.
+Jonah: So the big ones walked away at the last screen, and the rest came in with lower offers.
+Lucia: That fits. I can't prove the offers part from the tables, I can only see what they paid.
+Theo: I can tell you what didn't happen. Sellers didn't come down. {{repriced_13}} listings out of {{live_at_launch}} that were live at launch. That's {{repriced_pct_13}}.
+Rina: What did we expect?
+Theo: [[60%::PRD assumption, share of sellers expected to reprice]] in two weeks.
+Rina: We're four days in.
+Theo: We're not going to get from three to sixty, Rina.
+Jonah: So the fee didn't replace anything. It got added.
+Rina: Say it simply, for me.
+Theo: We told sellers they'd keep more. We assumed they'd use that to lower prices. They didn't. Buyers got a fee on top, and on the new app they got it at the last second. Some quit. The rest took it out of the offer. So the seller's share went up, of a smaller number.
+Rina: How much did they lose?
+Lucia: {{pp13}} per order on Friday, {{pp_base}} in the base week. It's down {{ppdrop13}}.
+Rina: And we'd sent everybody a message that day.
+Jonah: At noon. "Keep More."
+Rina: Is it still running?
+Jonah: As far as I know.
+Rina: I'll call Dalia.
+Ishan: The half pause. It's been ten hours, so don't read it yet. Group B started on policy 4 at 12:03.
+Theo: Can Anneke just fix the screen?
+Anneke: Two days, then store review, then a week for people to update. It wouldn't reach most people before Thanksgiving.
+Ishan: And I asked for no app changes until Monday. I'd still like that.
+Theo: Agreed. I'm thinking out loud.
+Wes: Can we put a line on the item page from the server? The description's server text, isn't it?
+Anneke: That's a hack. It would work, and it's a hack. The amount would have to be computed at render and cached by price. Let me think about whether I'd hate myself.
+Ishan: Not this weekend.
+Rina: Monday at ten, then. I want the gap between the groups and I want to know what it would take to go all the way back. Who's helping Marisol?
+Jonah: I am till noon. You said you were too.
+Rina: I'm logging in now. What's the macro say?
+Jonah: It says the fee's shown before you check out.
+Rina: Is that true?
+Anneke: Not on 4.2.
+Rina: Then don't send it.
+=== 14
+title: Investigation review
+date: 16 10:00 10:50
+who: theo, ishan, dalia, peter, lucia, anneke
+col: tech-incident
+topics: incident, experiment, conversion, campaign
+planned: 17, 19, 26
+---
+Ishan: Two full days of half pause. Lucia.
+Lucia: Saturday and Sunday together. Paused group finished {{ccB_14_15}}, live group {{ccA_14_15}}. That's about eight and a half points. Same app mix, same days, random groups.
+Ishan: So the fee's real, whatever else is real.
+Theo: And paused is still under base.
+Lucia: {{cc_base}} is base, so paused is about seven points under. That's the part I can't pin on the policy.
+Dalia: People are cross. I'd be cross. You don't un-see it.
+Peter: May I ask what "cross" is in units?
+Dalia: One-star reviews, Peter. Rating was {{rating_base|1}} before launch, it was {{rating14|1}} on Saturday.
+Peter: From how many ratings?
+Lucia: Fifty-ish a day. It moves around. It isn't moving around that much though.
+Anneke: There's also stock. Gus says the good listings went. {{delist13}} Friday, {{delist14}} Saturday, {{delist15}} Sunday. Base is {{delist_base}} a day. The ones leaving average around eighty dollars. If you take the coats off the shelf you sell more t-shirts.
+Lucia: Which drops payout per order for both groups. They're all shopping the same shelf.
+Theo: That's a good point. So group B isn't a clean "before."
+Ishan: It was never going to be. It's a clean comparison between the groups. It's not a time machine.
+Peter: I need to say my part. The model held conversion flat. I said it in the note but I also put a number on the front page. I've asked for it to be marked superseded.
+Theo: It wasn't only you. My [[60%::PRD assumption, share of sellers expected to reprice]] was the reason yours could look flat.
+Peter: I didn't know about your sixty.
+Theo: It's in the PRD.
+Peter: I had the rates. I never had the PRD.
+Dalia: I didn't have it either. I had "Theo's team's done the thinking," and I never asked what the thinking was.
+Anneke: I had the screen and I didn't know you were sending a push.
+Ishan: I knew about the push and the wide release. I didn't put them in the same sentence.
+Dalia: Camille did. I overruled her.
+Theo: So five of us each had a fifth of it.
+Peter: And the date. I'd like to understand why the date couldn't move.
+Ishan: That's not for this room.
+Theo: It's kind of for this room. But okay, not today.
+Dalia: Keep More's off, by the way. Since last night. I should've pulled it Friday.
+Ishan: Thank you. Does that mean something else moved over the weekend, for the read?
+Dalia: It was off at six on Sunday.
+Ishan: Both groups saw the same thing, so it's fine for the gap. It's not fine for the level.
+Lucia: I'll mark it.
+Theo: What do we recommend? Fix or roll back?
+Anneke: If you fix the screen, 4.2 starts behaving like 4.1. 4.1 under Split was {{cc41_13}} on Friday, so a point and a half under base. That's the optimistic case.
+Peter: And sellers?
+Anneke: I don't know about sellers.
+Peter: With prices where they are, the buyer still pays more and somebody absorbs it. A nicer screen doesn't change who.
+Theo: I think the honest answer is the fix makes it a smaller mistake.
+Dalia: Sellers won't wait for a screen. Gus has people on the phone every night.
+Ishan: The fix lands about the 26th for most people. Rollback is one line.
+Theo: I'd like three more days of data and then I'd like to be told to roll back, by which I mean I'd like to recommend it on Thursday.
+Ishan: Why not now?
+Theo: Because Peter needs to cost a rebate. If we roll back without one we've just taken the money.
+Peter: I can have options by Wednesday night.
+Ishan: Then Thursday the nineteenth. I'd go sooner, I'm on record.
+Dalia: Me too.
+Theo: Noted, both. Also I have to write something to everyone tonight about the PRD. I'd rather it came from me.
+=== 15
+title: Support and seller community sync
+date: 17 14:00 14:35
+who: marisol, gus, camille, jonah
+col: prod-support
+topics: support, seller_community, seller_churn, incident
+planned: 19, 20
+---
+Marisol: I'm recording because I keep forgetting what I agreed to. Queue first. Yesterday was {{tix16}} tickets, {{feetix16}} of them fees. Friday through Monday we took {{feetix_13_16}} fee tickets and I had {{feetix_open_16}} fee tickets open at midnight.
+Jonah: What's an average wait?
+Marisol: Long. A first reply took about an hour before launch. I'd say it's closer to three now. I haven't slept enough to do a proper average.
+Camille: What are they saying? I'm only seeing the push replies and those are, um, theatrical.
+Marisol: Three piles. Pile one, buyers, "you hid this." Pile two, buyers, "I paid it and I feel dumb, can I have it back." Pile three, sellers, "where's my money."
+Gus: Pile three's calling me.
+Marisol: What are you telling them?
+Gus: That I don't know yet and I'll call when I do. Which is true, and I can only say it about four more times.
+Jonah: Are they leaving? Leaving leaving?
+Gus: They're pulling the expensive stuff. They aren't closing accounts. There's a difference, right? You leave the door open a little. One woman has nineteen coats she normally sells from October to December, and she's put them on her own site.
+Camille: Can we get them back?
+Gus: If we undo it and pay them something, most of them, I think. If we undo it and say nothing, half. I made those numbers up just now, please don't write them down.
+Marisol: It's being recorded.
+Gus: Great.
+Jonah: The macro. You pulled it?
+Marisol: This morning. It told people the fee's shown before checkout. I'd been told that was true. It's true on one app and not the other.
+Camille: The FAQ still says it. It's on the site.
+Marisol: Then take it down.
+Camille: I can't without Dalia. She's on calls.
+Marisol: Camille, it's false.
+Camille: Yeah. Okay. I'll swap it for a plain holding line and tell her after. What's the line?
+Marisol: "We've paused this fee for some buyers while we fix how it's shown."
+Jonah: Is it only how it's shown, though?
+Marisol: It's what I can say without a lawyer.
+Gus: I'd say "while we look at whether we got it right." Sellers hear the difference.
+Marisol: Use Gus's.
+Jonah: The small order people. How many did we courtesy refund?
+Marisol: I lost count around thirty. There was never a tag.
+Jonah: I said Thursday for the tag.
+Marisol: You did say Thursday.
+Jonah: I got busy typing macros.
+Marisol: I know you did. I'm not mad. I'm a bit mad. Refund reasons are showing fee complaints now, which we never had. Lucia can count those.
+Gus: Can I say the thing nobody's going to like? The survey. Sellers told us in October how they set prices. I was in the room when we wrote it. Nobody prices off our fee.
+Jonah: It was in the appendix.
+Gus: I know where it was.
+Camille: I feel like everybody's got one of these. I've got one too. I asked to split the push.
+Jonah: Theo sent a note last night. He said it straight.
+Gus: He did, yeah. I thought that was decent of him.
+Marisol: What I want to know is when. Rina said Thursday for a decision?
+Jonah: Thursday the nineteenth, in the afternoon. If it's a rollback it's that midnight.
+Marisol: Then I staff heavy on Friday for "why did it change again." There'll be payout questions too if there's money going back.
+Gus: Will there be money going back?
+Jonah: Peter's working on options. I don't know.
+Gus: It matters more that it's unasked for than how much.
+Camille: That's going in whatever I write.
+Marisol: Okay. Camille swaps the FAQ today. Gus gets me the list of sellers who pulled more than one thing. Jonah, you make the tag.
+Jonah: I'll make the tag.
+=== 16
+title: Half-pause readout, reforecast and rebate options
+date: 18 11:00 11:45
+who: peter, lucia, theo
+col: fin-recovery
+topics: rebate, payouts, finance_model, revenue, experiment, data_quality
+planned: 19, 20
+---
+Peter: Two parts. Where did the payout go, and what would we give back. Lucia.
+Lucia: I tried to split Friday's payout drop into price and fee. Base week, average item {{ip_base}}, seller keeps eighty-five percent, {{pp_base}}. Friday, average item {{ip13}}, seller keeps ninety, {{pp13}}. So the fee cut alone would've added about a dollar ninety an order. The lower item price took away about eight twenty-five.
+Theo: So it's not close.
+Lucia: It's not close. And of the item price drop I can say some is mix. Fewer big orders. I can't say how much is mix and how much is people offering less for the same coat, because each thing only sells once. There's no same coat.
+Peter: Could you estimate it?
+Lucia: By category. If I hold the category mix to the base week, I get part of the drop back. It's a rough cut and it wouldn't survive you.
+Peter: Then label it rough and keep it out of the note.
+Theo: I'd like it in the note, labeled rough.
+Peter: I've had my fill of labeled guesses this month, Theo.
+Theo: That's fair. Keep it out.
+Lucia: The half pause through yesterday. Completion, paused {{ccB_14_17}}, live {{ccA_14_17}}. Payout per order, paused {{ppB_14_17}}, live {{ppA_14_17}}.
+Theo: So I can say the fee costs sellers the difference between those two.
+Peter: You can't. Both groups buy off one set of listings. When the live group drives a coat away, the paused group can't buy it either. The gap understates it.
+Theo: Then what's the right number?
+Lucia: There isn't one. Completion I'd defend. Payout I'd describe.
+Peter: The definition stays as it was on the ninth, too. Nobody changes a metric in the week we need it.
+Peter: The rebate.
+Lucia: Through yesterday there's around twenty-five hundred Split Fees orders, I'll count again on the day. Option A two dollars, option B three dollars, option C make-whole.
+Theo: What does a make-whole look like?
+Lucia: Each seller's October average payout per order, minus what they got. A third of them have no October. Some are up, because they sold one nice thing. Do we take money back from those people?
+Theo: Obviously not.
+Lucia: So then it's a floor, and it gets expensive, and I can't explain it on one line.
+Peter: And B?
+Lucia: Three dollars. Under Split the buyer fee averaged about three dollars an order, so you can say "we're giving sellers roughly what we charged buyers."
+Theo: That's neat. Is it true?
+Lucia: It's about three oh nine. I'd say roughly.
+Peter: I'd say nothing of the kind in public. It invites the buyer to ask why it isn't coming to them.
+Theo: Huh. Why isn't it?
+Peter: I beg your pardon?
+Theo: Why isn't it going to the buyers? They're who paid it.
+Peter: They saw a total and agreed to it. The sellers didn't agree to lower offers.
+Theo: I'm not sure a buyer on 4.2 would put it that way.
+Peter: Buyers who complain are getting refunds through Support. I'd cost that separately.
+Lucia: Fee complaint refunds are in the refund table, it's dozens, not hundreds.
+Theo: Okay. I'll leave it, but I'd like it raised tomorrow. Rina should say no to it, not us.
+Peter: Agreed.
+Theo: What about revenue? If we go back to Classic we're at fifteen percent of a smaller item.
+Lucia: Right. Yesterday fees were {{fr17|0}} against {{fr_base|0}} in the base. Going back doesn't fix that the next day. Price has to come back, and price comes back when the coats come back.
+Peter: I'd plan on two to three weeks. I can't support that with anything but judgment.
+Theo: Labeled?
+Peter: Very labeled.
+Lucia: Do I build the batch for B now?
+Peter: Build it, don't run it. Friday the twentieth if it's approved. And no totals in chat until it has run.
+Lucia: People will ask.
+Peter: They may ask. A number that changes twice is worse than one that arrives late.
+Theo: You should put that on a mug.
+Lucia: He's got it on a mug.
+=== 17
+title: Rollback decision
+date: 19 15:00 15:40
+who: rina, theo, ishan, dalia, peter, marisol
+col: ceo-company
+topics: rollback, rebate, incident
+planned: 20, 24
+---
+Rina: I'd like to finish this in half an hour. Theo, your recommendation.
+Theo: Full rollback at midnight, Classic for everyone. Rebate tomorrow. Then we take ten days and do a proper look back.
+Rina: Against?
+Ishan: None.
+Dalia: None. Wish it'd been Monday.
+Marisol: None. Same.
+Peter: For, with the rebate attached. I wouldn't support one without the other.
+Rina: Numbers, quickly.
+Ishan: Paused group, fourteenth through eighteenth, {{ccB_14_18}}. Live, {{ccA_14_18}}. Nearly ten points, every day, same direction.
+Peter: Payout per order, same days. {{ppB_14_18}} paused, {{ppA_14_18}} live. Base is {{pp_base}}. Both are down, the live one by more.
+Rina: Why is paused down?
+Peter: Item prices. The better listings are gone and they're gone for everyone.
+Rina: Will they come back?
+Dalia: Some said they would. I'd like to be able to call them tonight and say it's done.
+Rina: You can call them tonight and say it's done tomorrow.
+Dalia: I'll take it.
+Rina: Options on the rebate.
+Peter: A, two dollars per Split sale. B, three. C, make-whole, which we can't compute cleanly. I recommend B.
+Rina: Theo, you wanted to raise something.
+Theo: Buyers paid the fee. We're sending money to sellers. I think somebody should say out loud why.
+Rina: Okay. Why?
+Peter: Buyers saw the total before paying and many left. Those who stayed accepted it. Anyone who objects can get it back through Support, and that's dozens of people so far. Sellers were told they'd earn more and earned less, without a choice.
+Theo: The 4.2 people saw it on the last screen.
+Rina: I hear you. Sellers first. If a buyer asks, give it back, no argument. Marisol, can you do that?
+Marisol: With a macro and a limit, yes.
+Rina: No limit. Through the end of the month.
+Peter: May I have a limit?
+Rina: Twenty-five dollars a person.
+Peter: Thank you.
+Rina: Ishan, the mechanics.
+Ishan: Policy 5 at 12:00. Both groups. Same as Classic, new id so the history's clean. Noor tests iOS and Android on 4.1 and 4.2. The rollback plan's in the folder. I'd ask that nobody schedule anything for tomorrow morning.
+Rina: And the screen?
+Ishan: RFD-2231 goes in 4.3. With no buyer fee it doesn't show anything, but I don't want it to be missing the next time.
+Theo: If there's a next time.
+Rina: There'll be one. Not this month. I'm going to say something and I'd like it minuted. The date was mine. I gave the tenth to the board in October. I knew it when you asked me for the seventeenth, Theo, and I didn't tell you why. If I had, you'd have fought me, and you'd have been right to.
+Theo: I might not have fought.
+Ishan: I'd have fought.
+Rina: I know you would. Last night I told Halvorsen the same thing.
+Dalia: Thank you for saying it.
+Rina: Marisol, staffing for tomorrow.
+Marisol: Full house, plus Jonah, plus two from Dalia's side.
+Rina: Plus me, nine to noon again.
+Marisol: You're slow, but you're polite.
+Rina: I'll take slow. Peter, rebate batch tomorrow afternoon, money by?
+Peter: Tuesday the twenty-fourth.
+Rina: Dalia, the seller note. Short. Don't make it cute.
+Dalia: No cute. "We got this wrong. Fees are back to what they were. Three dollars for every sale since the tenth, no need to ask."
+Rina: That's the note. Send me nothing else.
+Peter: "Every Split Fees sale." Paused buyers' orders were on Classic, so "every sale since the tenth" isn't quite right.
+Dalia: Ugh. Yes. Thank you.
+Rina: Good catch. Done. Go.
+=== 18
+title: Split Fees retro
+date: 24 13:00 13:50
+who: theo, jonah, ishan, anneke, dalia, peter, lucia, marisol
+col: prod-fees-retro
+topics: retro, rollback, fees, fee_display, seller_pricing
+planned: 30
+---
+Theo: House rules. We talk about what we knew and when, not who's smart. Jonah's typing. Alert's off since yesterday, so let's do this while it still stings.
+Jonah: I've got five things on the board. One, pass-through didn't happen. Two, the fee showed on the last screen in 4.2. Three, Keep More went to buyers. Four, the model held conversion flat. Five, the date.
+Peter: I'd add a six. Nobody owned the sum of one to five.
+Jonah: Six, nobody owned the sum.
+Theo: How much was each?
+Lucia: You can't split it cleanly. I can give you the screen, because we've got two app versions on the same day. Under Split on Friday, 4.2 finished {{cc42_13}} and 4.1 finished {{cc41_13}}. So the late screen's most of the completion drop.
+Peter: Of completion. Not of payout.
+Lucia: Not of payout. I agree.
+Anneke: So if I'd got two more days, would we be sitting here?
+Ishan: I'd decided. It isn't yours.
+Anneke: I'm asking the question though.
+Theo: I think we'd be sitting here a few weeks later. Quieter. Prices still wouldn't have come down, and buyers would still have paid more. 4.1 was only a point or two under, but item price on 4.1 was drifting too.
+Lucia: A little. I wouldn't hang a hat on it.
+Dalia: I disagree with Theo. If it'd been on the item page from the start I think people shrug. I've seen it, people accept fees they see early.
+Marisol: Buyers shrug. Do sellers get paid more?
+Dalia: They get ninety percent.
+Marisol: Of what, though.
+Dalia: Right. Okay.
+Peter: I dispute the sentence in the draft that says the fee caused most of it. We know the live group did worse. We don't know how much of the paused group's gap was listings leaving, which the fee also caused, only indirectly.
+Jonah: I'll write "the late screen explains most of the completion drop. We can't split the payout drop."
+Peter: I can sign that.
+Theo: What worked?
+Ishan: The switch. Policy ids, groups on the user record. Minutes to pause, minutes to roll back.
+Marisol: Having one person from Product typing tickets. Jonah learned more in two nights than from any read-out.
+Jonah: I learned I type slowly.
+Peter: The rebate. {{rebate_n}} rows, no errors, and it was unasked for.
+Dalia: Yeah. Six of nine sellers I called brought that up before I did.
+Theo: What did we have that we didn't use?
+Marisol: Q6.
+Anneke: My objection in section 6. It's in the doc word for word. Nobody outside Tech had read the doc.
+Peter: Lucia's break-even. She'd worked it out on the fifth and I left it off.
+Dalia: Camille. Twice.
+Ishan: Noor, about Friday.
+Theo: That's six people who had it right. Nothing joined them up.
+Jonah: So what's the change? I don't want "communicate better."
+Ishan: For anything that touches price: one page, five boxes. Every assumption with a name on it, and who'd notice if it's wrong.
+Marisol: And someone from outside the team reads it.
+Peter: And a break-even, always, even an ugly one.
+Dalia: And no all-users send in the same week as a price change.
+Theo: And a slice test. I gave that up too easily.
+Anneke: And the fee on the item page. Not "before they commit."
+Theo: And that. Jonah, are those actions or feelings?
+Jonah: Four of them are actions. Owners go in the doc.
+Theo: Does anyone want to try again? Rina asked me.
+Peter: Not this quarter.
+Dalia: Sellers would want to be asked first.
+Ishan: I'd do it behind a slice. I'd actually like to.
+Theo: Okay. If it starts it'd be the thirtieth, and it starts with a blank page and no date. And somebody please look at whether anyone else has tried this. I said that before launch too, and I never followed it up.
+Dalia: I'll look in the research folder.
+Theo: Thanks. Pie?
+Jonah: Pie's tomorrow.
+=== 19
+title: Recovery and rebate check-in
+date: 25 10:00 10:30
+who: peter, lucia, marisol, gus
+col: fin-recovery
+topics: recovery, rebate, payouts, support
+planned: 26, 30
+---
+Peter: Rebate first. Did it arrive?
+Lucia: Yesterday at nine. {{rebate_n}} payments, {{rebate_total}}. Nothing bounced that I've seen.
+Marisol: I had a bump on payout questions Friday, {{paytix20}}, when the line showed up in the app, and {{paytix24}} yesterday when the money did. Mostly "is this real."
+Gus: They thought it was phishing. Three people sent me a screenshot asking if we'd been hacked.
+Peter: That's not the reaction I'd hoped for.
+Gus: It's a compliment? They didn't expect it.
+Peter: Recovery. Lucia.
+Lucia: Through yesterday. Completion {{cc24}}, base {{cc_base}}. Payout per order {{pp24}}, base {{pp_base}}. Item price {{ip24}}, base {{ip_base}}. So completion's most of the way there and payout's about two dollars short.
+Peter: Why's payout slower?
+Lucia: Same reason as always. Share of orders over sixty dollars. It's {{over60_24}} now, it was {{over60_base}} in the base week and {{over60_13}} on the thirteenth. It comes back when the coats do.
+Gus: They're coming back one at a time. I've got sellers relisting a single thing to see what happens. It's like feeding birds.
+Marisol: Fee tickets are {{feetix24}} a day now, from {{feetix14}} at the worst. I've let two of my people take their days back.
+Peter: And the buyer goodwill refunds? Rina set twenty-five dollars a person.
+Marisol: I haven't got a clean count. They're in with regular refunds under fee complaint. Lucia can see them.
+Lucia: Between the tenth and the nineteenth there were {{feecomplaint_refunds}} fee complaint refunds. I haven't run it since.
+Peter: Please run it through the end of the month. I'd like to close November with that on one line.
+Lucia: It'll be messy. Some of them would've been refunds anyway.
+Peter: Then one line and a footnote.
+Gus: Can I ask something that isn't numbers? Are we telling sellers when it's really done? Like, "you're back to where you were."
+Peter: They aren't back to where they were.
+Gus: Most of them don't know that. They look at the last sale.
+Marisol: I wouldn't tell people they've recovered. Let them find out.
+Peter: I agree with Marisol.
+Gus: Okay. I think I'd want to know, but okay.
+Peter: The forecast. I said two to three weeks. We're five days in and more than halfway on payout. Thanksgiving's going to muddy it.
+Lucia: Tomorrow'll be thin and Friday'll be loud. I'd not read either.
+Peter: I'd read Monday.
+Lucia: I'd read Monday too. It's the thirtieth, which is month end, so I'll be reading a lot of things.
+Marisol: Is there anything planned for fees that I should know about? I've got one person asking if it's coming back.
+Peter: I've heard there may be a new draft. I haven't seen it.
+Marisol: Could we have one rule, that I see the FAQ before it's printed?
+Peter: I'd support that. I'd also like the model read by someone who isn't me.
+Gus: I'll read it.
+Peter: That's kind, Gus. I meant someone who'd enjoy it.
+=== 20
+title: Fees 2.0 kickoff
+date: 30 10:00 10:40
+who: theo, jonah, ishan, dalia, peter, marisol, lucia
+col: prod-fees2
+topics: fees_2, fees, fee_display, seller_pricing
+---
+Theo: New page. I've got a draft with a lot of holes. I'd like to spend forty minutes making more holes.
+Marisol: Happy to help.
+Theo: The question. Can we lower what sellers pay without hurting them? I haven't put a fee in. There's a placeholder, seller at twelve percent and a buyer fee to be decided, and it's only there so there's something to shoot at.
+Peter: I'd take it out. People remember the number.
+Theo: You said that about your model.
+Peter: And I was right about it, sadly.
+Jonah: I'll make it a blank.
+Ishan: What do we know that's different from a month ago?
+Jonah: Sellers price off what sold, so we shouldn't count on prices dropping. {{repriced_pct_19}} of the launch listings repriced by the time we rolled back. Buyers mind where they see it more than I thought. The big orders go first.
+Marisol: And a seller doesn't care about the rate. She cares what landed in her account.
+Theo: So the metric isn't the fee. It's payout per order.
+Peter: And it has to be watched by listing price band. The average hid it for three days.
+Dalia: Can I ask what's left to recover? Because I'm still under on ratings.
+Jonah: Through yesterday completion's {{cc29}}, base {{cc_base}}. Payout per order {{pp29}}, base {{pp_base}}. Rating yesterday {{rating29|1}}, it was {{rating_base|1}}. So two of three, nearly.
+Dalia: The rating's going to take till January. It always does.
+Theo: I put a question in the draft in red. Has anyone seen this go wrong somewhere else? I looked last night for ten minutes and then my kid woke up.
+Ishan: We keep asking that at the end of meetings.
+Theo: I know. So I'm asking at the start. Dalia, you said at the retro you'd look in the research folder.
+Dalia: I did say that. I haven't. I've had the market, and the holiday. I'm pretty sure there's something, from early November. I'll look today.
+Theo: Today would be great.
+Peter: Who wrote it?
+Dalia: One of mine. I don't think I ever read it past the first page, if I'm honest.
+Jonah: Is it somewhere I can see?
+Dalia: It'd be in my folder, so no. Give me till this afternoon.
+Ishan: My constraint. Fee on the item page, or it doesn't ship. 4.3 makes that possible, it's in review at the stores. And a slice. Five percent of buyers, two weeks. I'm not negotiating that.
+Theo: You won't have to.
+Peter: Mine. Break-even on page one. And a payout floor, I'd like to see a version where a seller can't earn less than under Classic on the same item.
+Jonah: Like a guarantee?
+Peter: Like a guarantee, costed.
+Marisol: Mine. I see every customer sentence before it goes out, and I get a tag on day one.
+Jonah: There's a tag.
+Marisol: There's a tag now.
+Dalia: Mine's, I guess, ask sellers first. Gus has got a panel, they'd love to be asked. And no push.
+Theo: No push. Date?
+Ishan: No date.
+Theo: Rina said no date. I've got it in writing and I'm thinking of framing it.
+Peter: What would make us stop?
+Theo: Say more.
+Peter: Before we start. What result on the slice means we stop? Last time we said a judgment call, and we judged for six days.
+Jonah: Completion down five percent or payout per order down three, two days running?
+Ishan: On five percent of buyers that's forty starts a day. You'd be reading noise. You'd need the two weeks.
+Jonah: Then a longer slice, or a bigger one.
+Lucia: Sorry I'm late, I was closing the month. What did I miss?
+Theo: We have no numbers, no date and no fee.
+Lucia: That's the best plan we've had.

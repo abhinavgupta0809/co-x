@@ -1,0 +1,53 @@
+Meeting: Incident call: checkout drop
+Date: Friday, November 13, 2026
+Time: 20:30 to 21:10 Eastern
+Attendees: Rina Castellan (CEO), Theo Marlowe (VP Product), Ishan Veras (VP Tech), Dalia Okafor (VP Marketing), Peter Lindqvist (VP Data and Finance), Marisol Quan (Head of Support), Anneke Visser (Staff Engineer, Mobile)
+Recording owner: Ishan Veras
+Item: rf-mtg-12
+Notice: Synthetic. Refoldly is a fictional company. Auto transcript, lightly cleaned.
+
+Rina: Thirty minutes. Ishan, facts.
+Ishan: Checkout completion at 8 pm is 48.2% for the day. A normal day is 62%. The alarm went at 2 this afternoon on the rolling number. Servers are healthy, payments are healthy. The drop's on the buyer's side of the glass.
+Rina: Orders?
+Ishan: We're getting plenty of starts. 482 by five. They're not finishing.
+Peter: Payout per order is $27.04 as of eight. The base week was $32.60. I want to repeat that we lowered the seller fee.
+Marisol: 48 fee tickets as of eight. I've got three people on it and Jonah.
+Dalia: Sellers are writing to Gus directly. They're saying offers are coming in low. I don't have a count.
+Rina: I said no causes. I'm going to hold to that, because I can hear five of them coming. What can we turn off tonight?
+Theo: The policy. All buyers back to Classic, or some of them.
+Ishan: All of them is one change. Half is also one change. The buyer groups exist already, A and B, random.
+Rina: Why would we do half?
+Ishan: Because if we turn it all off and tomorrow's better, we won't know if it's the fee, or the weekend, or something else that moved today. Half tells us.
+Marisol: Half the people keep getting hurt so we can learn something.
+Ishan: Yes.
+Marisol: I want to make sure someone said that.
+Theo: I'm with Marisol in my gut and Ishan in my head. If it isn't the fee and we roll back, we've thrown away the launch and we still have the problem.
+Rina: How long would half need?
+Peter: We take about eight hundred starts a day. Four hundred a side. If the gap's anything like today you'd see it in two days.
+Ishan: Three to be decent about it.
+Dalia: So Monday.
+Rina: Anneke, you've been quiet.
+Anneke: I've got one thing I'm checking in the sessions table. I don't have it yet, the warehouse is behind. I'd rather not say half a thing on a call like this.
+Rina: Tomorrow?
+Anneke: Tomorrow morning.
+Rina: Peter, what does a week of this cost us?
+Peter: I won't give you a number tonight. Fee revenue's lower than base today, but not by as much as you'd think, because each order carries the buyer fee. The sellers are the ones losing.
+Rina: That's worse.
+Peter: I think so too.
+Rina: Is there anything else of ours that's live and making this louder?
+Dalia: We've got messages out today. I can look at pulling things.
+Rina: Look tonight.
+Dalia: Okay.
+Theo: What do we tell people? Customers, I mean.
+Marisol: The truth? "We're seeing problems with checkout and we've paused the new fee for some buyers while we look."
+Dalia: "Some buyers" is going to make a person ask which.
+Marisol: Then they'll ask.
+Rina: Use Marisol's. Decision. Half pause at midnight. Group B back on Classic. Ishan owns it, Bashir does the switch. We meet tomorrow at ten with whatever exists.
+Ishan: One rule please. No app changes this weekend, no prompts, no experiments. If two things move I can't read it.
+Theo: Agreed.
+Rina: And nobody writes a theory in the company channel. Incident channel, facts. Theories tomorrow, out loud.
+Marisol: Can I get two more people on tickets tomorrow?
+Rina: You can get me from nine till noon.
+Marisol: I'm going to hold you to that.
+Peter: Are we telling sellers anything tonight?
+Rina: Not until we can tell them something true. Go eat.

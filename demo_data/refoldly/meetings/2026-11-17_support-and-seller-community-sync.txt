@@ -1,0 +1,55 @@
+Meeting: Support and seller community sync
+Date: Tuesday, November 17, 2026
+Time: 14:00 to 14:35 Eastern
+Attendees: Marisol Quan (Head of Support), Gus Abernathy (Seller Community Manager), Camille Dufresne (Lifecycle Marketing Manager), Jonah Feld (Senior PM, Checkout)
+Recording owner: Theo Marlowe
+Item: rf-mtg-15
+Notice: Synthetic. Refoldly is a fictional company. Auto transcript, lightly cleaned.
+
+Marisol: I'm recording because I keep forgetting what I agreed to. Queue first. Yesterday was 148 tickets, 77 of them fees. Friday through Monday we took 302 fee tickets and I had 73 fee tickets open at midnight.
+Jonah: What's an average wait?
+Marisol: Long. A first reply took about an hour before launch. I'd say it's closer to three now. I haven't slept enough to do a proper average.
+Camille: What are they saying? I'm only seeing the push replies and those are, um, theatrical.
+Marisol: Three piles. Pile one, buyers, "you hid this." Pile two, buyers, "I paid it and I feel dumb, can I have it back." Pile three, sellers, "where's my money."
+Gus: Pile three's calling me.
+Marisol: What are you telling them?
+Gus: That I don't know yet and I'll call when I do. Which is true, and I can only say it about four more times.
+Jonah: Are they leaving? Leaving leaving?
+Gus: They're pulling the expensive stuff. They aren't closing accounts. There's a difference, right? You leave the door open a little. One woman has nineteen coats she normally sells from October to December, and she's put them on her own site.
+Camille: Can we get them back?
+Gus: If we undo it and pay them something, most of them, I think. If we undo it and say nothing, half. I made those numbers up just now, please don't write them down.
+Marisol: It's being recorded.
+Gus: Great.
+Jonah: The macro. You pulled it?
+Marisol: This morning. It told people the fee's shown before checkout. I'd been told that was true. It's true on one app and not the other.
+Camille: The FAQ still says it. It's on the site.
+Marisol: Then take it down.
+Camille: I can't without Dalia. She's on calls.
+Marisol: Camille, it's false.
+Camille: Yeah. Okay. I'll swap it for a plain holding line and tell her after. What's the line?
+Marisol: "We've paused this fee for some buyers while we fix how it's shown."
+Jonah: Is it only how it's shown, though?
+Marisol: It's what I can say without a lawyer.
+Gus: I'd say "while we look at whether we got it right." Sellers hear the difference.
+Marisol: Use Gus's.
+Jonah: The small order people. How many did we courtesy refund?
+Marisol: I lost count around thirty. There was never a tag.
+Jonah: I said Thursday for the tag.
+Marisol: You did say Thursday.
+Jonah: I got busy typing macros.
+Marisol: I know you did. I'm not mad. I'm a bit mad. Refund reasons are showing fee complaints now, which we never had. Lucia can count those.
+Gus: Can I say the thing nobody's going to like? The survey. Sellers told us in October how they set prices. I was in the room when we wrote it. Nobody prices off our fee.
+Jonah: It was in the appendix.
+Gus: I know where it was.
+Camille: I feel like everybody's got one of these. I've got one too. I asked to split the push.
+Jonah: Theo sent a note last night. He said it straight.
+Gus: He did, yeah. I thought that was decent of him.
+Marisol: What I want to know is when. Rina said Thursday for a decision?
+Jonah: Thursday the nineteenth, in the afternoon. If it's a rollback it's that midnight.
+Marisol: Then I staff heavy on Friday for "why did it change again." There'll be payout questions too if there's money going back.
+Gus: Will there be money going back?
+Jonah: Peter's working on options. I don't know.
+Gus: It matters more that it's unasked for than how much.
+Camille: That's going in whatever I write.
+Marisol: Okay. Camille swaps the FAQ today. Gus gets me the list of sellers who pulled more than one thing. Jonah, you make the tag.
+Jonah: I'll make the tag.

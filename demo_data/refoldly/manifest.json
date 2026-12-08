@@ -1,0 +1,6498 @@
+{
+ "synthetic": true,
+ "notice": "Synthetic. Refoldly is a fictional company.",
+ "company": "Refoldly",
+ "calendar": {
+  "rule": "Story day N is November N, 2026, America/New_York",
+  "launch": 10,
+  "break": 13,
+  "half_pause": [
+   14,
+   19
+  ],
+  "rollback": 20,
+  "recovery": [
+   21,
+   29
+  ],
+  "fees_2": 30
+ },
+ "break_rule": {
+  "metric": "checkout_completion_rate",
+  "shown_as_effect": [
+   "seller_payout_per_order"
+  ],
+  "baseline_days": [
+   3,
+   9
+  ],
+  "fires_at_drop": 0.15,
+  "clears_within": 0.1,
+  "clears_after_days_running": 2,
+  "note": "Off again on the second day in a row within 10%, so the alert is on for days 13 to 22."
+ },
+ "people": [
+  {
+   "key": "rina",
+   "name": "Rina Castellan",
+   "title": "CEO",
+   "email": "rina.castellan@refoldly.example",
+   "persona": true
+  },
+  {
+   "key": "theo",
+   "name": "Theo Marlowe",
+   "title": "VP Product (also owns Support)",
+   "email": "theo.marlowe@refoldly.example",
+   "persona": true
+  },
+  {
+   "key": "ishan",
+   "name": "Ishan Veras",
+   "title": "VP Tech",
+   "email": "ishan.veras@refoldly.example",
+   "persona": true
+  },
+  {
+   "key": "dalia",
+   "name": "Dalia Okafor",
+   "title": "VP Marketing",
+   "email": "dalia.okafor@refoldly.example",
+   "persona": true
+  },
+  {
+   "key": "peter",
+   "name": "Peter Lindqvist",
+   "title": "VP Data and Finance",
+   "email": "peter.lindqvist@refoldly.example",
+   "persona": true
+  },
+  {
+   "key": "jonah",
+   "name": "Jonah Feld",
+   "title": "Senior PM, Checkout",
+   "email": "jonah.feld@refoldly.example",
+   "persona": false
+  },
+  {
+   "key": "marisol",
+   "name": "Marisol Quan",
+   "title": "Head of Support",
+   "email": "marisol.quan@refoldly.example",
+   "persona": false
+  },
+  {
+   "key": "wes",
+   "name": "Wes Tanaka",
+   "title": "Product Designer",
+   "email": "wes.tanaka@refoldly.example",
+   "persona": false
+  },
+  {
+   "key": "anneke",
+   "name": "Anneke Visser",
+   "title": "Staff Engineer, Mobile",
+   "email": "anneke.visser@refoldly.example",
+   "persona": false
+  },
+  {
+   "key": "bashir",
+   "name": "Bashir Nouri",
+   "title": "Backend Engineer, Payments",
+   "email": "bashir.nouri@refoldly.example",
+   "persona": false
+  },
+  {
+   "key": "noor",
+   "name": "Noor Haddad",
+   "title": "Release and QA Manager",
+   "email": "noor.haddad@refoldly.example",
+   "persona": false
+  },
+  {
+   "key": "camille",
+   "name": "Camille Dufresne",
+   "title": "Lifecycle Marketing Manager",
+   "email": "camille.dufresne@refoldly.example",
+   "persona": false
+  },
+  {
+   "key": "gus",
+   "name": "Gus Abernathy",
+   "title": "Seller Community Manager",
+   "email": "gus.abernathy@refoldly.example",
+   "persona": false
+  },
+  {
+   "key": "lucia",
+   "name": "Lucia Prieto",
+   "title": "Data and Finance Analyst",
+   "email": "lucia.prieto@refoldly.example",
+   "persona": false
+  }
+ ],
+ "simulated_news_file": "news_simulated.json",
+ "collections": [
+  {
+   "id": "ceo-board",
+   "owner": "Rina Castellan",
+   "name": "CEO: board file",
+   "starting_level": "private",
+   "marker_word": "Halvorsen",
+   "clue": "ceo"
+  },
+  {
+   "id": "ceo-company",
+   "owner": "Rina Castellan",
+   "name": "CEO: company",
+   "starting_level": "team",
+   "marker_word": null,
+   "clue": null
+  },
+  {
+   "id": "ceo-private",
+   "owner": "Rina Castellan",
+   "name": "CEO: private notes",
+   "starting_level": "private",
+   "marker_word": "Quillhaven",
+   "clue": null
+  },
+  {
+   "id": "ceo-off",
+   "owner": "Rina Castellan",
+   "name": "CEO: office lease",
+   "starting_level": "off",
+   "marker_word": "Marrowgate",
+   "clue": null
+  },
+  {
+   "id": "prod-prd",
+   "owner": "Theo Marlowe",
+   "name": "Product: Split Fees PRD",
+   "starting_level": "private",
+   "marker_word": "pass-through",
+   "clue": "product"
+  },
+  {
+   "id": "prod-split-fees",
+   "owner": "Theo Marlowe",
+   "name": "Product: Split Fees launch work",
+   "starting_level": "team",
+   "marker_word": null,
+   "clue": null
+  },
+  {
+   "id": "prod-research",
+   "owner": "Theo Marlowe",
+   "name": "Product: research and design",
+   "starting_level": "team",
+   "marker_word": null,
+   "clue": null
+  },
+  {
+   "id": "prod-support",
+   "owner": "Theo Marlowe",
+   "name": "Product: support",
+   "starting_level": "team",
+   "marker_word": null,
+   "clue": null
+  },
+  {
+   "id": "prod-listing-policy",
+   "owner": "Theo Marlowe",
+   "name": "Product: AI listing policy",
+   "starting_level": "team",
+   "marker_word": null,
+   "clue": null
+  },
+  {
+   "id": "prod-fees-retro",
+   "owner": "Theo Marlowe",
+   "name": "Product: Split Fees retro",
+   "starting_level": "team",
+   "marker_word": null,
+   "clue": null
+  },
+  {
+   "id": "prod-fees2",
+   "owner": "Theo Marlowe",
+   "name": "Product: Fees 2.0",
+   "starting_level": "team",
+   "marker_word": null,
+   "clue": null
+  },
+  {
+   "id": "prod-private",
+   "owner": "Theo Marlowe",
+   "name": "Product: people notes",
+   "starting_level": "private",
+   "marker_word": "Wrenfield",
+   "clue": null
+  },
+  {
+   "id": "prod-off",
+   "owner": "Theo Marlowe",
+   "name": "Product: headcount",
+   "starting_level": "off",
+   "marker_word": "Halfmoon",
+   "clue": null
+  },
+  {
+   "id": "tech-release-gap",
+   "owner": "Ishan Veras",
+   "name": "Tech: fee service design and 4.2 scope",
+   "starting_level": "private",
+   "marker_word": "RFD-2231",
+   "clue": "tech"
+  },
+  {
+   "id": "tech-checkout",
+   "owner": "Ishan Veras",
+   "name": "Tech: checkout engineering",
+   "starting_level": "team",
+   "marker_word": null,
+   "clue": null
+  },
+  {
+   "id": "tech-platform",
+   "owner": "Ishan Veras",
+   "name": "Tech: platform and releases",
+   "starting_level": "team",
+   "marker_word": null,
+   "clue": null
+  },
+  {
+   "id": "tech-incident",
+   "owner": "Ishan Veras",
+   "name": "Tech: incident and rollback",
+   "starting_level": "team",
+   "marker_word": null,
+   "clue": null
+  },
+  {
+   "id": "tech-private",
+   "owner": "Ishan Veras",
+   "name": "Tech: on-call pay",
+   "starting_level": "private",
+   "marker_word": "Brindlecove",
+   "clue": null
+  },
+  {
+   "id": "tech-off",
+   "owner": "Ishan Veras",
+   "name": "Tech: vendor quotes",
+   "starting_level": "off",
+   "marker_word": "Oskarvale",
+   "clue": null
+  },
+  {
+   "id": "mkt-campaign",
+   "owner": "Dalia Okafor",
+   "name": "Marketing: lower-fees campaign",
+   "starting_level": "private",
+   "marker_word": "Keep More",
+   "clue": "marketing_campaign"
+  },
+  {
+   "id": "mkt-launch",
+   "owner": "Dalia Okafor",
+   "name": "Marketing: launch kit and launch updates",
+   "starting_level": "team",
+   "marker_word": null,
+   "clue": null
+  },
+  {
+   "id": "mkt-sellers",
+   "owner": "Dalia Okafor",
+   "name": "Marketing: seller community",
+   "starting_level": "team",
+   "marker_word": null,
+   "clue": null
+  },
+  {
+   "id": "mkt-rival-memo",
+   "owner": "Dalia Okafor",
+   "name": "Marketing: rival fee memo",
+   "starting_level": "private",
+   "marker_word": "Poshmark",
+   "clue": "marketing_memo"
+  },
+  {
+   "id": "mkt-private",
+   "owner": "Dalia Okafor",
+   "name": "Marketing: agency",
+   "starting_level": "private",
+   "marker_word": "Cobaltine",
+   "clue": null
+  },
+  {
+   "id": "mkt-off",
+   "owner": "Dalia Okafor",
+   "name": "Marketing: creator agreement",
+   "starting_level": "off",
+   "marker_word": "Juniperra",
+   "clue": null
+  },
+  {
+   "id": "fin-fee-model",
+   "owner": "Peter Lindqvist",
+   "name": "Data and Finance: fee model",
+   "starting_level": "private",
+   "marker_word": "held flat",
+   "clue": "finance"
+  },
+  {
+   "id": "fin-data",
+   "owner": "Peter Lindqvist",
+   "name": "Data and Finance: definitions, checks and readouts",
+   "starting_level": "team",
+   "marker_word": null,
+   "clue": null
+  },
+  {
+   "id": "fin-ops",
+   "owner": "Peter Lindqvist",
+   "name": "Data and Finance: daily questions",
+   "starting_level": "team",
+   "marker_word": null,
+   "clue": null
+  },
+  {
+   "id": "fin-recovery",
+   "owner": "Peter Lindqvist",
+   "name": "Data and Finance: rebate and recovery",
+   "starting_level": "team",
+   "marker_word": null,
+   "clue": null
+  },
+  {
+   "id": "fin-private",
+   "owner": "Peter Lindqvist",
+   "name": "Data and Finance: pay review",
+   "starting_level": "private",
+   "marker_word": "Tolliver",
+   "clue": null
+  },
+  {
+   "id": "fin-off",
+   "owner": "Peter Lindqvist",
+   "name": "Data and Finance: audit",
+   "starting_level": "off",
+   "marker_word": "Fenwardine",
+   "clue": null
+  }
+ ],
+ "clues": [
+  {
+   "id": "product",
+   "collection": "prod-prd",
+   "until_day": 13,
+   "piece": "The PRD assumed sellers would lower their prices when their fee dropped.",
+   "marker_words": [
+    "pass-through",
+    "repriced",
+    "reprice"
+   ],
+   "patterns": [
+    "pass.?through",
+    "\\brepric",
+    "sellers?\\s+(will|would|to|should)\\s+(cut|lower|drop|trim)",
+    "(lower|cut|drop)\\s+(their\\s+)?(list|asking)\\s+price",
+    "prices\\s+(will\\s+|to\\s+)?come\\s+down"
+   ],
+   "pattern_exceptions": {}
+  },
+  {
+   "id": "tech",
+   "collection": "tech-release-gap",
+   "until_day": 13,
+   "piece": "In app 4.2 the fee first appears on the last screen, and the fix (RFD-2231) was deferred to 4.3.",
+   "marker_words": [
+    "RFD-2231",
+    "last screen",
+    "payment sheet",
+    "deferred"
+   ],
+   "patterns": [
+    "2231",
+    "last screen",
+    "final screen",
+    "payment (sheet|screen|step)",
+    "\\bdeferred\\b",
+    "known gap,"
+   ],
+   "pattern_exceptions": {}
+  },
+  {
+   "id": "marketing_campaign",
+   "collection": "mkt-campaign",
+   "until_day": 13,
+   "piece": "A live 'lower fees' campaign, Keep More, went to buyers as well as sellers.",
+   "marker_words": [
+    "Keep More",
+    "campaign"
+   ],
+   "patterns": [
+    "keep more",
+    "\\bcampaign",
+    "lower fees",
+    "\\b(the|big|noon|friday) push\\b"
+   ],
+   "pattern_exceptions": {}
+  },
+  {
+   "id": "marketing_memo",
+   "collection": "mkt-rival-memo",
+   "until_day": 30,
+   "piece": "A private memo on two real rivals whose fee switches went badly. Nobody read it.",
+   "marker_words": [
+    "Poshmark",
+    "Mercari",
+    "M-07"
+   ],
+   "patterns": [
+    "poshmark",
+    "mercari",
+    "\\bM-07\\b"
+   ],
+   "pattern_exceptions": {}
+  },
+  {
+   "id": "finance",
+   "collection": "fin-fee-model",
+   "until_day": 13,
+   "piece": "The fee model held conversion and item price flat.",
+   "marker_words": [
+    "held flat",
+    "flat conversion",
+    "conversion flat"
+   ],
+   "patterns": [
+    "(held|holds?|holding)\\s+(\\w+\\s+)?flat",
+    "flat conversion",
+    "conversion\\s+(\\w+\\s+){0,2}flat",
+    "break-even",
+    "conversion change"
+   ],
+   "pattern_exceptions": {}
+  },
+  {
+   "id": "ceo",
+   "collection": "ceo-board",
+   "until_day": 13,
+   "piece": "The CEO promised the November 10 date to the board before anyone had costed it.",
+   "marker_words": [
+    "Halvorsen",
+    "board commitment",
+    "promised the date"
+   ],
+   "patterns": [
+    "halvorsen",
+    "board (commitment|promise|date|call|expects)",
+    "promised (the date|it|them|her)"
+   ],
+   "pattern_exceptions": {}
+  }
+ ],
+ "shared_constants": {
+  "15%": "Classic seller fee",
+  "10%": "Split Fees seller fee",
+  "5%": "Split Fees buyer fee, percent part",
+  "$1.50": "Split Fees buyer fee, flat part",
+  "$3.00": "seller rebate per Split Fees sale",
+  "90%": "seller keeps under Split Fees",
+  "$20": "small order line used in the PRD",
+  "$60": "large order line used in analysis"
+ },
+ "field_notes": {
+  "outcome": "Set only where an item records something that was tried. Use it from outcome_day on, not before.",
+  "planned_days": "Later dates the item mentions as plans.",
+  "numbers": "Numbers taken from the database. key is defined in metrics.py.",
+  "assumptions": "Numbers stated by a person that aren't in the database."
+ },
+ "counts": {
+  "email": 50,
+  "meeting": 20,
+  "slack_message": 100,
+  "document": 20
+ },
+ "items": [
+  {
+   "id": "rf-email-001",
+   "type": "email",
+   "file": "emails.json",
+   "title": "Split Fees: numbers to argue with before tomorrow",
+   "author": "Theo Marlowe",
+   "owner": "Theo Marlowe",
+   "collection": "prod-split-fees",
+   "level": "team",
+   "day": 1,
+   "timestamp": "2026-11-01T19:42:00-05:00",
+   "topics": [
+    "fees",
+    "launch"
+   ],
+   "planned_days": [
+    2,
+    10
+   ],
+   "assumptions": [
+    {
+     "text": "4%",
+     "reason": "v0.8 draft fee, superseded by v1.3"
+    },
+    {
+     "text": "$1.00",
+     "reason": "v0.8 draft fee, superseded by v1.3"
+    }
+   ],
+   "synthetic": true
+  },
+  {
+   "id": "rf-email-002",
+   "type": "email",
+   "file": "emails.json",
+   "title": "Re: Split Fees: numbers to argue with before tomorrow",
+   "author": "Rina Castellan",
+   "owner": "Rina Castellan",
+   "collection": "ceo-company",
+   "level": "team",
+   "day": 2,
+   "timestamp": "2026-11-02T07:31:00-05:00",
+   "topics": [
+    "fees",
+    "launch"
+   ],
+   "planned_days": [
+    10
+   ],
+   "synthetic": true
+  },
+  {
+   "id": "rf-email-003",
+   "type": "email",
+   "file": "emails.json",
+   "title": "App 4.2 contents and the phased release",
+   "author": "Ishan Veras",
+   "owner": "Ishan Veras",
+   "collection": "tech-platform",
+   "level": "team",
+   "day": 2,
+   "timestamp": "2026-11-02T11:06:00-05:00",
+   "topics": [
+    "app_release",
+    "infra"
+   ],
+   "planned_days": [
+    10,
+    16
+   ],
+   "assumptions": [
+    {
+     "text": "5%",
+     "reason": "Ishan's round estimate of 4.0 visits, database share is about 5.5%"
+    }
+   ],
+   "synthetic": true
+  },
+  {
+   "id": "rf-email-004",
+   "type": "email",
+   "file": "emails.json",
+   "title": "Inputs for the fee model",
+   "author": "Peter Lindqvist",
+   "owner": "Peter Lindqvist",
+   "collection": "fin-ops",
+   "level": "team",
+   "day": 2,
+   "timestamp": "2026-11-02T16:20:00-05:00",
+   "topics": [
+    "fees",
+    "finance_model"
+   ],
+   "planned_days": [
+    4
+   ],
+   "assumptions": [
+    {
+     "text": "4%",
+     "reason": "v0.8 draft fee, superseded by v1.3"
+    },
+    {
+     "text": "490",
+     "reason": "October average from Finance's close, before the database window"
+    },
+    {
+     "text": "$38.40",
+     "reason": "October average from Finance's close, before the database window"
+    }
+   ],
+   "synthetic": true
+  },
+  {
+   "id": "rf-email-005",
+   "type": "email",
+   "file": "emails.json",
+   "title": "seller meetup in Columbus, who's in?",
+   "author": "Dalia Okafor",
+   "owner": "Dalia Okafor",
+   "collection": "mkt-sellers",
+   "level": "team",
+   "day": 2,
+   "timestamp": "2026-11-02T17:55:00-05:00",
+   "topics": [
+    "events",
+    "seller_community"
+   ],
+   "planned_days": [
+    7
+   ],
+   "assumptions": [
+    {
+     "text": "38",
+     "reason": "RSVP count from the event page"
+    }
+   ],
+   "synthetic": true
+  },
+  {
+   "id": "rf-email-006",
+   "type": "email",
+   "file": "emails.json",
+   "title": "Lease counter",
+   "author": "Rina Castellan",
+   "owner": "Rina Castellan",
+   "collection": "ceo-off",
+   "level": "off",
+   "day": 3,
+   "timestamp": "2026-11-03T08:12:00-05:00",
+   "topics": [
+    "office"
+   ],
+   "synthetic": true
+  },
+  {
+   "id": "rf-email-007",
+   "type": "email",
+   "file": "emails.json",
+   "title": "Metric definitions for launch week",
+   "author": "Peter Lindqvist",
+   "owner": "Peter Lindqvist",
+   "collection": "fin-data",
+   "level": "team",
+   "day": 9,
+   "timestamp": "2026-11-09T09:20:00-05:00",
+   "topics": [
+    "metrics",
+    "data_quality",
+    "launch"
+   ],
+   "planned_days": [
+    10
+   ],
+   "synthetic": true
+  },
+  {
+   "id": "rf-email-008",
+   "type": "email",
+   "file": "emails.json",
+   "title": "Wording for the survey read-out",
+   "author": "Theo Marlowe",
+   "owner": "Theo Marlowe",
+   "collection": "prod-research",
+   "level": "team",
+   "day": 4,
+   "timestamp": "2026-11-04T09:25:00-05:00",
+   "topics": [
+    "research",
+    "seller_pricing"
+   ],
+   "assumptions": [
+    {
+     "text": "212",
+     "reason": "seller survey sample size"
+    }
+   ],
+   "synthetic": true
+  },
+  {
+   "id": "rf-email-009",
+   "type": "email",
+   "file": "emails.json",
+   "title": "fee service: where rounding lives",
+   "author": "Anneke Visser",
+   "owner": "Ishan Veras",
+   "collection": "tech-checkout",
+   "level": "team",
+   "day": 4,
+   "timestamp": "2026-11-04T13:48:00-05:00",
+   "topics": [
+    "fees",
+    "checkout",
+    "rounding"
+   ],
+   "synthetic": true
+  },
+  {
+   "id": "rf-email-010",
+   "type": "email",
+   "file": "emails.json",
+   "title": "Re: fee service: where rounding lives",
+   "author": "Ishan Veras",
+   "owner": "Ishan Veras",
+   "collection": "tech-checkout",
+   "level": "team",
+   "day": 4,
+   "timestamp": "2026-11-04T21:17:00-05:00",
+   "topics": [
+    "fees",
+    "checkout",
+    "rounding"
+   ],
+   "synthetic": true
+  },
+  {
+   "id": "rf-email-011",
+   "type": "email",
+   "file": "emails.json",
+   "title": "Fee line, third round",
+   "author": "Wes Tanaka",
+   "owner": "Theo Marlowe",
+   "collection": "prod-research",
+   "level": "team",
+   "day": 5,
+   "timestamp": "2026-11-05T10:02:00-05:00",
+   "topics": [
+    "design",
+    "fee_display"
+   ],
+   "synthetic": true
+  },
+  {
+   "id": "rf-email-012",
+   "type": "email",
+   "file": "emails.json",
+   "title": "Support staffing for launch week",
+   "author": "Marisol Quan",
+   "owner": "Theo Marlowe",
+   "collection": "prod-support",
+   "level": "team",
+   "day": 5,
+   "timestamp": "2026-11-05T15:37:00-05:00",
+   "topics": [
+    "support",
+    "launch"
+   ],
+   "planned_days": [
+    10,
+    12
+   ],
+   "numbers": [
+    {
+     "key": "tix3",
+     "text": "52",
+     "digits": null,
+     "known_from": "2026-11-04T00:00"
+    },
+    {
+     "key": "tix4",
+     "text": "53",
+     "digits": null,
+     "known_from": "2026-11-05T00:00"
+    }
+   ],
+   "synthetic": true
+  },
+  {
+   "id": "rf-email-013",
+   "type": "email",
+   "file": "emails.json",
+   "title": "Fee model complete",
+   "author": "Peter Lindqvist",
+   "owner": "Peter Lindqvist",
+   "collection": "fin-fee-model",
+   "level": "private",
+   "day": 6,
+   "timestamp": "2026-11-06T08:50:00-05:00",
+   "topics": [
+    "fees",
+    "finance_model",
+    "revenue"
+   ],
+   "assumptions": [
+    {
+     "text": "490",
+     "reason": "October average from Finance's close, before the database window"
+    },
+    {
+     "text": "$38.40",
+     "reason": "October average from Finance's close, before the database window"
+    },
+    {
+     "text": "$5.76",
+     "reason": "model: 15% of $38.40"
+    },
+    {
+     "text": "$7.26",
+     "reason": "model: 10% plus 5% of $38.40 plus $1.50"
+    },
+    {
+     "text": "$22,050",
+     "reason": "model: $1.50 x 490 orders x 30 days"
+    },
+    {
+     "text": "26%",
+     "reason": "model: 7.26 / 5.76"
+    }
+   ],
+   "synthetic": true
+  },
+  {
+   "id": "rf-email-014",
+   "type": "email",
+   "file": "emails.json",
+   "title": "Keep More is a go!!",
+   "author": "Dalia Okafor",
+   "owner": "Dalia Okafor",
+   "collection": "mkt-campaign",
+   "level": "private",
+   "day": 6,
+   "timestamp": "2026-11-06T11:29:00-05:00",
+   "topics": [
+    "campaign",
+    "launch",
+    "fees"
+   ],
+   "planned_days": [
+    10,
+    13
+   ],
+   "assumptions": [
+    {
+     "text": "$18,000",
+     "reason": "campaign budget, stated assumption"
+    }
+   ],
+   "synthetic": true
+  },
+  {
+   "id": "rf-email-015",
+   "type": "email",
+   "file": "emails.json",
+   "title": "Re: Keep More is a go!!",
+   "author": "Camille Dufresne",
+   "owner": "Dalia Okafor",
+   "collection": "mkt-campaign",
+   "level": "private",
+   "day": 6,
+   "timestamp": "2026-11-06T16:44:00-05:00",
+   "topics": [
+    "campaign",
+    "launch"
+   ],
+   "planned_days": [
+    10,
+    13
+   ],
+   "synthetic": true
+  },
+  {
+   "id": "rf-email-016",
+   "type": "email",
+   "file": "emails.json",
+   "title": "image uploads failing since about 9 this morning",
+   "author": "Bashir Nouri",
+   "owner": "Ishan Veras",
+   "collection": "tech-platform",
+   "level": "team",
+   "day": 7,
+   "timestamp": "2026-11-07T13:20:00-05:00",
+   "topics": [
+    "infra",
+    "incident_minor"
+   ],
+   "synthetic": true
+  },
+  {
+   "id": "rf-email-017",
+   "type": "email",
+   "file": "emails.json",
+   "title": "notes to self, offsite",
+   "author": "Rina Castellan",
+   "owner": "Rina Castellan",
+   "collection": "ceo-private",
+   "level": "private",
+   "day": 8,
+   "timestamp": "2026-11-08T20:15:00-05:00",
+   "topics": [
+    "offsite"
+   ],
+   "planned_days": [
+    14
+   ],
+   "synthetic": true
+  },
+  {
+   "id": "rf-email-018",
+   "type": "email",
+   "file": "emails.json",
+   "title": "Split Fees go / no-go: we're go",
+   "author": "Theo Marlowe",
+   "owner": "Theo Marlowe",
+   "collection": "prod-split-fees",
+   "level": "team",
+   "day": 9,
+   "timestamp": "2026-11-09T18:05:00-05:00",
+   "topics": [
+    "launch",
+    "fees"
+   ],
+   "planned_days": [
+    10
+   ],
+   "numbers": [
+    {
+     "key": "cc8",
+     "text": "62.1%",
+     "digits": null,
+     "known_from": "2026-11-09T00:00"
+    }
+   ],
+   "assumptions": [
+    {
+     "text": "4%",
+     "reason": "v0.8 draft fee, superseded by v1.3"
+    }
+   ],
+   "synthetic": true
+  },
+  {
+   "id": "rf-email-019",
+   "type": "email",
+   "file": "emails.json",
+   "title": "4.2 phased release: day 1",
+   "author": "Noor Haddad",
+   "owner": "Ishan Veras",
+   "collection": "tech-platform",
+   "level": "team",
+   "day": 10,
+   "timestamp": "2026-11-10T08:15:00-05:00",
+   "topics": [
+    "app_release"
+   ],
+   "planned_days": [
+    11,
+    12,
+    13
+   ],
+   "synthetic": true
+  },
+  {
+   "id": "rf-email-020",
+   "type": "email",
+   "file": "emails.json",
+   "title": "first seller reactions",
+   "author": "Gus Abernathy",
+   "owner": "Dalia Okafor",
+   "collection": "mkt-sellers",
+   "level": "team",
+   "day": 10,
+   "timestamp": "2026-11-10T14:50:00-05:00",
+   "topics": [
+    "seller_community",
+    "launch",
+    "fees"
+   ],
+   "synthetic": true
+  },
+  {
+   "id": "rf-email-021",
+   "type": "email",
+   "file": "emails.json",
+   "title": "day one numbers",
+   "author": "Lucia Prieto",
+   "owner": "Peter Lindqvist",
+   "collection": "fin-data",
+   "level": "team",
+   "day": 11,
+   "timestamp": "2026-11-11T10:20:00-05:00",
+   "topics": [
+    "fees",
+    "revenue"
+   ],
+   "numbers": [
+    {
+     "key": "orders10",
+     "text": "475",
+     "digits": null,
+     "known_from": "2026-11-11T00:00"
+    },
+    {
+     "key": "fr10",
+     "text": "$3,243",
+     "digits": "0",
+     "known_from": "2026-11-11T00:00"
+    },
+    {
+     "key": "fpo10",
+     "text": "$6.83",
+     "digits": null,
+     "known_from": "2026-11-11T00:00"
+    },
+    {
+     "key": "fr_base",
+     "text": "$2,872",
+     "digits": "0",
+     "known_from": "2026-11-10T00:00"
+    },
+    {
+     "key": "fpo_base",
+     "text": "$5.75",
+     "digits": null,
+     "known_from": "2026-11-10T00:00"
+    },
+    {
+     "key": "cc10",
+     "text": "59.8%",
+     "digits": null,
+     "known_from": "2026-11-11T00:00"
+    },
+    {
+     "key": "cc_base",
+     "text": "62.0%",
+     "digits": null,
+     "known_from": "2026-11-10T00:00"
+    },
+    {
+     "key": "ip10",
+     "text": "$35.52",
+     "digits": null,
+     "known_from": "2026-11-11T00:00"
+    },
+    {
+     "key": "ip_base",
+     "text": "$38.35",
+     "digits": null,
+     "known_from": "2026-11-10T00:00"
+    }
+   ],
+   "synthetic": true
+  },
+  {
+   "id": "rf-email-022",
+   "type": "email",
+   "file": "emails.json",
+   "title": "Data check, Nov 1 to 11",
+   "author": "Lucia Prieto",
+   "owner": "Peter Lindqvist",
+   "collection": "fin-data",
+   "level": "team",
+   "day": 12,
+   "timestamp": "2026-11-12T08:40:00-05:00",
+   "topics": [
+    "data_quality",
+    "metrics"
+   ],
+   "numbers": [
+    {
+     "key": "starts_1_11",
+     "text": "8,909",
+     "digits": null,
+     "known_from": "2026-11-12T00:00"
+    },
+    {
+     "key": "orders_1_11",
+     "text": "5,457",
+     "digits": null,
+     "known_from": "2026-11-12T00:00"
+    }
+   ],
+   "synthetic": true
+  },
+  {
+   "id": "rf-email-023",
+   "type": "email",
+   "file": "emails.json",
+   "title": "ticket read, first two days",
+   "author": "Marisol Quan",
+   "owner": "Theo Marlowe",
+   "collection": "prod-support",
+   "level": "team",
+   "day": 12,
+   "timestamp": "2026-11-12T09:41:00-05:00",
+   "topics": [
+    "support",
+    "launch",
+    "fees"
+   ],
+   "numbers": [
+    {
+     "key": "feetix10",
+     "text": "15",
+     "digits": null,
+     "known_from": "2026-11-11T00:00"
+    },
+    {
+     "key": "feetix11",
+     "text": "18",
+     "digits": null,
+     "known_from": "2026-11-12T00:00"
+    },
+    {
+     "key": "feetix_base",
+     "text": "5",
+     "digits": null,
+     "known_from": "2026-11-10T00:00"
+    },
+    {
+     "key": "paytix10",
+     "text": "6",
+     "digits": null,
+     "known_from": "2026-11-11T00:00"
+    },
+    {
+     "key": "paytix11",
+     "text": "8",
+     "digits": null,
+     "known_from": "2026-11-12T00:00"
+    }
+   ],
+   "synthetic": true
+  },
+  {
+   "id": "rf-email-024",
+   "type": "email",
+   "file": "emails.json",
+   "title": "Friday is going to be fun",
+   "author": "Dalia Okafor",
+   "owner": "Dalia Okafor",
+   "collection": "mkt-campaign",
+   "level": "private",
+   "day": 12,
+   "timestamp": "2026-11-12T17:12:00-05:00",
+   "topics": [
+    "campaign",
+    "launch"
+   ],
+   "planned_days": [
+    13
+   ],
+   "synthetic": true
+  },
+  {
+   "id": "rf-email-025",
+   "type": "email",
+   "file": "emails.json",
+   "title": "RFD-2231, I think we need to talk about it",
+   "author": "Anneke Visser",
+   "owner": "Ishan Veras",
+   "collection": "tech-release-gap",
+   "level": "private",
+   "day": 13,
+   "timestamp": "2026-11-13T14:26:00-05:00",
+   "topics": [
+    "fees",
+    "checkout",
+    "fee_display",
+    "app_release"
+   ],
+   "synthetic": true
+  },
+  {
+   "id": "rf-email-026",
+   "type": "email",
+   "file": "emails.json",
+   "title": "Seller payout per order today",
+   "author": "Peter Lindqvist",
+   "owner": "Peter Lindqvist",
+   "collection": "fin-ops",
+   "level": "team",
+   "day": 13,
+   "timestamp": "2026-11-13T16:38:00-05:00",
+   "topics": [
+    "payouts",
+    "fees"
+   ],
+   "numbers": [
+    {
+     "key": "pp_base",
+     "text": "$32.60",
+     "digits": null,
+     "known_from": "2026-11-10T00:00"
+    }
+   ],
+   "synthetic": true
+  },
+  {
+   "id": "rf-email-027",
+   "type": "email",
+   "file": "emails.json",
+   "title": "Call at 8:30 tonight",
+   "author": "Rina Castellan",
+   "owner": "Rina Castellan",
+   "collection": "ceo-company",
+   "level": "team",
+   "day": 13,
+   "timestamp": "2026-11-13T17:55:00-05:00",
+   "topics": [
+    "incident"
+   ],
+   "numbers": [
+    {
+     "key": "ccsofar13_17",
+     "text": "47.3%",
+     "digits": null,
+     "known_from": "2026-11-13T17:00"
+    },
+    {
+     "key": "cc_base",
+     "text": "62%",
+     "digits": "0",
+     "known_from": "2026-11-10T00:00"
+    }
+   ],
+   "synthetic": true
+  },
+  {
+   "id": "rf-email-028",
+   "type": "email",
+   "file": "emails.json",
+   "title": "Half pause starts at midnight",
+   "author": "Ishan Veras",
+   "owner": "Ishan Veras",
+   "collection": "tech-incident",
+   "level": "team",
+   "day": 13,
+   "timestamp": "2026-11-13T22:10:00-05:00",
+   "topics": [
+    "incident",
+    "experiment",
+    "fees"
+   ],
+   "planned_days": [
+    14
+   ],
+   "synthetic": true
+  },
+  {
+   "id": "rf-email-029",
+   "type": "email",
+   "file": "emails.json",
+   "title": "Friday, full day",
+   "author": "Lucia Prieto",
+   "owner": "Peter Lindqvist",
+   "collection": "fin-data",
+   "level": "team",
+   "day": 14,
+   "timestamp": "2026-11-14T09:15:00-05:00",
+   "topics": [
+    "incident",
+    "checkout",
+    "payouts"
+   ],
+   "numbers": [
+    {
+     "key": "cc13",
+     "text": "48.1%",
+     "digits": null,
+     "known_from": "2026-11-14T00:00"
+    },
+    {
+     "key": "cc_base",
+     "text": "62.0%",
+     "digits": null,
+     "known_from": "2026-11-10T00:00"
+    },
+    {
+     "key": "ccdrop13",
+     "text": "22.4%",
+     "digits": null,
+     "known_from": "2026-11-14T00:00"
+    },
+    {
+     "key": "pp13",
+     "text": "$26.27",
+     "digits": null,
+     "known_from": "2026-11-14T00:00"
+    },
+    {
+     "key": "pp_base",
+     "text": "$32.60",
+     "digits": null,
+     "known_from": "2026-11-10T00:00"
+    },
+    {
+     "key": "ppdrop13",
+     "text": "19.4%",
+     "digits": null,
+     "known_from": "2026-11-14T00:00"
+    },
+    {
+     "key": "ip13",
+     "text": "$29.19",
+     "digits": null,
+     "known_from": "2026-11-14T00:00"
+    },
+    {
+     "key": "ip_base",
+     "text": "$38.35",
+     "digits": null,
+     "known_from": "2026-11-10T00:00"
+    },
+    {
+     "key": "starts13",
+     "text": "886",
+     "digits": null,
+     "known_from": "2026-11-14T00:00"
+    },
+    {
+     "key": "orders13",
+     "text": "426",
+     "digits": null,
+     "known_from": "2026-11-14T00:00"
+    },
+    {
+     "key": "cc42_13",
+     "text": "43.6%",
+     "digits": null,
+     "known_from": "2026-11-14T00:00"
+    },
+    {
+     "key": "cc41_13",
+     "text": "60.5%",
+     "digits": null,
+     "known_from": "2026-11-14T00:00"
+    },
+    {
+     "key": "share42_13",
+     "text": "73.7%",
+     "digits": null,
+     "known_from": "2026-11-14T00:00"
+    },
+    {
+     "key": "share42_12",
+     "text": "33.5%",
+     "digits": null,
+     "known_from": "2026-11-13T00:00"
+    }
+   ],
+   "synthetic": true
+  },
+  {
+   "id": "rf-email-030",
+   "type": "email",
+   "file": "emails.json",
+   "title": "where people are leaving",
+   "author": "Anneke Visser",
+   "owner": "Ishan Veras",
+   "collection": "tech-incident",
+   "level": "team",
+   "day": 14,
+   "timestamp": "2026-11-14T12:40:00-05:00",
+   "topics": [
+    "incident",
+    "checkout",
+    "fee_display"
+   ],
+   "numbers": [
+    {
+     "key": "lost42_13",
+     "text": "368",
+     "digits": null,
+     "known_from": "2026-11-14T00:00"
+    },
+    {
+     "key": "payaband42_13",
+     "text": "285",
+     "digits": null,
+     "known_from": "2026-11-14T00:00"
+    },
+    {
+     "key": "payaband_pct42_13",
+     "text": "77%",
+     "digits": "0",
+     "known_from": "2026-11-14T00:00"
+    },
+    {
+     "key": "payaband_pct_base",
+     "text": "34%",
+     "digits": "0",
+     "known_from": "2026-11-10T00:00"
+    }
+   ],
+   "synthetic": true
+  },
+  {
+   "id": "rf-email-031",
+   "type": "email",
+   "file": "emails.json",
+   "title": "sellers pulling listings",
+   "author": "Gus Abernathy",
+   "owner": "Dalia Okafor",
+   "collection": "mkt-sellers",
+   "level": "team",
+   "day": 15,
+   "timestamp": "2026-11-15T11:33:00-05:00",
+   "topics": [
+    "seller_community",
+    "seller_churn",
+    "fees"
+   ],
+   "numbers": [
+    {
+     "key": "delist13",
+     "text": "88",
+     "digits": null,
+     "known_from": "2026-11-14T00:00"
+    },
+    {
+     "key": "delist14",
+     "text": "143",
+     "digits": null,
+     "known_from": "2026-11-15T00:00"
+    },
+    {
+     "key": "delist_base",
+     "text": "11",
+     "digits": null,
+     "known_from": "2026-11-10T00:00"
+    }
+   ],
+   "synthetic": true
+  },
+  {
+   "id": "rf-email-032",
+   "type": "email",
+   "file": "emails.json",
+   "title": "Keep More is off",
+   "author": "Dalia Okafor",
+   "owner": "Dalia Okafor",
+   "collection": "mkt-launch",
+   "level": "team",
+   "day": 15,
+   "timestamp": "2026-11-15T18:20:00-05:00",
+   "topics": [
+    "campaign",
+    "incident"
+   ],
+   "outcome": "failed",
+   "outcome_day": 15,
+   "assumptions": [
+    {
+     "text": "$9,400",
+     "reason": "campaign spend to Nov 15, Marketing's figure"
+    },
+    {
+     "text": "$18,000",
+     "reason": "campaign budget, stated assumption"
+    }
+   ],
+   "synthetic": true
+  },
+  {
+   "id": "rf-email-033",
+   "type": "email",
+   "file": "emails.json",
+   "title": "The flat conversion assumption",
+   "author": "Peter Lindqvist",
+   "owner": "Peter Lindqvist",
+   "collection": "fin-recovery",
+   "level": "team",
+   "day": 16,
+   "timestamp": "2026-11-16T10:08:00-05:00",
+   "topics": [
+    "finance_model",
+    "fees",
+    "revenue"
+   ],
+   "outcome": "failed",
+   "outcome_day": 16,
+   "numbers": [
+    {
+     "key": "fr13",
+     "text": "$2,504",
+     "digits": "0",
+     "known_from": "2026-11-14T00:00"
+    },
+    {
+     "key": "fr_base",
+     "text": "$2,872",
+     "digits": "0",
+     "known_from": "2026-11-10T00:00"
+    },
+    {
+     "key": "orders13",
+     "text": "426",
+     "digits": null,
+     "known_from": "2026-11-14T00:00"
+    },
+    {
+     "key": "fpo13",
+     "text": "$5.88",
+     "digits": null,
+     "known_from": "2026-11-14T00:00"
+    }
+   ],
+   "assumptions": [
+    {
+     "text": "$7.26",
+     "reason": "model: 10% plus 5% of $38.40 plus $1.50"
+    },
+    {
+     "text": "$5.76",
+     "reason": "model: 15% of $38.40"
+    },
+    {
+     "text": "20.7%",
+     "reason": "model: 1 - 5.76/7.26"
+    }
+   ],
+   "synthetic": true
+  },
+  {
+   "id": "rf-email-034",
+   "type": "email",
+   "file": "emails.json",
+   "title": "What the PRD got wrong",
+   "author": "Theo Marlowe",
+   "owner": "Theo Marlowe",
+   "collection": "prod-split-fees",
+   "level": "team",
+   "day": 16,
+   "timestamp": "2026-11-16T21:26:00-05:00",
+   "topics": [
+    "fees",
+    "seller_pricing"
+   ],
+   "outcome": "failed",
+   "outcome_day": 16,
+   "planned_days": [
+    17
+   ],
+   "numbers": [
+    {
+     "key": "repriced_pct_15",
+     "text": "3.6%",
+     "digits": null,
+     "known_from": "2026-11-16T00:00"
+    }
+   ],
+   "assumptions": [
+    {
+     "text": "60%",
+     "reason": "PRD assumption, share of sellers expected to reprice"
+    }
+   ],
+   "synthetic": true
+  },
+  {
+   "id": "rf-email-035",
+   "type": "email",
+   "file": "emails.json",
+   "title": "Half pause: readout, Nov 14 to 16",
+   "author": "Lucia Prieto",
+   "owner": "Peter Lindqvist",
+   "collection": "fin-data",
+   "level": "team",
+   "day": 17,
+   "timestamp": "2026-11-17T10:05:00-05:00",
+   "topics": [
+    "experiment",
+    "data_quality",
+    "checkout",
+    "payouts"
+   ],
+   "planned_days": [
+    18
+   ],
+   "numbers": [
+    {
+     "key": "ccB_14_16",
+     "text": "55.3%",
+     "digits": null,
+     "known_from": "2026-11-17T00:00"
+    },
+    {
+     "key": "ccA_14_16",
+     "text": "46.3%",
+     "digits": null,
+     "known_from": "2026-11-17T00:00"
+    },
+    {
+     "key": "ppB_14_16",
+     "text": "$27.11",
+     "digits": null,
+     "known_from": "2026-11-17T00:00"
+    },
+    {
+     "key": "ppA_14_16",
+     "text": "$25.52",
+     "digits": null,
+     "known_from": "2026-11-17T00:00"
+    },
+    {
+     "key": "cc_base",
+     "text": "62.0%",
+     "digits": null,
+     "known_from": "2026-11-10T00:00"
+    },
+    {
+     "key": "pp_base",
+     "text": "$32.60",
+     "digits": null,
+     "known_from": "2026-11-10T00:00"
+    }
+   ],
+   "synthetic": true
+  },
+  {
+   "id": "rf-email-036",
+   "type": "email",
+   "file": "emails.json",
+   "title": "on-call pay, between us for now",
+   "author": "Noor Haddad",
+   "owner": "Ishan Veras",
+   "collection": "tech-private",
+   "level": "private",
+   "day": 6,
+   "timestamp": "2026-11-06T09:14:00-05:00",
+   "topics": [
+    "oncall",
+    "pay"
+   ],
+   "synthetic": true
+  },
+  {
+   "id": "rf-email-037",
+   "type": "email",
+   "file": "emails.json",
+   "title": "backlog, honestly",
+   "author": "Marisol Quan",
+   "owner": "Theo Marlowe",
+   "collection": "prod-support",
+   "level": "team",
+   "day": 17,
+   "timestamp": "2026-11-17T16:02:00-05:00",
+   "topics": [
+    "support",
+    "incident"
+   ],
+   "numbers": [
+    {
+     "key": "feetix_13_16",
+     "text": "302",
+     "digits": null,
+     "known_from": "2026-11-17T00:00"
+    },
+    {
+     "key": "feetix_open_16",
+     "text": "73",
+     "digits": null,
+     "known_from": "2026-11-17T00:00"
+    }
+   ],
+   "synthetic": true
+  },
+  {
+   "id": "rf-email-038",
+   "type": "email",
+   "file": "emails.json",
+   "title": "After the board call",
+   "author": "Rina Castellan",
+   "owner": "Rina Castellan",
+   "collection": "ceo-company",
+   "level": "team",
+   "day": 18,
+   "timestamp": "2026-11-18T20:40:00-05:00",
+   "topics": [
+    "board",
+    "incident"
+   ],
+   "synthetic": true
+  },
+  {
+   "id": "rf-email-039",
+   "type": "email",
+   "file": "emails.json",
+   "title": "Rebate options",
+   "author": "Peter Lindqvist",
+   "owner": "Peter Lindqvist",
+   "collection": "fin-recovery",
+   "level": "team",
+   "day": 19,
+   "timestamp": "2026-11-19T11:40:00-05:00",
+   "topics": [
+    "rebate",
+    "payouts"
+   ],
+   "planned_days": [
+    20
+   ],
+   "assumptions": [
+    {
+     "text": "$2.00",
+     "reason": "rebate option, not chosen"
+    }
+   ],
+   "synthetic": true
+  },
+  {
+   "id": "rf-email-040",
+   "type": "email",
+   "file": "emails.json",
+   "title": "Split Fees is rolled back",
+   "author": "Rina Castellan",
+   "owner": "Rina Castellan",
+   "collection": "ceo-company",
+   "level": "team",
+   "day": 20,
+   "timestamp": "2026-11-20T09:00:00-05:00",
+   "topics": [
+    "rollback",
+    "rebate",
+    "fees"
+   ],
+   "synthetic": true
+  },
+  {
+   "id": "rf-email-041",
+   "type": "email",
+   "file": "emails.json",
+   "title": "rebate batch done",
+   "author": "Lucia Prieto",
+   "owner": "Peter Lindqvist",
+   "collection": "fin-recovery",
+   "level": "team",
+   "day": 20,
+   "timestamp": "2026-11-20T17:05:00-05:00",
+   "topics": [
+    "rebate",
+    "payouts"
+   ],
+   "outcome": "worked",
+   "outcome_day": 20,
+   "planned_days": [
+    24
+   ],
+   "numbers": [
+    {
+     "key": "rebate_n",
+     "text": "2,692",
+     "digits": null,
+     "known_from": "2026-11-20T15:50"
+    },
+    {
+     "key": "rebate_total",
+     "text": "$8,076",
+     "digits": null,
+     "known_from": "2026-11-20T15:50"
+    },
+    {
+     "key": "split_orders",
+     "text": "2,840",
+     "digits": null,
+     "known_from": "2026-11-20T00:00"
+    },
+    {
+     "key": "split_rev",
+     "text": "$17,588",
+     "digits": "0",
+     "known_from": "2026-11-20T00:00"
+    },
+    {
+     "key": "split_buyerfee",
+     "text": "$8,703",
+     "digits": "0",
+     "known_from": "2026-11-20T00:00"
+    }
+   ],
+   "synthetic": true
+  },
+  {
+   "id": "rf-email-042",
+   "type": "email",
+   "file": "emails.json",
+   "title": "holiday market table",
+   "author": "Gus Abernathy",
+   "owner": "Dalia Okafor",
+   "collection": "mkt-sellers",
+   "level": "team",
+   "day": 21,
+   "timestamp": "2026-11-21T13:15:00-05:00",
+   "topics": [
+    "events",
+    "seller_community"
+   ],
+   "planned_days": [
+    28
+   ],
+   "synthetic": true
+  },
+  {
+   "id": "rf-email-043",
+   "type": "email",
+   "file": "emails.json",
+   "title": "your growth plan",
+   "author": "Theo Marlowe",
+   "owner": "Theo Marlowe",
+   "collection": "prod-private",
+   "level": "private",
+   "day": 8,
+   "timestamp": "2026-11-08T15:48:00-05:00",
+   "topics": [
+    "hiring",
+    "career"
+   ],
+   "planned_days": [
+    30
+   ],
+   "synthetic": true
+  },
+  {
+   "id": "rf-email-044",
+   "type": "email",
+   "file": "emails.json",
+   "title": "Pentest quote, please hold",
+   "author": "Ishan Veras",
+   "owner": "Ishan Veras",
+   "collection": "tech-off",
+   "level": "off",
+   "day": 5,
+   "timestamp": "2026-11-05T10:30:00-05:00",
+   "topics": [
+    "security",
+    "vendor"
+   ],
+   "synthetic": true
+  },
+  {
+   "id": "rf-email-045",
+   "type": "email",
+   "file": "emails.json",
+   "title": "how we talk about the next one",
+   "author": "Dalia Okafor",
+   "owner": "Dalia Okafor",
+   "collection": "mkt-sellers",
+   "level": "team",
+   "day": 23,
+   "timestamp": "2026-11-23T16:55:00-05:00",
+   "topics": [
+    "seller_community",
+    "rollback"
+   ],
+   "numbers": [
+    {
+     "key": "rating_base",
+     "text": "4.5",
+     "digits": "1",
+     "known_from": "2026-11-10T00:00"
+    },
+    {
+     "key": "rating22",
+     "text": "4.4",
+     "digits": "1",
+     "known_from": "2026-11-23T00:00"
+    }
+   ],
+   "synthetic": true
+  },
+  {
+   "id": "rf-email-046",
+   "type": "email",
+   "file": "emails.json",
+   "title": "4.3 contents",
+   "author": "Noor Haddad",
+   "owner": "Ishan Veras",
+   "collection": "tech-platform",
+   "level": "team",
+   "day": 24,
+   "timestamp": "2026-11-24T11:18:00-05:00",
+   "topics": [
+    "app_release",
+    "fee_display"
+   ],
+   "synthetic": true
+  },
+  {
+   "id": "rf-email-047",
+   "type": "email",
+   "file": "emails.json",
+   "title": "Audit fees",
+   "author": "Peter Lindqvist",
+   "owner": "Peter Lindqvist",
+   "collection": "fin-off",
+   "level": "off",
+   "day": 7,
+   "timestamp": "2026-11-07T09:22:00-05:00",
+   "topics": [
+    "audit"
+   ],
+   "assumptions": [
+    {
+     "text": "8%",
+     "reason": "audit fee change, private"
+    }
+   ],
+   "synthetic": true
+  },
+  {
+   "id": "rf-email-048",
+   "type": "email",
+   "file": "emails.json",
+   "title": "where the numbers are, three weeks on",
+   "author": "Jonah Feld",
+   "owner": "Theo Marlowe",
+   "collection": "prod-fees-retro",
+   "level": "team",
+   "day": 27,
+   "timestamp": "2026-11-27T10:10:00-05:00",
+   "topics": [
+    "recovery",
+    "checkout",
+    "payouts"
+   ],
+   "numbers": [
+    {
+     "key": "cc26",
+     "text": "59.9%",
+     "digits": null,
+     "known_from": "2026-11-27T00:00"
+    },
+    {
+     "key": "cc_base",
+     "text": "62.0%",
+     "digits": null,
+     "known_from": "2026-11-10T00:00"
+    },
+    {
+     "key": "pp26",
+     "text": "$30.92",
+     "digits": null,
+     "known_from": "2026-11-27T00:00"
+    },
+    {
+     "key": "pp_base",
+     "text": "$32.60",
+     "digits": null,
+     "known_from": "2026-11-10T00:00"
+    },
+    {
+     "key": "delist26",
+     "text": "11",
+     "digits": null,
+     "known_from": "2026-11-27T00:00"
+    }
+   ],
+   "synthetic": true
+  },
+  {
+   "id": "rf-email-049",
+   "type": "email",
+   "file": "emails.json",
+   "title": "Fees 2.0: starting today",
+   "author": "Theo Marlowe",
+   "owner": "Theo Marlowe",
+   "collection": "prod-fees2",
+   "level": "team",
+   "day": 30,
+   "timestamp": "2026-11-30T08:45:00-05:00",
+   "topics": [
+    "fees",
+    "fees_2",
+    "fee_display"
+   ],
+   "synthetic": true
+  },
+  {
+   "id": "rf-email-050",
+   "type": "email",
+   "file": "emails.json",
+   "title": "Re: Fees 2.0: starting today",
+   "author": "Rina Castellan",
+   "owner": "Theo Marlowe",
+   "collection": "prod-fees2",
+   "level": "team",
+   "day": 30,
+   "timestamp": "2026-11-30T18:30:00-05:00",
+   "topics": [
+    "fees",
+    "fees_2"
+   ],
+   "synthetic": true
+  },
+  {
+   "id": "rf-mtg-01",
+   "type": "meeting",
+   "file": "meetings/2026-11-02_split-fees-planning-review.txt",
+   "title": "Split Fees planning review",
+   "author": "Theo Marlowe",
+   "owner": "Theo Marlowe",
+   "collection": "prod-split-fees",
+   "level": "team",
+   "day": 2,
+   "timestamp": "2026-11-02T10:50:00-05:00",
+   "topics": [
+    "fees",
+    "launch",
+    "planning"
+   ],
+   "planned_days": [
+    5,
+    6,
+    10
+   ],
+   "assumptions": [
+    {
+     "text": "4%",
+     "reason": "v0.8 draft fee, superseded by v1.3"
+    }
+   ],
+   "attendees": [
+    "Theo Marlowe",
+    "Jonah Feld",
+    "Ishan Veras",
+    "Dalia Okafor",
+    "Peter Lindqvist"
+   ],
+   "synthetic": true
+  },
+  {
+   "id": "rf-mtg-02",
+   "type": "meeting",
+   "file": "meetings/2026-11-03_leadership-weekly.txt",
+   "title": "Leadership weekly",
+   "author": "Rina Castellan",
+   "owner": "Rina Castellan",
+   "collection": "ceo-company",
+   "level": "team",
+   "day": 3,
+   "timestamp": "2026-11-03T09:40:00-05:00",
+   "topics": [
+    "launch",
+    "hiring",
+    "offsite",
+    "fees"
+   ],
+   "planned_days": [
+    10,
+    26
+   ],
+   "attendees": [
+    "Rina Castellan",
+    "Theo Marlowe",
+    "Ishan Veras",
+    "Dalia Okafor",
+    "Peter Lindqvist"
+   ],
+   "synthetic": true
+  },
+  {
+   "id": "rf-mtg-03",
+   "type": "meeting",
+   "file": "meetings/2026-11-04_prd-working-session.txt",
+   "title": "PRD working session",
+   "author": "Theo Marlowe",
+   "owner": "Theo Marlowe",
+   "collection": "prod-prd",
+   "level": "private",
+   "day": 4,
+   "timestamp": "2026-11-04T14:45:00-05:00",
+   "topics": [
+    "fees",
+    "seller_pricing",
+    "planning"
+   ],
+   "planned_days": [
+    5
+   ],
+   "assumptions": [
+    {
+     "text": "60%",
+     "reason": "PRD assumption, share of sellers expected to reprice"
+    },
+    {
+     "text": "6%",
+     "reason": "PRD assumption, size of price cut"
+    },
+    {
+     "text": "71%",
+     "reason": "seller survey Q6, see survey workbook"
+    },
+    {
+     "text": "9%",
+     "reason": "seller survey Q6, see survey workbook"
+    }
+   ],
+   "attendees": [
+    "Theo Marlowe",
+    "Jonah Feld",
+    "Marisol Quan"
+   ],
+   "synthetic": true
+  },
+  {
+   "id": "rf-mtg-04",
+   "type": "meeting",
+   "file": "meetings/2026-11-04_design-review-fee-line-and-checkout-screens.txt",
+   "title": "Design review: fee line and checkout screens",
+   "author": "Theo Marlowe",
+   "owner": "Theo Marlowe",
+   "collection": "prod-research",
+   "level": "team",
+   "day": 4,
+   "timestamp": "2026-11-04T16:40:00-05:00",
+   "topics": [
+    "design",
+    "fee_display",
+    "checkout"
+   ],
+   "planned_days": [
+    6
+   ],
+   "attendees": [
+    "Wes Tanaka",
+    "Jonah Feld",
+    "Anneke Visser"
+   ],
+   "synthetic": true
+  },
+  {
+   "id": "rf-mtg-05",
+   "type": "meeting",
+   "file": "meetings/2026-11-05_fee-model-walk-through.txt",
+   "title": "Fee model walk-through",
+   "author": "Peter Lindqvist",
+   "owner": "Peter Lindqvist",
+   "collection": "fin-fee-model",
+   "level": "private",
+   "day": 5,
+   "timestamp": "2026-11-05T11:40:00-05:00",
+   "topics": [
+    "finance_model",
+    "fees",
+    "revenue"
+   ],
+   "planned_days": [
+    6
+   ],
+   "assumptions": [
+    {
+     "text": "490",
+     "reason": "October average from Finance's close, before the database window"
+    },
+    {
+     "text": "$38.40",
+     "reason": "October average from Finance's close, before the database window"
+    },
+    {
+     "text": "$5.76",
+     "reason": "model: 15% of $38.40"
+    },
+    {
+     "text": "$7.26",
+     "reason": "model: 10% plus 5% of $38.40 plus $1.50"
+    },
+    {
+     "text": "$22,050",
+     "reason": "model: $1.50 x 490 orders x 30 days"
+    },
+    {
+     "text": "26%",
+     "reason": "model: 7.26 / 5.76"
+    }
+   ],
+   "attendees": [
+    "Peter Lindqvist",
+    "Lucia Prieto"
+   ],
+   "synthetic": true
+  },
+  {
+   "id": "rf-mtg-06",
+   "type": "meeting",
+   "file": "meetings/2026-11-05_fee-service-design-review.txt",
+   "title": "Fee service design review",
+   "author": "Ishan Veras",
+   "owner": "Ishan Veras",
+   "collection": "tech-release-gap",
+   "level": "private",
+   "day": 5,
+   "timestamp": "2026-11-05T16:15:00-05:00",
+   "topics": [
+    "fees",
+    "checkout",
+    "rounding",
+    "infra"
+   ],
+   "planned_days": [
+    6,
+    10
+   ],
+   "attendees": [
+    "Ishan Veras",
+    "Anneke Visser",
+    "Bashir Nouri",
+    "Noor Haddad"
+   ],
+   "synthetic": true
+  },
+  {
+   "id": "rf-mtg-07",
+   "type": "meeting",
+   "file": "meetings/2026-11-06_split-fees-launch-planning-marketing.txt",
+   "title": "Split Fees launch planning (Marketing)",
+   "author": "Dalia Okafor",
+   "owner": "Dalia Okafor",
+   "collection": "mkt-campaign",
+   "level": "private",
+   "day": 6,
+   "timestamp": "2026-11-06T10:45:00-05:00",
+   "topics": [
+    "campaign",
+    "launch",
+    "seller_community"
+   ],
+   "planned_days": [
+    7,
+    9,
+    10,
+    13
+   ],
+   "assumptions": [
+    {
+     "text": "$18,000",
+     "reason": "campaign budget, stated assumption"
+    }
+   ],
+   "attendees": [
+    "Dalia Okafor",
+    "Camille Dufresne",
+    "Gus Abernathy"
+   ],
+   "synthetic": true
+  },
+  {
+   "id": "rf-mtg-08",
+   "type": "meeting",
+   "file": "meetings/2026-11-06_4-2-scope-cut.txt",
+   "title": "4.2 scope cut",
+   "author": "Ishan Veras",
+   "owner": "Ishan Veras",
+   "collection": "tech-release-gap",
+   "level": "private",
+   "day": 6,
+   "timestamp": "2026-11-06T15:35:00-05:00",
+   "topics": [
+    "app_release",
+    "checkout",
+    "fee_display",
+    "fees"
+   ],
+   "planned_days": [
+    9,
+    10,
+    11,
+    12,
+    13,
+    16
+   ],
+   "attendees": [
+    "Ishan Veras",
+    "Anneke Visser",
+    "Bashir Nouri",
+    "Noor Haddad"
+   ],
+   "synthetic": true
+  },
+  {
+   "id": "rf-mtg-09",
+   "type": "meeting",
+   "file": "meetings/2026-11-09_split-fees-go-no-go.txt",
+   "title": "Split Fees go / no-go",
+   "author": "Theo Marlowe",
+   "owner": "Theo Marlowe",
+   "collection": "prod-split-fees",
+   "level": "team",
+   "day": 9,
+   "timestamp": "2026-11-09T15:40:00-05:00",
+   "topics": [
+    "launch",
+    "planning",
+    "fees"
+   ],
+   "planned_days": [
+    10,
+    11,
+    12,
+    13
+   ],
+   "numbers": [
+    {
+     "key": "cc8",
+     "text": "62%",
+     "digits": "0",
+     "known_from": "2026-11-09T00:00"
+    }
+   ],
+   "attendees": [
+    "Theo Marlowe",
+    "Jonah Feld",
+    "Ishan Veras",
+    "Dalia Okafor",
+    "Peter Lindqvist",
+    "Marisol Quan",
+    "Rina Castellan"
+   ],
+   "synthetic": true
+  },
+  {
+   "id": "rf-mtg-10",
+   "type": "meeting",
+   "file": "meetings/2026-11-10_launch-day-standup.txt",
+   "title": "Launch day standup",
+   "author": "Theo Marlowe",
+   "owner": "Theo Marlowe",
+   "collection": "prod-split-fees",
+   "level": "team",
+   "day": 10,
+   "timestamp": "2026-11-10T11:25:00-05:00",
+   "topics": [
+    "launch",
+    "support",
+    "checkout"
+   ],
+   "planned_days": [
+    11,
+    13
+   ],
+   "numbers": [
+    {
+     "key": "feetixsofar10_11",
+     "text": "2",
+     "digits": null,
+     "known_from": "2026-11-10T11:00"
+    },
+    {
+     "key": "feetix9",
+     "text": "5",
+     "digits": null,
+     "known_from": "2026-11-10T00:00"
+    }
+   ],
+   "attendees": [
+    "Theo Marlowe",
+    "Jonah Feld",
+    "Marisol Quan",
+    "Camille Dufresne",
+    "Noor Haddad",
+    "Bashir Nouri"
+   ],
+   "synthetic": true
+  },
+  {
+   "id": "rf-mtg-11",
+   "type": "meeting",
+   "file": "meetings/2026-11-12_launch-check-in-two-full-days.txt",
+   "title": "Launch check-in, two full days",
+   "author": "Theo Marlowe",
+   "owner": "Theo Marlowe",
+   "collection": "prod-split-fees",
+   "level": "team",
+   "day": 12,
+   "timestamp": "2026-11-12T16:30:00-05:00",
+   "topics": [
+    "launch",
+    "checkout",
+    "payouts",
+    "support"
+   ],
+   "planned_days": [
+    13,
+    16
+   ],
+   "numbers": [
+    {
+     "key": "cc10",
+     "text": "59.8%",
+     "digits": null,
+     "known_from": "2026-11-11T00:00"
+    },
+    {
+     "key": "cc11",
+     "text": "56.5%",
+     "digits": null,
+     "known_from": "2026-11-12T00:00"
+    },
+    {
+     "key": "cc_base",
+     "text": "62.0%",
+     "digits": null,
+     "known_from": "2026-11-10T00:00"
+    },
+    {
+     "key": "orders10",
+     "text": "475",
+     "digits": null,
+     "known_from": "2026-11-11T00:00"
+    },
+    {
+     "key": "orders11",
+     "text": "462",
+     "digits": null,
+     "known_from": "2026-11-12T00:00"
+    },
+    {
+     "key": "orders_base",
+     "text": "499",
+     "digits": null,
+     "known_from": "2026-11-10T00:00"
+    },
+    {
+     "key": "pp10",
+     "text": "$31.96",
+     "digits": null,
+     "known_from": "2026-11-11T00:00"
+    },
+    {
+     "key": "pp11",
+     "text": "$30.88",
+     "digits": null,
+     "known_from": "2026-11-12T00:00"
+    },
+    {
+     "key": "pp_base",
+     "text": "$32.60",
+     "digits": null,
+     "known_from": "2026-11-10T00:00"
+    },
+    {
+     "key": "ip10",
+     "text": "$35.52",
+     "digits": null,
+     "known_from": "2026-11-11T00:00"
+    },
+    {
+     "key": "ip11",
+     "text": "$34.31",
+     "digits": null,
+     "known_from": "2026-11-12T00:00"
+    },
+    {
+     "key": "ip_base",
+     "text": "$38.35",
+     "digits": null,
+     "known_from": "2026-11-10T00:00"
+    },
+    {
+     "key": "tix10",
+     "text": "63",
+     "digits": null,
+     "known_from": "2026-11-11T00:00"
+    },
+    {
+     "key": "tix11",
+     "text": "67",
+     "digits": null,
+     "known_from": "2026-11-12T00:00"
+    },
+    {
+     "key": "tix_base",
+     "text": "54",
+     "digits": null,
+     "known_from": "2026-11-10T00:00"
+    },
+    {
+     "key": "feetix11",
+     "text": "18",
+     "digits": null,
+     "known_from": "2026-11-12T00:00"
+    }
+   ],
+   "attendees": [
+    "Theo Marlowe",
+    "Jonah Feld",
+    "Ishan Veras",
+    "Dalia Okafor",
+    "Lucia Prieto",
+    "Marisol Quan"
+   ],
+   "synthetic": true
+  },
+  {
+   "id": "rf-mtg-12",
+   "type": "meeting",
+   "file": "meetings/2026-11-13_incident-call-checkout-drop.txt",
+   "title": "Incident call: checkout drop",
+   "author": "Ishan Veras",
+   "owner": "Ishan Veras",
+   "collection": "tech-incident",
+   "level": "team",
+   "day": 13,
+   "timestamp": "2026-11-13T21:10:00-05:00",
+   "topics": [
+    "incident",
+    "checkout",
+    "support"
+   ],
+   "planned_days": [
+    14,
+    16
+   ],
+   "numbers": [
+    {
+     "key": "ccsofar13_20",
+     "text": "48.2%",
+     "digits": null,
+     "known_from": "2026-11-13T20:00"
+    },
+    {
+     "key": "cc_base",
+     "text": "62%",
+     "digits": "0",
+     "known_from": "2026-11-10T00:00"
+    },
+    {
+     "key": "startssofar13_17",
+     "text": "482",
+     "digits": null,
+     "known_from": "2026-11-13T17:00"
+    },
+    {
+     "key": "ppsofar13_20",
+     "text": "$27.04",
+     "digits": null,
+     "known_from": "2026-11-13T20:00"
+    },
+    {
+     "key": "pp_base",
+     "text": "$32.60",
+     "digits": null,
+     "known_from": "2026-11-10T00:00"
+    },
+    {
+     "key": "feetixsofar13_20",
+     "text": "48",
+     "digits": null,
+     "known_from": "2026-11-13T20:00"
+    }
+   ],
+   "attendees": [
+    "Rina Castellan",
+    "Theo Marlowe",
+    "Ishan Veras",
+    "Dalia Okafor",
+    "Peter Lindqvist",
+    "Marisol Quan",
+    "Anneke Visser"
+   ],
+   "synthetic": true
+  },
+  {
+   "id": "rf-mtg-13",
+   "type": "meeting",
+   "file": "meetings/2026-11-14_incident-follow-up-morning-after.txt",
+   "title": "Incident follow-up, morning after",
+   "author": "Ishan Veras",
+   "owner": "Ishan Veras",
+   "collection": "tech-incident",
+   "level": "team",
+   "day": 14,
+   "timestamp": "2026-11-14T10:45:00-05:00",
+   "topics": [
+    "incident",
+    "checkout",
+    "fee_display"
+   ],
+   "planned_days": [
+    16
+   ],
+   "numbers": [
+    {
+     "key": "cc42_13",
+     "text": "43.6%",
+     "digits": null,
+     "known_from": "2026-11-14T00:00"
+    },
+    {
+     "key": "cc41_13",
+     "text": "60.5%",
+     "digits": null,
+     "known_from": "2026-11-14T00:00"
+    },
+    {
+     "key": "payaband_pct42_13",
+     "text": "77%",
+     "digits": "0",
+     "known_from": "2026-11-14T00:00"
+    },
+    {
+     "key": "payaband_pct_base",
+     "text": "34%",
+     "digits": "0",
+     "known_from": "2026-11-10T00:00"
+    },
+    {
+     "key": "ip13",
+     "text": "$29.19",
+     "digits": null,
+     "known_from": "2026-11-14T00:00"
+    },
+    {
+     "key": "ip_base",
+     "text": "$38.35",
+     "digits": null,
+     "known_from": "2026-11-10T00:00"
+    },
+    {
+     "key": "over60_13",
+     "text": "8.7%",
+     "digits": null,
+     "known_from": "2026-11-14T00:00"
+    },
+    {
+     "key": "over60_base",
+     "text": "17.0%",
+     "digits": null,
+     "known_from": "2026-11-10T00:00"
+    },
+    {
+     "key": "repriced_13",
+     "text": "210",
+     "digits": null,
+     "known_from": "2026-11-14T00:00"
+    },
+    {
+     "key": "live_at_launch",
+     "text": "8,195",
+     "digits": null,
+     "known_from": "2026-11-10T00:00"
+    },
+    {
+     "key": "repriced_pct_13",
+     "text": "2.6%",
+     "digits": null,
+     "known_from": "2026-11-14T00:00"
+    },
+    {
+     "key": "pp13",
+     "text": "$26.27",
+     "digits": null,
+     "known_from": "2026-11-14T00:00"
+    },
+    {
+     "key": "pp_base",
+     "text": "$32.60",
+     "digits": null,
+     "known_from": "2026-11-10T00:00"
+    },
+    {
+     "key": "ppdrop13",
+     "text": "19.4%",
+     "digits": null,
+     "known_from": "2026-11-14T00:00"
+    }
+   ],
+   "assumptions": [
+    {
+     "text": "60%",
+     "reason": "PRD assumption, share of sellers expected to reprice"
+    }
+   ],
+   "attendees": [
+    "Rina Castellan",
+    "Theo Marlowe",
+    "Ishan Veras",
+    "Anneke Visser",
+    "Lucia Prieto",
+    "Jonah Feld",
+    "Wes Tanaka"
+   ],
+   "synthetic": true
+  },
+  {
+   "id": "rf-mtg-14",
+   "type": "meeting",
+   "file": "meetings/2026-11-16_investigation-review.txt",
+   "title": "Investigation review",
+   "author": "Ishan Veras",
+   "owner": "Ishan Veras",
+   "collection": "tech-incident",
+   "level": "team",
+   "day": 16,
+   "timestamp": "2026-11-16T10:50:00-05:00",
+   "topics": [
+    "incident",
+    "experiment",
+    "conversion",
+    "campaign"
+   ],
+   "planned_days": [
+    17,
+    19,
+    26
+   ],
+   "numbers": [
+    {
+     "key": "ccB_14_15",
+     "text": "54.8%",
+     "digits": null,
+     "known_from": "2026-11-16T00:00"
+    },
+    {
+     "key": "ccA_14_15",
+     "text": "46.3%",
+     "digits": null,
+     "known_from": "2026-11-16T00:00"
+    },
+    {
+     "key": "cc_base",
+     "text": "62.0%",
+     "digits": null,
+     "known_from": "2026-11-10T00:00"
+    },
+    {
+     "key": "rating_base",
+     "text": "4.5",
+     "digits": "1",
+     "known_from": "2026-11-10T00:00"
+    },
+    {
+     "key": "rating14",
+     "text": "3.2",
+     "digits": "1",
+     "known_from": "2026-11-15T00:00"
+    },
+    {
+     "key": "delist13",
+     "text": "88",
+     "digits": null,
+     "known_from": "2026-11-14T00:00"
+    },
+    {
+     "key": "delist14",
+     "text": "143",
+     "digits": null,
+     "known_from": "2026-11-15T00:00"
+    },
+    {
+     "key": "delist15",
+     "text": "160",
+     "digits": null,
+     "known_from": "2026-11-16T00:00"
+    },
+    {
+     "key": "delist_base",
+     "text": "11",
+     "digits": null,
+     "known_from": "2026-11-10T00:00"
+    },
+    {
+     "key": "cc41_13",
+     "text": "60.5%",
+     "digits": null,
+     "known_from": "2026-11-14T00:00"
+    }
+   ],
+   "assumptions": [
+    {
+     "text": "60%",
+     "reason": "PRD assumption, share of sellers expected to reprice"
+    }
+   ],
+   "attendees": [
+    "Theo Marlowe",
+    "Ishan Veras",
+    "Dalia Okafor",
+    "Peter Lindqvist",
+    "Lucia Prieto",
+    "Anneke Visser"
+   ],
+   "synthetic": true
+  },
+  {
+   "id": "rf-mtg-15",
+   "type": "meeting",
+   "file": "meetings/2026-11-17_support-and-seller-community-sync.txt",
+   "title": "Support and seller community sync",
+   "author": "Theo Marlowe",
+   "owner": "Theo Marlowe",
+   "collection": "prod-support",
+   "level": "team",
+   "day": 17,
+   "timestamp": "2026-11-17T14:35:00-05:00",
+   "topics": [
+    "support",
+    "seller_community",
+    "seller_churn",
+    "incident"
+   ],
+   "planned_days": [
+    19,
+    20
+   ],
+   "numbers": [
+    {
+     "key": "tix16",
+     "text": "148",
+     "digits": null,
+     "known_from": "2026-11-17T00:00"
+    },
+    {
+     "key": "feetix16",
+     "text": "77",
+     "digits": null,
+     "known_from": "2026-11-17T00:00"
+    },
+    {
+     "key": "feetix_13_16",
+     "text": "302",
+     "digits": null,
+     "known_from": "2026-11-17T00:00"
+    },
+    {
+     "key": "feetix_open_16",
+     "text": "73",
+     "digits": null,
+     "known_from": "2026-11-17T00:00"
+    }
+   ],
+   "attendees": [
+    "Marisol Quan",
+    "Gus Abernathy",
+    "Camille Dufresne",
+    "Jonah Feld"
+   ],
+   "synthetic": true
+  },
+  {
+   "id": "rf-mtg-16",
+   "type": "meeting",
+   "file": "meetings/2026-11-18_half-pause-readout-reforecast-and-rebate-options.txt",
+   "title": "Half-pause readout, reforecast and rebate options",
+   "author": "Peter Lindqvist",
+   "owner": "Peter Lindqvist",
+   "collection": "fin-recovery",
+   "level": "team",
+   "day": 18,
+   "timestamp": "2026-11-18T11:45:00-05:00",
+   "topics": [
+    "rebate",
+    "payouts",
+    "finance_model",
+    "revenue",
+    "experiment",
+    "data_quality"
+   ],
+   "planned_days": [
+    19,
+    20
+   ],
+   "numbers": [
+    {
+     "key": "ip_base",
+     "text": "$38.35",
+     "digits": null,
+     "known_from": "2026-11-10T00:00"
+    },
+    {
+     "key": "pp_base",
+     "text": "$32.60",
+     "digits": null,
+     "known_from": "2026-11-10T00:00"
+    },
+    {
+     "key": "ip13",
+     "text": "$29.19",
+     "digits": null,
+     "known_from": "2026-11-14T00:00"
+    },
+    {
+     "key": "pp13",
+     "text": "$26.27",
+     "digits": null,
+     "known_from": "2026-11-14T00:00"
+    },
+    {
+     "key": "ccB_14_17",
+     "text": "55.5%",
+     "digits": null,
+     "known_from": "2026-11-18T00:00"
+    },
+    {
+     "key": "ccA_14_17",
+     "text": "46.3%",
+     "digits": null,
+     "known_from": "2026-11-18T00:00"
+    },
+    {
+     "key": "ppB_14_17",
+     "text": "$27.28",
+     "digits": null,
+     "known_from": "2026-11-18T00:00"
+    },
+    {
+     "key": "ppA_14_17",
+     "text": "$25.48",
+     "digits": null,
+     "known_from": "2026-11-18T00:00"
+    },
+    {
+     "key": "fr17",
+     "text": "$1,849",
+     "digits": "0",
+     "known_from": "2026-11-18T00:00"
+    },
+    {
+     "key": "fr_base",
+     "text": "$2,872",
+     "digits": "0",
+     "known_from": "2026-11-10T00:00"
+    }
+   ],
+   "attendees": [
+    "Peter Lindqvist",
+    "Lucia Prieto",
+    "Theo Marlowe"
+   ],
+   "synthetic": true
+  },
+  {
+   "id": "rf-mtg-17",
+   "type": "meeting",
+   "file": "meetings/2026-11-19_rollback-decision.txt",
+   "title": "Rollback decision",
+   "author": "Rina Castellan",
+   "owner": "Rina Castellan",
+   "collection": "ceo-company",
+   "level": "team",
+   "day": 19,
+   "timestamp": "2026-11-19T15:40:00-05:00",
+   "topics": [
+    "rollback",
+    "rebate",
+    "incident"
+   ],
+   "planned_days": [
+    20,
+    24
+   ],
+   "numbers": [
+    {
+     "key": "ccB_14_18",
+     "text": "55.8%",
+     "digits": null,
+     "known_from": "2026-11-19T00:00"
+    },
+    {
+     "key": "ccA_14_18",
+     "text": "46.1%",
+     "digits": null,
+     "known_from": "2026-11-19T00:00"
+    },
+    {
+     "key": "ppB_14_18",
+     "text": "$27.42",
+     "digits": null,
+     "known_from": "2026-11-19T00:00"
+    },
+    {
+     "key": "ppA_14_18",
+     "text": "$25.37",
+     "digits": null,
+     "known_from": "2026-11-19T00:00"
+    },
+    {
+     "key": "pp_base",
+     "text": "$32.60",
+     "digits": null,
+     "known_from": "2026-11-10T00:00"
+    }
+   ],
+   "attendees": [
+    "Rina Castellan",
+    "Theo Marlowe",
+    "Ishan Veras",
+    "Dalia Okafor",
+    "Peter Lindqvist",
+    "Marisol Quan"
+   ],
+   "synthetic": true
+  },
+  {
+   "id": "rf-mtg-18",
+   "type": "meeting",
+   "file": "meetings/2026-11-24_split-fees-retro.txt",
+   "title": "Split Fees retro",
+   "author": "Theo Marlowe",
+   "owner": "Theo Marlowe",
+   "collection": "prod-fees-retro",
+   "level": "team",
+   "day": 24,
+   "timestamp": "2026-11-24T13:50:00-05:00",
+   "topics": [
+    "retro",
+    "rollback",
+    "fees",
+    "fee_display",
+    "seller_pricing"
+   ],
+   "planned_days": [
+    30
+   ],
+   "numbers": [
+    {
+     "key": "cc42_13",
+     "text": "43.6%",
+     "digits": null,
+     "known_from": "2026-11-14T00:00"
+    },
+    {
+     "key": "cc41_13",
+     "text": "60.5%",
+     "digits": null,
+     "known_from": "2026-11-14T00:00"
+    },
+    {
+     "key": "rebate_n",
+     "text": "2,692",
+     "digits": null,
+     "known_from": "2026-11-20T15:50"
+    }
+   ],
+   "attendees": [
+    "Theo Marlowe",
+    "Jonah Feld",
+    "Ishan Veras",
+    "Anneke Visser",
+    "Dalia Okafor",
+    "Peter Lindqvist",
+    "Lucia Prieto",
+    "Marisol Quan"
+   ],
+   "synthetic": true
+  },
+  {
+   "id": "rf-mtg-19",
+   "type": "meeting",
+   "file": "meetings/2026-11-25_recovery-and-rebate-check-in.txt",
+   "title": "Recovery and rebate check-in",
+   "author": "Peter Lindqvist",
+   "owner": "Peter Lindqvist",
+   "collection": "fin-recovery",
+   "level": "team",
+   "day": 25,
+   "timestamp": "2026-11-25T10:30:00-05:00",
+   "topics": [
+    "recovery",
+    "rebate",
+    "payouts",
+    "support"
+   ],
+   "planned_days": [
+    26,
+    30
+   ],
+   "numbers": [
+    {
+     "key": "rebate_n",
+     "text": "2,692",
+     "digits": null,
+     "known_from": "2026-11-20T15:50"
+    },
+    {
+     "key": "rebate_total",
+     "text": "$8,076",
+     "digits": null,
+     "known_from": "2026-11-20T15:50"
+    },
+    {
+     "key": "paytix20",
+     "text": "38",
+     "digits": null,
+     "known_from": "2026-11-21T00:00"
+    },
+    {
+     "key": "paytix24",
+     "text": "15",
+     "digits": null,
+     "known_from": "2026-11-25T00:00"
+    },
+    {
+     "key": "cc24",
+     "text": "59.3%",
+     "digits": null,
+     "known_from": "2026-11-25T00:00"
+    },
+    {
+     "key": "cc_base",
+     "text": "62.0%",
+     "digits": null,
+     "known_from": "2026-11-10T00:00"
+    },
+    {
+     "key": "pp24",
+     "text": "$30.66",
+     "digits": null,
+     "known_from": "2026-11-25T00:00"
+    },
+    {
+     "key": "pp_base",
+     "text": "$32.60",
+     "digits": null,
+     "known_from": "2026-11-10T00:00"
+    },
+    {
+     "key": "ip24",
+     "text": "$36.08",
+     "digits": null,
+     "known_from": "2026-11-25T00:00"
+    },
+    {
+     "key": "ip_base",
+     "text": "$38.35",
+     "digits": null,
+     "known_from": "2026-11-10T00:00"
+    },
+    {
+     "key": "over60_24",
+     "text": "13.6%",
+     "digits": null,
+     "known_from": "2026-11-25T00:00"
+    },
+    {
+     "key": "over60_base",
+     "text": "17.0%",
+     "digits": null,
+     "known_from": "2026-11-10T00:00"
+    },
+    {
+     "key": "over60_13",
+     "text": "8.7%",
+     "digits": null,
+     "known_from": "2026-11-14T00:00"
+    },
+    {
+     "key": "feetix24",
+     "text": "15",
+     "digits": null,
+     "known_from": "2026-11-25T00:00"
+    },
+    {
+     "key": "feetix14",
+     "text": "82",
+     "digits": null,
+     "known_from": "2026-11-15T00:00"
+    },
+    {
+     "key": "feecomplaint_refunds",
+     "text": "58",
+     "digits": null,
+     "known_from": "2026-11-20T00:00"
+    }
+   ],
+   "attendees": [
+    "Peter Lindqvist",
+    "Lucia Prieto",
+    "Marisol Quan",
+    "Gus Abernathy"
+   ],
+   "synthetic": true
+  },
+  {
+   "id": "rf-mtg-20",
+   "type": "meeting",
+   "file": "meetings/2026-11-30_fees-2-0-kickoff.txt",
+   "title": "Fees 2.0 kickoff",
+   "author": "Theo Marlowe",
+   "owner": "Theo Marlowe",
+   "collection": "prod-fees2",
+   "level": "team",
+   "day": 30,
+   "timestamp": "2026-11-30T10:40:00-05:00",
+   "topics": [
+    "fees_2",
+    "fees",
+    "fee_display",
+    "seller_pricing"
+   ],
+   "numbers": [
+    {
+     "key": "repriced_pct_19",
+     "text": "5.3%",
+     "digits": null,
+     "known_from": "2026-11-20T00:00"
+    },
+    {
+     "key": "cc29",
+     "text": "60.4%",
+     "digits": null,
+     "known_from": "2026-11-30T00:00"
+    },
+    {
+     "key": "cc_base",
+     "text": "62.0%",
+     "digits": null,
+     "known_from": "2026-11-10T00:00"
+    },
+    {
+     "key": "pp29",
+     "text": "$31.66",
+     "digits": null,
+     "known_from": "2026-11-30T00:00"
+    },
+    {
+     "key": "pp_base",
+     "text": "$32.60",
+     "digits": null,
+     "known_from": "2026-11-10T00:00"
+    },
+    {
+     "key": "rating29",
+     "text": "4.1",
+     "digits": "1",
+     "known_from": "2026-11-30T00:00"
+    },
+    {
+     "key": "rating_base",
+     "text": "4.5",
+     "digits": "1",
+     "known_from": "2026-11-10T00:00"
+    }
+   ],
+   "attendees": [
+    "Theo Marlowe",
+    "Jonah Feld",
+    "Ishan Veras",
+    "Dalia Okafor",
+    "Peter Lindqvist",
+    "Marisol Quan",
+    "Lucia Prieto"
+   ],
+   "synthetic": true
+  },
+  {
+   "id": "rf-slack-001",
+   "type": "slack_message",
+   "file": "slack_messages.json",
+   "title": "#product-split-fees",
+   "author": "Theo Marlowe",
+   "owner": "Theo Marlowe",
+   "collection": "prod-split-fees",
+   "level": "team",
+   "day": 2,
+   "timestamp": "2026-11-02T09:05:00-05:00",
+   "topics": [
+    "fees",
+    "launch"
+   ],
+   "thread_id": "rf-thread-01",
+   "channel": "product-split-fees",
+   "synthetic": true
+  },
+  {
+   "id": "rf-slack-002",
+   "type": "slack_message",
+   "file": "slack_messages.json",
+   "title": "#product-split-fees",
+   "author": "Jonah Feld",
+   "owner": "Theo Marlowe",
+   "collection": "prod-split-fees",
+   "level": "team",
+   "day": 2,
+   "timestamp": "2026-11-02T09:07:00-05:00",
+   "topics": [
+    "fees",
+    "launch"
+   ],
+   "thread_id": "rf-thread-01",
+   "channel": "product-split-fees",
+   "synthetic": true
+  },
+  {
+   "id": "rf-slack-003",
+   "type": "slack_message",
+   "file": "slack_messages.json",
+   "title": "#product-split-fees",
+   "author": "Theo Marlowe",
+   "owner": "Theo Marlowe",
+   "collection": "prod-split-fees",
+   "level": "team",
+   "day": 2,
+   "timestamp": "2026-11-02T09:11:00-05:00",
+   "topics": [
+    "fees",
+    "launch"
+   ],
+   "thread_id": "rf-thread-01",
+   "channel": "product-split-fees",
+   "synthetic": true
+  },
+  {
+   "id": "rf-slack-004",
+   "type": "slack_message",
+   "file": "slack_messages.json",
+   "title": "#checkout-eng",
+   "author": "Bashir Nouri",
+   "owner": "Ishan Veras",
+   "collection": "tech-checkout",
+   "level": "team",
+   "day": 2,
+   "timestamp": "2026-11-02T14:20:00-05:00",
+   "topics": [
+    "fees",
+    "checkout"
+   ],
+   "thread_id": "rf-thread-02",
+   "channel": "checkout-eng",
+   "synthetic": true
+  },
+  {
+   "id": "rf-slack-005",
+   "type": "slack_message",
+   "file": "slack_messages.json",
+   "title": "#checkout-eng",
+   "author": "Anneke Visser",
+   "owner": "Ishan Veras",
+   "collection": "tech-checkout",
+   "level": "team",
+   "day": 2,
+   "timestamp": "2026-11-02T14:26:00-05:00",
+   "topics": [
+    "fees",
+    "checkout"
+   ],
+   "thread_id": "rf-thread-02",
+   "channel": "checkout-eng",
+   "synthetic": true
+  },
+  {
+   "id": "rf-slack-006",
+   "type": "slack_message",
+   "file": "slack_messages.json",
+   "title": "#checkout-eng",
+   "author": "Bashir Nouri",
+   "owner": "Ishan Veras",
+   "collection": "tech-checkout",
+   "level": "team",
+   "day": 2,
+   "timestamp": "2026-11-02T14:26:00-05:00",
+   "topics": [
+    "fees",
+    "checkout"
+   ],
+   "thread_id": "rf-thread-02",
+   "channel": "checkout-eng",
+   "synthetic": true
+  },
+  {
+   "id": "rf-slack-007",
+   "type": "slack_message",
+   "file": "slack_messages.json",
+   "title": "#general",
+   "author": "Rina Castellan",
+   "owner": "Rina Castellan",
+   "collection": "ceo-company",
+   "level": "team",
+   "day": 3,
+   "timestamp": "2026-11-03T08:40:00-05:00",
+   "topics": [
+    "offsite",
+    "office"
+   ],
+   "thread_id": "rf-thread-03",
+   "channel": "general",
+   "synthetic": true
+  },
+  {
+   "id": "rf-slack-008",
+   "type": "slack_message",
+   "file": "slack_messages.json",
+   "title": "#general",
+   "author": "Wes Tanaka",
+   "owner": "Rina Castellan",
+   "collection": "ceo-company",
+   "level": "team",
+   "day": 3,
+   "timestamp": "2026-11-03T08:52:00-05:00",
+   "topics": [
+    "offsite",
+    "office"
+   ],
+   "thread_id": "rf-thread-03",
+   "channel": "general",
+   "synthetic": true
+  },
+  {
+   "id": "rf-slack-009",
+   "type": "slack_message",
+   "file": "slack_messages.json",
+   "title": "#product-research",
+   "author": "Marisol Quan",
+   "owner": "Theo Marlowe",
+   "collection": "prod-research",
+   "level": "team",
+   "day": 3,
+   "timestamp": "2026-11-03T11:02:00-05:00",
+   "topics": [
+    "research",
+    "seller_pricing"
+   ],
+   "assumptions": [
+    {
+     "text": "212",
+     "reason": "seller survey sample size"
+    }
+   ],
+   "thread_id": "rf-thread-04",
+   "channel": "product-research",
+   "synthetic": true
+  },
+  {
+   "id": "rf-slack-010",
+   "type": "slack_message",
+   "file": "slack_messages.json",
+   "title": "#product-research",
+   "author": "Jonah Feld",
+   "owner": "Theo Marlowe",
+   "collection": "prod-research",
+   "level": "team",
+   "day": 3,
+   "timestamp": "2026-11-03T11:09:00-05:00",
+   "topics": [
+    "research",
+    "seller_pricing"
+   ],
+   "thread_id": "rf-thread-04",
+   "channel": "product-research",
+   "synthetic": true
+  },
+  {
+   "id": "rf-slack-011",
+   "type": "slack_message",
+   "file": "slack_messages.json",
+   "title": "#product-research",
+   "author": "Marisol Quan",
+   "owner": "Theo Marlowe",
+   "collection": "prod-research",
+   "level": "team",
+   "day": 3,
+   "timestamp": "2026-11-03T11:12:00-05:00",
+   "topics": [
+    "research",
+    "seller_pricing"
+   ],
+   "thread_id": "rf-thread-04",
+   "channel": "product-research",
+   "synthetic": true
+  },
+  {
+   "id": "rf-slack-012",
+   "type": "slack_message",
+   "file": "slack_messages.json",
+   "title": "#dm-finance",
+   "author": "Peter Lindqvist",
+   "owner": "Peter Lindqvist",
+   "collection": "fin-private",
+   "level": "private",
+   "day": 4,
+   "timestamp": "2026-11-04T17:10:00-05:00",
+   "topics": [
+    "pay"
+   ],
+   "thread_id": "rf-thread-05",
+   "channel": "dm-finance",
+   "synthetic": true
+  },
+  {
+   "id": "rf-slack-013",
+   "type": "slack_message",
+   "file": "slack_messages.json",
+   "title": "#dm-marketing",
+   "author": "Dalia Okafor",
+   "owner": "Dalia Okafor",
+   "collection": "mkt-off",
+   "level": "off",
+   "day": 4,
+   "timestamp": "2026-11-04T18:22:00-05:00",
+   "topics": [
+    "vendor",
+    "legal"
+   ],
+   "thread_id": "rf-thread-06",
+   "channel": "dm-marketing",
+   "synthetic": true
+  },
+  {
+   "id": "rf-slack-014",
+   "type": "slack_message",
+   "file": "slack_messages.json",
+   "title": "#dm-product",
+   "author": "Theo Marlowe",
+   "owner": "Theo Marlowe",
+   "collection": "prod-off",
+   "level": "off",
+   "day": 5,
+   "timestamp": "2026-11-05T08:45:00-05:00",
+   "topics": [
+    "hiring"
+   ],
+   "thread_id": "rf-thread-07",
+   "channel": "dm-product",
+   "synthetic": true
+  },
+  {
+   "id": "rf-slack-015",
+   "type": "slack_message",
+   "file": "slack_messages.json",
+   "title": "#dm-marketing",
+   "author": "Dalia Okafor",
+   "owner": "Dalia Okafor",
+   "collection": "mkt-private",
+   "level": "private",
+   "day": 5,
+   "timestamp": "2026-11-05T12:30:00-05:00",
+   "topics": [
+    "vendor"
+   ],
+   "thread_id": "rf-thread-08",
+   "channel": "dm-marketing",
+   "synthetic": true
+  },
+  {
+   "id": "rf-slack-016",
+   "type": "slack_message",
+   "file": "slack_messages.json",
+   "title": "#fees-finance",
+   "author": "Lucia Prieto",
+   "owner": "Peter Lindqvist",
+   "collection": "fin-fee-model",
+   "level": "private",
+   "day": 5,
+   "timestamp": "2026-11-05T13:12:00-05:00",
+   "topics": [
+    "finance_model",
+    "fees"
+   ],
+   "thread_id": "rf-thread-15",
+   "channel": "fees-finance",
+   "synthetic": true
+  },
+  {
+   "id": "rf-slack-017",
+   "type": "slack_message",
+   "file": "slack_messages.json",
+   "title": "#fees-finance",
+   "author": "Peter Lindqvist",
+   "owner": "Peter Lindqvist",
+   "collection": "fin-fee-model",
+   "level": "private",
+   "day": 5,
+   "timestamp": "2026-11-05T13:30:00-05:00",
+   "topics": [
+    "finance_model",
+    "fees"
+   ],
+   "thread_id": "rf-thread-15",
+   "channel": "fees-finance",
+   "synthetic": true
+  },
+  {
+   "id": "rf-slack-018",
+   "type": "slack_message",
+   "file": "slack_messages.json",
+   "title": "#release-train",
+   "author": "Noor Haddad",
+   "owner": "Ishan Veras",
+   "collection": "tech-platform",
+   "level": "team",
+   "day": 5,
+   "timestamp": "2026-11-05T15:02:00-05:00",
+   "topics": [
+    "app_release"
+   ],
+   "thread_id": "rf-thread-10",
+   "channel": "release-train",
+   "synthetic": true
+  },
+  {
+   "id": "rf-slack-019",
+   "type": "slack_message",
+   "file": "slack_messages.json",
+   "title": "#release-train",
+   "author": "Anneke Visser",
+   "owner": "Ishan Veras",
+   "collection": "tech-platform",
+   "level": "team",
+   "day": 5,
+   "timestamp": "2026-11-05T15:10:00-05:00",
+   "topics": [
+    "app_release"
+   ],
+   "thread_id": "rf-thread-10",
+   "channel": "release-train",
+   "synthetic": true
+  },
+  {
+   "id": "rf-slack-020",
+   "type": "slack_message",
+   "file": "slack_messages.json",
+   "title": "#release-train",
+   "author": "Noor Haddad",
+   "owner": "Ishan Veras",
+   "collection": "tech-platform",
+   "level": "team",
+   "day": 5,
+   "timestamp": "2026-11-05T15:11:00-05:00",
+   "topics": [
+    "app_release"
+   ],
+   "thread_id": "rf-thread-10",
+   "channel": "release-train",
+   "synthetic": true
+  },
+  {
+   "id": "rf-slack-021",
+   "type": "slack_message",
+   "file": "slack_messages.json",
+   "title": "#product-split-fees",
+   "author": "Jonah Feld",
+   "owner": "Theo Marlowe",
+   "collection": "prod-split-fees",
+   "level": "team",
+   "day": 5,
+   "timestamp": "2026-11-05T16:15:00-05:00",
+   "topics": [
+    "fees",
+    "versions"
+   ],
+   "thread_id": "rf-thread-09",
+   "channel": "product-split-fees",
+   "synthetic": true
+  },
+  {
+   "id": "rf-slack-022",
+   "type": "slack_message",
+   "file": "slack_messages.json",
+   "title": "#product-split-fees",
+   "author": "Gus Abernathy",
+   "owner": "Theo Marlowe",
+   "collection": "prod-split-fees",
+   "level": "team",
+   "day": 5,
+   "timestamp": "2026-11-05T16:21:00-05:00",
+   "topics": [
+    "fees",
+    "versions"
+   ],
+   "thread_id": "rf-thread-09",
+   "channel": "product-split-fees",
+   "synthetic": true
+  },
+  {
+   "id": "rf-slack-023",
+   "type": "slack_message",
+   "file": "slack_messages.json",
+   "title": "#product-split-fees",
+   "author": "Jonah Feld",
+   "owner": "Theo Marlowe",
+   "collection": "prod-split-fees",
+   "level": "team",
+   "day": 5,
+   "timestamp": "2026-11-05T16:22:00-05:00",
+   "topics": [
+    "fees",
+    "versions"
+   ],
+   "thread_id": "rf-thread-09",
+   "channel": "product-split-fees",
+   "synthetic": true
+  },
+  {
+   "id": "rf-slack-024",
+   "type": "slack_message",
+   "file": "slack_messages.json",
+   "title": "#product-split-fees",
+   "author": "Gus Abernathy",
+   "owner": "Theo Marlowe",
+   "collection": "prod-split-fees",
+   "level": "team",
+   "day": 5,
+   "timestamp": "2026-11-05T16:24:00-05:00",
+   "topics": [
+    "fees",
+    "versions"
+   ],
+   "thread_id": "rf-thread-09",
+   "channel": "product-split-fees",
+   "synthetic": true
+  },
+  {
+   "id": "rf-slack-025",
+   "type": "slack_message",
+   "file": "slack_messages.json",
+   "title": "#launch-gtm",
+   "author": "Camille Dufresne",
+   "owner": "Dalia Okafor",
+   "collection": "mkt-campaign",
+   "level": "private",
+   "day": 6,
+   "timestamp": "2026-11-06T12:10:00-05:00",
+   "topics": [
+    "campaign",
+    "launch"
+   ],
+   "thread_id": "rf-thread-12",
+   "channel": "launch-gtm",
+   "synthetic": true
+  },
+  {
+   "id": "rf-slack-026",
+   "type": "slack_message",
+   "file": "slack_messages.json",
+   "title": "#launch-gtm",
+   "author": "Dalia Okafor",
+   "owner": "Dalia Okafor",
+   "collection": "mkt-campaign",
+   "level": "private",
+   "day": 6,
+   "timestamp": "2026-11-06T12:14:00-05:00",
+   "topics": [
+    "campaign",
+    "launch"
+   ],
+   "thread_id": "rf-thread-12",
+   "channel": "launch-gtm",
+   "synthetic": true
+  },
+  {
+   "id": "rf-slack-027",
+   "type": "slack_message",
+   "file": "slack_messages.json",
+   "title": "#checkout-eng",
+   "author": "Anneke Visser",
+   "owner": "Ishan Veras",
+   "collection": "tech-release-gap",
+   "level": "private",
+   "day": 6,
+   "timestamp": "2026-11-06T16:31:00-05:00",
+   "topics": [
+    "fees",
+    "checkout",
+    "fee_display"
+   ],
+   "thread_id": "rf-thread-11",
+   "channel": "checkout-eng",
+   "synthetic": true
+  },
+  {
+   "id": "rf-slack-028",
+   "type": "slack_message",
+   "file": "slack_messages.json",
+   "title": "#checkout-eng",
+   "author": "Ishan Veras",
+   "owner": "Ishan Veras",
+   "collection": "tech-release-gap",
+   "level": "private",
+   "day": 6,
+   "timestamp": "2026-11-06T16:38:00-05:00",
+   "topics": [
+    "fees",
+    "checkout",
+    "fee_display"
+   ],
+   "thread_id": "rf-thread-11",
+   "channel": "checkout-eng",
+   "synthetic": true
+  },
+  {
+   "id": "rf-slack-029",
+   "type": "slack_message",
+   "file": "slack_messages.json",
+   "title": "#checkout-eng",
+   "author": "Bashir Nouri",
+   "owner": "Ishan Veras",
+   "collection": "tech-release-gap",
+   "level": "private",
+   "day": 6,
+   "timestamp": "2026-11-06T16:40:00-05:00",
+   "topics": [
+    "fees",
+    "checkout",
+    "fee_display"
+   ],
+   "thread_id": "rf-thread-11",
+   "channel": "checkout-eng",
+   "synthetic": true
+  },
+  {
+   "id": "rf-slack-030",
+   "type": "slack_message",
+   "file": "slack_messages.json",
+   "title": "#checkout-eng",
+   "author": "Ishan Veras",
+   "owner": "Ishan Veras",
+   "collection": "tech-release-gap",
+   "level": "private",
+   "day": 6,
+   "timestamp": "2026-11-06T16:41:00-05:00",
+   "topics": [
+    "fees",
+    "checkout",
+    "fee_display"
+   ],
+   "thread_id": "rf-thread-11",
+   "channel": "checkout-eng",
+   "synthetic": true
+  },
+  {
+   "id": "rf-slack-031",
+   "type": "slack_message",
+   "file": "slack_messages.json",
+   "title": "#ops-platform",
+   "author": "Anneke Visser",
+   "owner": "Ishan Veras",
+   "collection": "tech-platform",
+   "level": "team",
+   "day": 7,
+   "timestamp": "2026-11-07T09:52:00-05:00",
+   "topics": [
+    "infra",
+    "incident_minor"
+   ],
+   "thread_id": "rf-thread-13",
+   "channel": "ops-platform",
+   "synthetic": true
+  },
+  {
+   "id": "rf-slack-032",
+   "type": "slack_message",
+   "file": "slack_messages.json",
+   "title": "#ops-platform",
+   "author": "Noor Haddad",
+   "owner": "Ishan Veras",
+   "collection": "tech-platform",
+   "level": "team",
+   "day": 7,
+   "timestamp": "2026-11-07T09:58:00-05:00",
+   "topics": [
+    "infra",
+    "incident_minor"
+   ],
+   "thread_id": "rf-thread-13",
+   "channel": "ops-platform",
+   "synthetic": true
+  },
+  {
+   "id": "rf-slack-033",
+   "type": "slack_message",
+   "file": "slack_messages.json",
+   "title": "#ops-platform",
+   "author": "Bashir Nouri",
+   "owner": "Ishan Veras",
+   "collection": "tech-platform",
+   "level": "team",
+   "day": 7,
+   "timestamp": "2026-11-07T10:31:00-05:00",
+   "topics": [
+    "infra",
+    "incident_minor"
+   ],
+   "thread_id": "rf-thread-13",
+   "channel": "ops-platform",
+   "synthetic": true
+  },
+  {
+   "id": "rf-slack-034",
+   "type": "slack_message",
+   "file": "slack_messages.json",
+   "title": "#ops-platform",
+   "author": "Bashir Nouri",
+   "owner": "Ishan Veras",
+   "collection": "tech-platform",
+   "level": "team",
+   "day": 7,
+   "timestamp": "2026-11-07T13:05:00-05:00",
+   "topics": [
+    "infra",
+    "incident_minor"
+   ],
+   "thread_id": "rf-thread-13",
+   "channel": "ops-platform",
+   "synthetic": true
+  },
+  {
+   "id": "rf-slack-035",
+   "type": "slack_message",
+   "file": "slack_messages.json",
+   "title": "#seller-community",
+   "author": "Gus Abernathy",
+   "owner": "Dalia Okafor",
+   "collection": "mkt-sellers",
+   "level": "team",
+   "day": 7,
+   "timestamp": "2026-11-07T15:40:00-05:00",
+   "topics": [
+    "events",
+    "seller_community"
+   ],
+   "thread_id": "rf-thread-14",
+   "channel": "seller-community",
+   "synthetic": true
+  },
+  {
+   "id": "rf-slack-036",
+   "type": "slack_message",
+   "file": "slack_messages.json",
+   "title": "#seller-community",
+   "author": "Dalia Okafor",
+   "owner": "Dalia Okafor",
+   "collection": "mkt-sellers",
+   "level": "team",
+   "day": 7,
+   "timestamp": "2026-11-07T15:46:00-05:00",
+   "topics": [
+    "events",
+    "seller_community"
+   ],
+   "thread_id": "rf-thread-14",
+   "channel": "seller-community",
+   "synthetic": true
+  },
+  {
+   "id": "rf-slack-037",
+   "type": "slack_message",
+   "file": "slack_messages.json",
+   "title": "#seller-community",
+   "author": "Gus Abernathy",
+   "owner": "Dalia Okafor",
+   "collection": "mkt-sellers",
+   "level": "team",
+   "day": 7,
+   "timestamp": "2026-11-07T15:47:00-05:00",
+   "topics": [
+    "events",
+    "seller_community"
+   ],
+   "thread_id": "rf-thread-14",
+   "channel": "seller-community",
+   "synthetic": true
+  },
+  {
+   "id": "rf-slack-038",
+   "type": "slack_message",
+   "file": "slack_messages.json",
+   "title": "#launch-gtm",
+   "author": "Camille Dufresne",
+   "owner": "Dalia Okafor",
+   "collection": "mkt-campaign",
+   "level": "private",
+   "day": 9,
+   "timestamp": "2026-11-09T10:20:00-05:00",
+   "topics": [
+    "campaign",
+    "launch"
+   ],
+   "planned_days": [
+    13
+   ],
+   "thread_id": "rf-thread-12",
+   "channel": "launch-gtm",
+   "synthetic": true
+  },
+  {
+   "id": "rf-slack-039",
+   "type": "slack_message",
+   "file": "slack_messages.json",
+   "title": "#launch-gtm",
+   "author": "Dalia Okafor",
+   "owner": "Dalia Okafor",
+   "collection": "mkt-campaign",
+   "level": "private",
+   "day": 9,
+   "timestamp": "2026-11-09T10:24:00-05:00",
+   "topics": [
+    "campaign",
+    "launch"
+   ],
+   "thread_id": "rf-thread-12",
+   "channel": "launch-gtm",
+   "synthetic": true
+  },
+  {
+   "id": "rf-slack-040",
+   "type": "slack_message",
+   "file": "slack_messages.json",
+   "title": "#support-floor",
+   "author": "Marisol Quan",
+   "owner": "Theo Marlowe",
+   "collection": "prod-support",
+   "level": "team",
+   "day": 9,
+   "timestamp": "2026-11-09T16:05:00-05:00",
+   "topics": [
+    "support",
+    "launch"
+   ],
+   "thread_id": "rf-thread-16",
+   "channel": "support-floor",
+   "synthetic": true
+  },
+  {
+   "id": "rf-slack-041",
+   "type": "slack_message",
+   "file": "slack_messages.json",
+   "title": "#support-floor",
+   "author": "Marisol Quan",
+   "owner": "Theo Marlowe",
+   "collection": "prod-support",
+   "level": "team",
+   "day": 9,
+   "timestamp": "2026-11-09T16:06:00-05:00",
+   "topics": [
+    "support",
+    "launch"
+   ],
+   "planned_days": [
+    10
+   ],
+   "thread_id": "rf-thread-16",
+   "channel": "support-floor",
+   "synthetic": true
+  },
+  {
+   "id": "rf-slack-042",
+   "type": "slack_message",
+   "file": "slack_messages.json",
+   "title": "#product-split-fees",
+   "author": "Theo Marlowe",
+   "owner": "Theo Marlowe",
+   "collection": "prod-split-fees",
+   "level": "team",
+   "day": 10,
+   "timestamp": "2026-11-10T00:08:00-05:00",
+   "topics": [
+    "launch"
+   ],
+   "assumptions": [
+    {
+     "text": "$14",
+     "reason": "first Nov 10 order, item price in orders table"
+    }
+   ],
+   "thread_id": "rf-thread-17",
+   "channel": "product-split-fees",
+   "synthetic": true
+  },
+  {
+   "id": "rf-slack-043",
+   "type": "slack_message",
+   "file": "slack_messages.json",
+   "title": "#product-split-fees",
+   "author": "Jonah Feld",
+   "owner": "Theo Marlowe",
+   "collection": "prod-split-fees",
+   "level": "team",
+   "day": 10,
+   "timestamp": "2026-11-10T00:09:00-05:00",
+   "topics": [
+    "launch"
+   ],
+   "thread_id": "rf-thread-17",
+   "channel": "product-split-fees",
+   "synthetic": true
+  },
+  {
+   "id": "rf-slack-044",
+   "type": "slack_message",
+   "file": "slack_messages.json",
+   "title": "#checkout-eng",
+   "author": "Noor Haddad",
+   "owner": "Ishan Veras",
+   "collection": "tech-platform",
+   "level": "team",
+   "day": 10,
+   "timestamp": "2026-11-10T06:14:00-05:00",
+   "topics": [
+    "app_release",
+    "infra"
+   ],
+   "thread_id": "rf-thread-18",
+   "channel": "checkout-eng",
+   "synthetic": true
+  },
+  {
+   "id": "rf-slack-045",
+   "type": "slack_message",
+   "file": "slack_messages.json",
+   "title": "#checkout-eng",
+   "author": "Bashir Nouri",
+   "owner": "Ishan Veras",
+   "collection": "tech-platform",
+   "level": "team",
+   "day": 10,
+   "timestamp": "2026-11-10T11:40:00-05:00",
+   "topics": [
+    "app_release",
+    "infra"
+   ],
+   "assumptions": [
+    {
+     "text": "200",
+     "reason": "latency budget in ms"
+    }
+   ],
+   "thread_id": "rf-thread-18",
+   "channel": "checkout-eng",
+   "synthetic": true
+  },
+  {
+   "id": "rf-slack-046",
+   "type": "slack_message",
+   "file": "slack_messages.json",
+   "title": "#launch-gtm",
+   "author": "Gus Abernathy",
+   "owner": "Dalia Okafor",
+   "collection": "mkt-launch",
+   "level": "team",
+   "day": 10,
+   "timestamp": "2026-11-10T13:02:00-05:00",
+   "topics": [
+    "seller_community",
+    "launch"
+   ],
+   "thread_id": "rf-thread-19",
+   "channel": "launch-gtm",
+   "synthetic": true
+  },
+  {
+   "id": "rf-slack-047",
+   "type": "slack_message",
+   "file": "slack_messages.json",
+   "title": "#launch-gtm",
+   "author": "Dalia Okafor",
+   "owner": "Dalia Okafor",
+   "collection": "mkt-launch",
+   "level": "team",
+   "day": 10,
+   "timestamp": "2026-11-10T13:05:00-05:00",
+   "topics": [
+    "seller_community",
+    "launch"
+   ],
+   "thread_id": "rf-thread-19",
+   "channel": "launch-gtm",
+   "synthetic": true
+  },
+  {
+   "id": "rf-slack-048",
+   "type": "slack_message",
+   "file": "slack_messages.json",
+   "title": "#general",
+   "author": "Rina Castellan",
+   "owner": "Rina Castellan",
+   "collection": "ceo-company",
+   "level": "team",
+   "day": 11,
+   "timestamp": "2026-11-11T08:30:00-05:00",
+   "topics": [
+    "launch"
+   ],
+   "thread_id": "rf-thread-20",
+   "channel": "general",
+   "synthetic": true
+  },
+  {
+   "id": "rf-slack-049",
+   "type": "slack_message",
+   "file": "slack_messages.json",
+   "title": "#support-floor",
+   "author": "Marisol Quan",
+   "owner": "Theo Marlowe",
+   "collection": "prod-support",
+   "level": "team",
+   "day": 11,
+   "timestamp": "2026-11-11T17:20:00-05:00",
+   "topics": [
+    "support",
+    "fees"
+   ],
+   "numbers": [
+    {
+     "key": "feetix10",
+     "text": "15",
+     "digits": null,
+     "known_from": "2026-11-11T00:00"
+    }
+   ],
+   "thread_id": "rf-thread-21",
+   "channel": "support-floor",
+   "synthetic": true
+  },
+  {
+   "id": "rf-slack-050",
+   "type": "slack_message",
+   "file": "slack_messages.json",
+   "title": "#fees-finance",
+   "author": "Lucia Prieto",
+   "owner": "Peter Lindqvist",
+   "collection": "fin-data",
+   "level": "team",
+   "day": 12,
+   "timestamp": "2026-11-12T09:50:00-05:00",
+   "topics": [
+    "revenue",
+    "fees"
+   ],
+   "numbers": [
+    {
+     "key": "ip11",
+     "text": "$34.31",
+     "digits": null,
+     "known_from": "2026-11-12T00:00"
+    },
+    {
+     "key": "ip10",
+     "text": "$35.52",
+     "digits": null,
+     "known_from": "2026-11-11T00:00"
+    },
+    {
+     "key": "ip_base",
+     "text": "$38.35",
+     "digits": null,
+     "known_from": "2026-11-10T00:00"
+    }
+   ],
+   "thread_id": "rf-thread-22",
+   "channel": "fees-finance",
+   "synthetic": true
+  },
+  {
+   "id": "rf-slack-051",
+   "type": "slack_message",
+   "file": "slack_messages.json",
+   "title": "#fees-finance",
+   "author": "Peter Lindqvist",
+   "owner": "Peter Lindqvist",
+   "collection": "fin-data",
+   "level": "team",
+   "day": 12,
+   "timestamp": "2026-11-12T09:58:00-05:00",
+   "topics": [
+    "revenue",
+    "fees"
+   ],
+   "thread_id": "rf-thread-22",
+   "channel": "fees-finance",
+   "synthetic": true
+  },
+  {
+   "id": "rf-slack-052",
+   "type": "slack_message",
+   "file": "slack_messages.json",
+   "title": "#product-split-fees",
+   "author": "Jonah Feld",
+   "owner": "Theo Marlowe",
+   "collection": "prod-split-fees",
+   "level": "team",
+   "day": 12,
+   "timestamp": "2026-11-12T10:02:00-05:00",
+   "topics": [
+    "launch",
+    "checkout"
+   ],
+   "numbers": [
+    {
+     "key": "cc11",
+     "text": "56.5%",
+     "digits": null,
+     "known_from": "2026-11-12T00:00"
+    },
+    {
+     "key": "cc_base",
+     "text": "62.0%",
+     "digits": null,
+     "known_from": "2026-11-10T00:00"
+    }
+   ],
+   "thread_id": "rf-thread-23",
+   "channel": "product-split-fees",
+   "synthetic": true
+  },
+  {
+   "id": "rf-slack-053",
+   "type": "slack_message",
+   "file": "slack_messages.json",
+   "title": "#product-split-fees",
+   "author": "Theo Marlowe",
+   "owner": "Theo Marlowe",
+   "collection": "prod-split-fees",
+   "level": "team",
+   "day": 12,
+   "timestamp": "2026-11-12T10:15:00-05:00",
+   "topics": [
+    "launch",
+    "checkout"
+   ],
+   "thread_id": "rf-thread-23",
+   "channel": "product-split-fees",
+   "synthetic": true
+  },
+  {
+   "id": "rf-slack-054",
+   "type": "slack_message",
+   "file": "slack_messages.json",
+   "title": "#release-train",
+   "author": "Noor Haddad",
+   "owner": "Ishan Veras",
+   "collection": "tech-platform",
+   "level": "team",
+   "day": 13,
+   "timestamp": "2026-11-13T08:02:00-05:00",
+   "topics": [
+    "app_release"
+   ],
+   "thread_id": "rf-thread-24",
+   "channel": "release-train",
+   "synthetic": true
+  },
+  {
+   "id": "rf-slack-055",
+   "type": "slack_message",
+   "file": "slack_messages.json",
+   "title": "#launch-gtm",
+   "author": "Camille Dufresne",
+   "owner": "Dalia Okafor",
+   "collection": "mkt-campaign",
+   "level": "private",
+   "day": 13,
+   "timestamp": "2026-11-13T12:01:00-05:00",
+   "topics": [
+    "campaign",
+    "launch"
+   ],
+   "thread_id": "rf-thread-25",
+   "channel": "launch-gtm",
+   "synthetic": true
+  },
+  {
+   "id": "rf-slack-056",
+   "type": "slack_message",
+   "file": "slack_messages.json",
+   "title": "#launch-gtm",
+   "author": "Camille Dufresne",
+   "owner": "Dalia Okafor",
+   "collection": "mkt-campaign",
+   "level": "private",
+   "day": 13,
+   "timestamp": "2026-11-13T14:40:00-05:00",
+   "topics": [
+    "campaign",
+    "launch"
+   ],
+   "thread_id": "rf-thread-25",
+   "channel": "launch-gtm",
+   "synthetic": true
+  },
+  {
+   "id": "rf-slack-057",
+   "type": "slack_message",
+   "file": "slack_messages.json",
+   "title": "#launch-gtm",
+   "author": "Dalia Okafor",
+   "owner": "Dalia Okafor",
+   "collection": "mkt-campaign",
+   "level": "private",
+   "day": 13,
+   "timestamp": "2026-11-13T14:43:00-05:00",
+   "topics": [
+    "campaign",
+    "launch"
+   ],
+   "thread_id": "rf-thread-25",
+   "channel": "launch-gtm",
+   "synthetic": true
+  },
+  {
+   "id": "rf-slack-058",
+   "type": "slack_message",
+   "file": "slack_messages.json",
+   "title": "#support-floor",
+   "author": "Marisol Quan",
+   "owner": "Theo Marlowe",
+   "collection": "prod-support",
+   "level": "team",
+   "day": 13,
+   "timestamp": "2026-11-13T16:50:00-05:00",
+   "topics": [
+    "support",
+    "fees",
+    "incident"
+   ],
+   "thread_id": "rf-thread-26",
+   "channel": "support-floor",
+   "synthetic": true
+  },
+  {
+   "id": "rf-slack-059",
+   "type": "slack_message",
+   "file": "slack_messages.json",
+   "title": "#support-floor",
+   "author": "Marisol Quan",
+   "owner": "Theo Marlowe",
+   "collection": "prod-support",
+   "level": "team",
+   "day": 13,
+   "timestamp": "2026-11-13T17:04:00-05:00",
+   "topics": [
+    "support",
+    "fees",
+    "incident"
+   ],
+   "numbers": [
+    {
+     "key": "feetixsofar13_17",
+     "text": "32",
+     "digits": null,
+     "known_from": "2026-11-13T17:00"
+    },
+    {
+     "key": "feetix12",
+     "text": "20",
+     "digits": null,
+     "known_from": "2026-11-13T00:00"
+    }
+   ],
+   "thread_id": "rf-thread-26",
+   "channel": "support-floor",
+   "synthetic": true
+  },
+  {
+   "id": "rf-slack-060",
+   "type": "slack_message",
+   "file": "slack_messages.json",
+   "title": "#support-floor",
+   "author": "Jonah Feld",
+   "owner": "Theo Marlowe",
+   "collection": "prod-support",
+   "level": "team",
+   "day": 13,
+   "timestamp": "2026-11-13T17:06:00-05:00",
+   "topics": [
+    "support",
+    "fees",
+    "incident"
+   ],
+   "thread_id": "rf-thread-26",
+   "channel": "support-floor",
+   "synthetic": true
+  },
+  {
+   "id": "rf-slack-061",
+   "type": "slack_message",
+   "file": "slack_messages.json",
+   "title": "#incident-nov13",
+   "author": "Ishan Veras",
+   "owner": "Ishan Veras",
+   "collection": "tech-incident",
+   "level": "team",
+   "day": 13,
+   "timestamp": "2026-11-13T17:20:00-05:00",
+   "topics": [
+    "incident",
+    "checkout"
+   ],
+   "numbers": [
+    {
+     "key": "ccsofar13_17",
+     "text": "47.3%",
+     "digits": null,
+     "known_from": "2026-11-13T17:00"
+    },
+    {
+     "key": "cc_base",
+     "text": "62%",
+     "digits": "0",
+     "known_from": "2026-11-10T00:00"
+    }
+   ],
+   "thread_id": "rf-thread-27",
+   "channel": "incident-nov13",
+   "synthetic": true
+  },
+  {
+   "id": "rf-slack-062",
+   "type": "slack_message",
+   "file": "slack_messages.json",
+   "title": "#incident-nov13",
+   "author": "Noor Haddad",
+   "owner": "Ishan Veras",
+   "collection": "tech-incident",
+   "level": "team",
+   "day": 13,
+   "timestamp": "2026-11-13T17:24:00-05:00",
+   "topics": [
+    "incident",
+    "checkout"
+   ],
+   "thread_id": "rf-thread-27",
+   "channel": "incident-nov13",
+   "synthetic": true
+  },
+  {
+   "id": "rf-slack-063",
+   "type": "slack_message",
+   "file": "slack_messages.json",
+   "title": "#incident-nov13",
+   "author": "Anneke Visser",
+   "owner": "Ishan Veras",
+   "collection": "tech-incident",
+   "level": "team",
+   "day": 13,
+   "timestamp": "2026-11-13T17:26:00-05:00",
+   "topics": [
+    "incident",
+    "checkout"
+   ],
+   "thread_id": "rf-thread-27",
+   "channel": "incident-nov13",
+   "synthetic": true
+  },
+  {
+   "id": "rf-slack-064",
+   "type": "slack_message",
+   "file": "slack_messages.json",
+   "title": "#incident-nov13",
+   "author": "Bashir Nouri",
+   "owner": "Ishan Veras",
+   "collection": "tech-incident",
+   "level": "team",
+   "day": 13,
+   "timestamp": "2026-11-13T21:02:00-05:00",
+   "topics": [
+    "incident",
+    "checkout"
+   ],
+   "thread_id": "rf-thread-27",
+   "channel": "incident-nov13",
+   "synthetic": true
+  },
+  {
+   "id": "rf-slack-065",
+   "type": "slack_message",
+   "file": "slack_messages.json",
+   "title": "#incident-nov13",
+   "author": "Bashir Nouri",
+   "owner": "Ishan Veras",
+   "collection": "tech-incident",
+   "level": "team",
+   "day": 14,
+   "timestamp": "2026-11-14T00:03:00-05:00",
+   "topics": [
+    "incident",
+    "experiment"
+   ],
+   "thread_id": "rf-thread-28",
+   "channel": "incident-nov13",
+   "synthetic": true
+  },
+  {
+   "id": "rf-slack-066",
+   "type": "slack_message",
+   "file": "slack_messages.json",
+   "title": "#incident-nov13",
+   "author": "Lucia Prieto",
+   "owner": "Ishan Veras",
+   "collection": "tech-incident",
+   "level": "team",
+   "day": 14,
+   "timestamp": "2026-11-14T09:20:00-05:00",
+   "topics": [
+    "incident",
+    "experiment"
+   ],
+   "numbers": [
+    {
+     "key": "cc42_13",
+     "text": "43.6%",
+     "digits": null,
+     "known_from": "2026-11-14T00:00"
+    },
+    {
+     "key": "cc41_13",
+     "text": "60.5%",
+     "digits": null,
+     "known_from": "2026-11-14T00:00"
+    }
+   ],
+   "thread_id": "rf-thread-28",
+   "channel": "incident-nov13",
+   "synthetic": true
+  },
+  {
+   "id": "rf-slack-067",
+   "type": "slack_message",
+   "file": "slack_messages.json",
+   "title": "#incident-nov13",
+   "author": "Anneke Visser",
+   "owner": "Ishan Veras",
+   "collection": "tech-incident",
+   "level": "team",
+   "day": 14,
+   "timestamp": "2026-11-14T09:31:00-05:00",
+   "topics": [
+    "incident",
+    "experiment"
+   ],
+   "thread_id": "rf-thread-28",
+   "channel": "incident-nov13",
+   "synthetic": true
+  },
+  {
+   "id": "rf-slack-068",
+   "type": "slack_message",
+   "file": "slack_messages.json",
+   "title": "#incident-nov13",
+   "author": "Jonah Feld",
+   "owner": "Ishan Veras",
+   "collection": "tech-incident",
+   "level": "team",
+   "day": 14,
+   "timestamp": "2026-11-14T09:40:00-05:00",
+   "topics": [
+    "incident",
+    "experiment"
+   ],
+   "thread_id": "rf-thread-28",
+   "channel": "incident-nov13",
+   "synthetic": true
+  },
+  {
+   "id": "rf-slack-069",
+   "type": "slack_message",
+   "file": "slack_messages.json",
+   "title": "#incident-nov13",
+   "author": "Anneke Visser",
+   "owner": "Ishan Veras",
+   "collection": "tech-incident",
+   "level": "team",
+   "day": 14,
+   "timestamp": "2026-11-14T09:42:00-05:00",
+   "topics": [
+    "incident",
+    "experiment"
+   ],
+   "thread_id": "rf-thread-28",
+   "channel": "incident-nov13",
+   "synthetic": true
+  },
+  {
+   "id": "rf-slack-070",
+   "type": "slack_message",
+   "file": "slack_messages.json",
+   "title": "#product-split-fees",
+   "author": "Jonah Feld",
+   "owner": "Theo Marlowe",
+   "collection": "prod-split-fees",
+   "level": "team",
+   "day": 14,
+   "timestamp": "2026-11-14T10:15:00-05:00",
+   "topics": [
+    "seller_pricing",
+    "fees"
+   ],
+   "numbers": [
+    {
+     "key": "repriced_13",
+     "text": "210",
+     "digits": null,
+     "known_from": "2026-11-14T00:00"
+    },
+    {
+     "key": "live_at_launch",
+     "text": "8,195",
+     "digits": null,
+     "known_from": "2026-11-10T00:00"
+    }
+   ],
+   "thread_id": "rf-thread-44",
+   "channel": "product-split-fees",
+   "synthetic": true
+  },
+  {
+   "id": "rf-slack-071",
+   "type": "slack_message",
+   "file": "slack_messages.json",
+   "title": "#product-split-fees",
+   "author": "Theo Marlowe",
+   "owner": "Theo Marlowe",
+   "collection": "prod-split-fees",
+   "level": "team",
+   "day": 14,
+   "timestamp": "2026-11-14T10:31:00-05:00",
+   "topics": [
+    "seller_pricing",
+    "fees"
+   ],
+   "thread_id": "rf-thread-44",
+   "channel": "product-split-fees",
+   "synthetic": true
+  },
+  {
+   "id": "rf-slack-072",
+   "type": "slack_message",
+   "file": "slack_messages.json",
+   "title": "#seller-community",
+   "author": "Gus Abernathy",
+   "owner": "Dalia Okafor",
+   "collection": "mkt-sellers",
+   "level": "team",
+   "day": 14,
+   "timestamp": "2026-11-14T18:20:00-05:00",
+   "topics": [
+    "seller_churn",
+    "seller_community"
+   ],
+   "thread_id": "rf-thread-29",
+   "channel": "seller-community",
+   "synthetic": true
+  },
+  {
+   "id": "rf-slack-073",
+   "type": "slack_message",
+   "file": "slack_messages.json",
+   "title": "#seller-community",
+   "author": "Dalia Okafor",
+   "owner": "Dalia Okafor",
+   "collection": "mkt-sellers",
+   "level": "team",
+   "day": 14,
+   "timestamp": "2026-11-14T18:31:00-05:00",
+   "topics": [
+    "seller_churn",
+    "seller_community"
+   ],
+   "thread_id": "rf-thread-29",
+   "channel": "seller-community",
+   "synthetic": true
+  },
+  {
+   "id": "rf-slack-074",
+   "type": "slack_message",
+   "file": "slack_messages.json",
+   "title": "#incident-nov13",
+   "author": "Lucia Prieto",
+   "owner": "Ishan Veras",
+   "collection": "tech-incident",
+   "level": "team",
+   "day": 17,
+   "timestamp": "2026-11-17T09:12:00-05:00",
+   "topics": [
+    "incident",
+    "experiment"
+   ],
+   "numbers": [
+    {
+     "key": "ccB_14_16",
+     "text": "55.3%",
+     "digits": null,
+     "known_from": "2026-11-17T00:00"
+    },
+    {
+     "key": "ccA_14_16",
+     "text": "46.3%",
+     "digits": null,
+     "known_from": "2026-11-17T00:00"
+    }
+   ],
+   "thread_id": "rf-thread-30",
+   "channel": "incident-nov13",
+   "synthetic": true
+  },
+  {
+   "id": "rf-slack-075",
+   "type": "slack_message",
+   "file": "slack_messages.json",
+   "title": "#incident-nov13",
+   "author": "Ishan Veras",
+   "owner": "Ishan Veras",
+   "collection": "tech-incident",
+   "level": "team",
+   "day": 17,
+   "timestamp": "2026-11-17T09:20:00-05:00",
+   "topics": [
+    "incident",
+    "experiment"
+   ],
+   "numbers": [
+    {
+     "key": "cc_base",
+     "text": "62%",
+     "digits": "0",
+     "known_from": "2026-11-10T00:00"
+    }
+   ],
+   "thread_id": "rf-thread-30",
+   "channel": "incident-nov13",
+   "synthetic": true
+  },
+  {
+   "id": "rf-slack-076",
+   "type": "slack_message",
+   "file": "slack_messages.json",
+   "title": "#incident-nov13",
+   "author": "Theo Marlowe",
+   "owner": "Ishan Veras",
+   "collection": "tech-incident",
+   "level": "team",
+   "day": 17,
+   "timestamp": "2026-11-17T09:24:00-05:00",
+   "topics": [
+    "incident",
+    "experiment"
+   ],
+   "thread_id": "rf-thread-30",
+   "channel": "incident-nov13",
+   "synthetic": true
+  },
+  {
+   "id": "rf-slack-077",
+   "type": "slack_message",
+   "file": "slack_messages.json",
+   "title": "#random",
+   "author": "Wes Tanaka",
+   "owner": "Rina Castellan",
+   "collection": "ceo-company",
+   "level": "team",
+   "day": 18,
+   "timestamp": "2026-11-18T12:12:00-05:00",
+   "topics": [
+    "office"
+   ],
+   "thread_id": "rf-thread-32",
+   "channel": "random",
+   "synthetic": true
+  },
+  {
+   "id": "rf-slack-078",
+   "type": "slack_message",
+   "file": "slack_messages.json",
+   "title": "#random",
+   "author": "Gus Abernathy",
+   "owner": "Rina Castellan",
+   "collection": "ceo-company",
+   "level": "team",
+   "day": 18,
+   "timestamp": "2026-11-18T12:15:00-05:00",
+   "topics": [
+    "office"
+   ],
+   "thread_id": "rf-thread-32",
+   "channel": "random",
+   "synthetic": true
+  },
+  {
+   "id": "rf-slack-079",
+   "type": "slack_message",
+   "file": "slack_messages.json",
+   "title": "#fees-finance",
+   "author": "Lucia Prieto",
+   "owner": "Peter Lindqvist",
+   "collection": "fin-recovery",
+   "level": "team",
+   "day": 18,
+   "timestamp": "2026-11-18T15:05:00-05:00",
+   "topics": [
+    "rebate",
+    "payouts"
+   ],
+   "thread_id": "rf-thread-31",
+   "channel": "fees-finance",
+   "synthetic": true
+  },
+  {
+   "id": "rf-slack-080",
+   "type": "slack_message",
+   "file": "slack_messages.json",
+   "title": "#fees-finance",
+   "author": "Peter Lindqvist",
+   "owner": "Peter Lindqvist",
+   "collection": "fin-recovery",
+   "level": "team",
+   "day": 18,
+   "timestamp": "2026-11-18T15:30:00-05:00",
+   "topics": [
+    "rebate",
+    "payouts"
+   ],
+   "thread_id": "rf-thread-31",
+   "channel": "fees-finance",
+   "synthetic": true
+  },
+  {
+   "id": "rf-slack-081",
+   "type": "slack_message",
+   "file": "slack_messages.json",
+   "title": "#general",
+   "author": "Rina Castellan",
+   "owner": "Rina Castellan",
+   "collection": "ceo-company",
+   "level": "team",
+   "day": 19,
+   "timestamp": "2026-11-19T18:10:00-05:00",
+   "topics": [
+    "rollback"
+   ],
+   "planned_days": [
+    20
+   ],
+   "thread_id": "rf-thread-33",
+   "channel": "general",
+   "synthetic": true
+  },
+  {
+   "id": "rf-slack-082",
+   "type": "slack_message",
+   "file": "slack_messages.json",
+   "title": "#incident-nov13",
+   "author": "Bashir Nouri",
+   "owner": "Ishan Veras",
+   "collection": "tech-incident",
+   "level": "team",
+   "day": 20,
+   "timestamp": "2026-11-20T00:02:00-05:00",
+   "topics": [
+    "rollback"
+   ],
+   "thread_id": "rf-thread-34",
+   "channel": "incident-nov13",
+   "synthetic": true
+  },
+  {
+   "id": "rf-slack-083",
+   "type": "slack_message",
+   "file": "slack_messages.json",
+   "title": "#incident-nov13",
+   "author": "Noor Haddad",
+   "owner": "Ishan Veras",
+   "collection": "tech-incident",
+   "level": "team",
+   "day": 20,
+   "timestamp": "2026-11-20T00:06:00-05:00",
+   "topics": [
+    "rollback"
+   ],
+   "thread_id": "rf-thread-34",
+   "channel": "incident-nov13",
+   "synthetic": true
+  },
+  {
+   "id": "rf-slack-084",
+   "type": "slack_message",
+   "file": "slack_messages.json",
+   "title": "#support-floor",
+   "author": "Marisol Quan",
+   "owner": "Theo Marlowe",
+   "collection": "prod-support",
+   "level": "team",
+   "day": 20,
+   "timestamp": "2026-11-20T18:40:00-05:00",
+   "topics": [
+    "support",
+    "rebate"
+   ],
+   "thread_id": "rf-thread-35",
+   "channel": "support-floor",
+   "synthetic": true
+  },
+  {
+   "id": "rf-slack-085",
+   "type": "slack_message",
+   "file": "slack_messages.json",
+   "title": "#seller-community",
+   "author": "Gus Abernathy",
+   "owner": "Dalia Okafor",
+   "collection": "mkt-sellers",
+   "level": "team",
+   "day": 21,
+   "timestamp": "2026-11-21T10:05:00-05:00",
+   "topics": [
+    "seller_community",
+    "rebate"
+   ],
+   "thread_id": "rf-thread-36",
+   "channel": "seller-community",
+   "synthetic": true
+  },
+  {
+   "id": "rf-slack-086",
+   "type": "slack_message",
+   "file": "slack_messages.json",
+   "title": "#seller-community",
+   "author": "Dalia Okafor",
+   "owner": "Dalia Okafor",
+   "collection": "mkt-sellers",
+   "level": "team",
+   "day": 21,
+   "timestamp": "2026-11-21T10:09:00-05:00",
+   "topics": [
+    "seller_community",
+    "rebate"
+   ],
+   "thread_id": "rf-thread-36",
+   "channel": "seller-community",
+   "synthetic": true
+  },
+  {
+   "id": "rf-slack-087",
+   "type": "slack_message",
+   "file": "slack_messages.json",
+   "title": "#checkout-eng",
+   "author": "Anneke Visser",
+   "owner": "Ishan Veras",
+   "collection": "tech-platform",
+   "level": "team",
+   "day": 24,
+   "timestamp": "2026-11-24T08:15:00-05:00",
+   "topics": [
+    "infra"
+   ],
+   "thread_id": "rf-thread-37",
+   "channel": "checkout-eng",
+   "synthetic": true
+  },
+  {
+   "id": "rf-slack-088",
+   "type": "slack_message",
+   "file": "slack_messages.json",
+   "title": "#checkout-eng",
+   "author": "Bashir Nouri",
+   "owner": "Ishan Veras",
+   "collection": "tech-platform",
+   "level": "team",
+   "day": 24,
+   "timestamp": "2026-11-24T08:17:00-05:00",
+   "topics": [
+    "infra"
+   ],
+   "thread_id": "rf-thread-37",
+   "channel": "checkout-eng",
+   "synthetic": true
+  },
+  {
+   "id": "rf-slack-089",
+   "type": "slack_message",
+   "file": "slack_messages.json",
+   "title": "#fees-finance",
+   "author": "Lucia Prieto",
+   "owner": "Peter Lindqvist",
+   "collection": "fin-recovery",
+   "level": "team",
+   "day": 24,
+   "timestamp": "2026-11-24T10:02:00-05:00",
+   "topics": [
+    "rebate",
+    "payouts"
+   ],
+   "numbers": [
+    {
+     "key": "rebate_n",
+     "text": "2,692",
+     "digits": null,
+     "known_from": "2026-11-20T15:50"
+    }
+   ],
+   "thread_id": "rf-thread-39",
+   "channel": "fees-finance",
+   "synthetic": true
+  },
+  {
+   "id": "rf-slack-090",
+   "type": "slack_message",
+   "file": "slack_messages.json",
+   "title": "#product-split-fees",
+   "author": "Jonah Feld",
+   "owner": "Theo Marlowe",
+   "collection": "prod-fees-retro",
+   "level": "team",
+   "day": 24,
+   "timestamp": "2026-11-24T16:20:00-05:00",
+   "topics": [
+    "rollback",
+    "research"
+   ],
+   "thread_id": "rf-thread-38",
+   "channel": "product-split-fees",
+   "synthetic": true
+  },
+  {
+   "id": "rf-slack-091",
+   "type": "slack_message",
+   "file": "slack_messages.json",
+   "title": "#product-split-fees",
+   "author": "Peter Lindqvist",
+   "owner": "Theo Marlowe",
+   "collection": "prod-fees-retro",
+   "level": "team",
+   "day": 24,
+   "timestamp": "2026-11-24T16:41:00-05:00",
+   "topics": [
+    "rollback",
+    "research"
+   ],
+   "thread_id": "rf-thread-38",
+   "channel": "product-split-fees",
+   "synthetic": true
+  },
+  {
+   "id": "rf-slack-092",
+   "type": "slack_message",
+   "file": "slack_messages.json",
+   "title": "#product-split-fees",
+   "author": "Wes Tanaka",
+   "owner": "Theo Marlowe",
+   "collection": "prod-fees-retro",
+   "level": "team",
+   "day": 24,
+   "timestamp": "2026-11-24T16:44:00-05:00",
+   "topics": [
+    "rollback",
+    "research"
+   ],
+   "thread_id": "rf-thread-38",
+   "channel": "product-split-fees",
+   "synthetic": true
+  },
+  {
+   "id": "rf-slack-093",
+   "type": "slack_message",
+   "file": "slack_messages.json",
+   "title": "#release-train",
+   "author": "Noor Haddad",
+   "owner": "Ishan Veras",
+   "collection": "tech-platform",
+   "level": "team",
+   "day": 25,
+   "timestamp": "2026-11-25T11:00:00-05:00",
+   "topics": [
+    "app_release",
+    "fee_display"
+   ],
+   "thread_id": "rf-thread-41",
+   "channel": "release-train",
+   "synthetic": true
+  },
+  {
+   "id": "rf-slack-094",
+   "type": "slack_message",
+   "file": "slack_messages.json",
+   "title": "#random",
+   "author": "Gus Abernathy",
+   "owner": "Rina Castellan",
+   "collection": "ceo-company",
+   "level": "team",
+   "day": 25,
+   "timestamp": "2026-11-25T15:30:00-05:00",
+   "topics": [
+    "office"
+   ],
+   "thread_id": "rf-thread-40",
+   "channel": "random",
+   "synthetic": true
+  },
+  {
+   "id": "rf-slack-095",
+   "type": "slack_message",
+   "file": "slack_messages.json",
+   "title": "#random",
+   "author": "Lucia Prieto",
+   "owner": "Rina Castellan",
+   "collection": "ceo-company",
+   "level": "team",
+   "day": 28,
+   "timestamp": "2026-11-28T09:10:00-05:00",
+   "topics": [
+    "office"
+   ],
+   "numbers": [
+    {
+     "key": "orders27",
+     "text": "593",
+     "digits": null,
+     "known_from": "2026-11-28T00:00"
+    }
+   ],
+   "thread_id": "rf-thread-40",
+   "channel": "random",
+   "synthetic": true
+  },
+  {
+   "id": "rf-slack-096",
+   "type": "slack_message",
+   "file": "slack_messages.json",
+   "title": "#seller-community",
+   "author": "Gus Abernathy",
+   "owner": "Dalia Okafor",
+   "collection": "mkt-sellers",
+   "level": "team",
+   "day": 28,
+   "timestamp": "2026-11-28T17:30:00-05:00",
+   "topics": [
+    "events"
+   ],
+   "thread_id": "rf-thread-42",
+   "channel": "seller-community",
+   "synthetic": true
+  },
+  {
+   "id": "rf-slack-097",
+   "type": "slack_message",
+   "file": "slack_messages.json",
+   "title": "#seller-community",
+   "author": "Dalia Okafor",
+   "owner": "Dalia Okafor",
+   "collection": "mkt-sellers",
+   "level": "team",
+   "day": 28,
+   "timestamp": "2026-11-28T17:38:00-05:00",
+   "topics": [
+    "events"
+   ],
+   "thread_id": "rf-thread-42",
+   "channel": "seller-community",
+   "synthetic": true
+  },
+  {
+   "id": "rf-slack-098",
+   "type": "slack_message",
+   "file": "slack_messages.json",
+   "title": "#product-fees2",
+   "author": "Theo Marlowe",
+   "owner": "Theo Marlowe",
+   "collection": "prod-fees2",
+   "level": "team",
+   "day": 30,
+   "timestamp": "2026-11-30T09:02:00-05:00",
+   "topics": [
+    "fees_2",
+    "fees"
+   ],
+   "thread_id": "rf-thread-43",
+   "channel": "product-fees2",
+   "synthetic": true
+  },
+  {
+   "id": "rf-slack-099",
+   "type": "slack_message",
+   "file": "slack_messages.json",
+   "title": "#product-fees2",
+   "author": "Jonah Feld",
+   "owner": "Theo Marlowe",
+   "collection": "prod-fees2",
+   "level": "team",
+   "day": 30,
+   "timestamp": "2026-11-30T09:10:00-05:00",
+   "topics": [
+    "fees_2",
+    "fees"
+   ],
+   "thread_id": "rf-thread-43",
+   "channel": "product-fees2",
+   "synthetic": true
+  },
+  {
+   "id": "rf-slack-100",
+   "type": "slack_message",
+   "file": "slack_messages.json",
+   "title": "#product-fees2",
+   "author": "Theo Marlowe",
+   "owner": "Theo Marlowe",
+   "collection": "prod-fees2",
+   "level": "team",
+   "day": 30,
+   "timestamp": "2026-11-30T09:13:00-05:00",
+   "topics": [
+    "fees_2",
+    "fees"
+   ],
+   "thread_id": "rf-thread-43",
+   "channel": "product-fees2",
+   "synthetic": true
+  },
+  {
+   "id": "rf-doc-01",
+   "type": "document",
+   "file": "documents/Split_Fees_PRD_v1.3.docx",
+   "title": "Split Fees: product requirements",
+   "author": "Jonah Feld",
+   "owner": "Theo Marlowe",
+   "collection": "prod-prd",
+   "level": "private",
+   "day": 5,
+   "timestamp": "2026-11-05T17:00:00-05:00",
+   "topics": [
+    "fees",
+    "seller_pricing",
+    "fee_display",
+    "launch"
+   ],
+   "outcome": "reversed",
+   "outcome_day": 20,
+   "planned_days": [
+    6,
+    10,
+    13,
+    17,
+    24
+   ],
+   "assumptions": [
+    {
+     "text": "10%",
+     "reason": "PRD target"
+    },
+    {
+     "text": "60%",
+     "reason": "PRD assumption, share of sellers expected to reprice"
+    },
+    {
+     "text": "6%",
+     "reason": "PRD assumption, size of price cut"
+    },
+    {
+     "text": "$40.00",
+     "reason": "worked example"
+    },
+    {
+     "text": "$34.00",
+     "reason": "worked example: 85% of $40"
+    },
+    {
+     "text": "$37.60",
+     "reason": "worked example: $40 less 6%"
+    },
+    {
+     "text": "$33.84",
+     "reason": "worked example: 90% of $37.60"
+    },
+    {
+     "text": "$40.98",
+     "reason": "worked example: 37.60 + 1.88 + 1.50"
+    },
+    {
+     "text": "$36.00",
+     "reason": "worked example: 90% of $40"
+    },
+    {
+     "text": "$43.50",
+     "reason": "worked example: 40 + 2.00 + 1.50"
+    },
+    {
+     "text": "20%",
+     "reason": "PRD check on A1"
+    },
+    {
+     "text": "10%",
+     "reason": "small order share of price, follows from the fee formula"
+    },
+    {
+     "text": "4%",
+     "reason": "v0.8 draft fee, superseded by v1.3"
+    },
+    {
+     "text": "$1.00",
+     "reason": "v0.8 draft fee, superseded by v1.3"
+    },
+    {
+     "text": "212",
+     "reason": "seller survey sample size"
+    },
+    {
+     "text": "71%",
+     "reason": "seller survey Q6, see survey workbook"
+    },
+    {
+     "text": "12%",
+     "reason": "seller survey Q6, see survey workbook"
+    },
+    {
+     "text": "9%",
+     "reason": "seller survey Q6, see survey workbook"
+    },
+    {
+     "text": "8%",
+     "reason": "seller survey Q6, see survey workbook"
+    }
+   ],
+   "synthetic": true
+  },
+  {
+   "id": "rf-doc-02",
+   "type": "document",
+   "file": "documents/Split_Fees_GTM_Plan.docx",
+   "title": "Split Fees go-to-market plan",
+   "author": "Dalia Okafor",
+   "owner": "Dalia Okafor",
+   "collection": "mkt-campaign",
+   "level": "private",
+   "day": 6,
+   "timestamp": "2026-11-06T18:30:00-05:00",
+   "topics": [
+    "campaign",
+    "launch",
+    "fees",
+    "seller_community"
+   ],
+   "outcome": "failed",
+   "outcome_day": 15,
+   "planned_days": [
+    7,
+    9,
+    10,
+    13,
+    20,
+    30
+   ],
+   "numbers": [
+    {
+     "key": "n_top",
+     "text": "160",
+     "digits": null,
+     "known_from": "2026-11-01T00:00"
+    }
+   ],
+   "assumptions": [
+    {
+     "text": "$12,500",
+     "reason": "GTM budget line"
+    },
+    {
+     "text": "$2,800",
+     "reason": "GTM budget line"
+    },
+    {
+     "text": "$1,700",
+     "reason": "GTM budget line"
+    },
+    {
+     "text": "$1,000",
+     "reason": "GTM budget line"
+    },
+    {
+     "text": "$18,000",
+     "reason": "campaign budget, stated assumption"
+    }
+   ],
+   "synthetic": true
+  },
+  {
+   "id": "rf-doc-03",
+   "type": "document",
+   "file": "documents/Split_Fees_Launch_Kit_Messaging_and_FAQ.pdf",
+   "title": "Split Fees launch kit: messaging and seller FAQ",
+   "author": "Camille Dufresne",
+   "owner": "Dalia Okafor",
+   "collection": "mkt-launch",
+   "level": "team",
+   "day": 9,
+   "timestamp": "2026-11-09T12:15:00-05:00",
+   "topics": [
+    "launch",
+    "fees",
+    "support"
+   ],
+   "planned_days": [
+    10
+   ],
+   "assumptions": [
+    {
+     "text": "$40",
+     "reason": "worked example"
+    },
+    {
+     "text": "$34",
+     "reason": "worked example: 85% of $40"
+    },
+    {
+     "text": "$36",
+     "reason": "worked example: 90% of $40"
+    }
+   ],
+   "synthetic": true
+  },
+  {
+   "id": "rf-doc-04",
+   "type": "document",
+   "file": "documents/Fee_Service_Engineering_Design.docx",
+   "title": "Engineering design: fee service and checkout",
+   "author": "Anneke Visser",
+   "owner": "Ishan Veras",
+   "collection": "tech-release-gap",
+   "level": "private",
+   "day": 6,
+   "timestamp": "2026-11-06T16:50:00-05:00",
+   "topics": [
+    "fees",
+    "checkout",
+    "fee_display",
+    "rounding",
+    "app_release"
+   ],
+   "outcome": "failed",
+   "outcome_day": 14,
+   "planned_days": [
+    10,
+    13
+   ],
+   "assumptions": [
+    {
+     "text": "1%",
+     "reason": "alarm setting"
+    },
+    {
+     "text": "200",
+     "reason": "alarm setting"
+    }
+   ],
+   "synthetic": true
+  },
+  {
+   "id": "rf-doc-05",
+   "type": "document",
+   "file": "documents/Fee_Model_Narrative.pdf",
+   "title": "Fee model: what it says and what it doesn't",
+   "author": "Peter Lindqvist",
+   "owner": "Peter Lindqvist",
+   "collection": "fin-fee-model",
+   "level": "private",
+   "day": 6,
+   "timestamp": "2026-11-06T08:30:00-05:00",
+   "topics": [
+    "finance_model",
+    "fees",
+    "revenue",
+    "conversion"
+   ],
+   "outcome": "failed",
+   "outcome_day": 16,
+   "assumptions": [
+    {
+     "text": "$5.76",
+     "reason": "model: 15% of $38.40"
+    },
+    {
+     "text": "$7.26",
+     "reason": "model: 10% plus 5% of $38.40 plus $1.50"
+    },
+    {
+     "text": "26%",
+     "reason": "model: 7.26 / 5.76"
+    },
+    {
+     "text": "490",
+     "reason": "October average from Finance's close, before the database window"
+    },
+    {
+     "text": "$22,050",
+     "reason": "model: $1.50 x 490 orders x 30 days"
+    },
+    {
+     "text": "$38.40",
+     "reason": "October average from Finance's close, before the database window"
+    },
+    {
+     "text": "0%",
+     "reason": "model assumption"
+    },
+    {
+     "text": "3.1%",
+     "reason": "October refund rate"
+    },
+    {
+     "text": "$0",
+     "reason": "model assumption"
+    },
+    {
+     "text": "$3.84",
+     "reason": "model: 10% of $38.40"
+    },
+    {
+     "text": "$0.00",
+     "reason": "Classic has no buyer fee"
+    },
+    {
+     "text": "$1.92",
+     "reason": "model: 5% of $38.40"
+    },
+    {
+     "text": "$32.64",
+     "reason": "model: 85% of $38.40"
+    },
+    {
+     "text": "$34.56",
+     "reason": "model: 90% of $38.40"
+    },
+    {
+     "text": "$41.82",
+     "reason": "model: 38.40 + 1.92 + 1.50"
+    },
+    {
+     "text": "$684",
+     "reason": "model: 3.1% of 14,700 orders x $1.50"
+    }
+   ],
+   "synthetic": true
+  },
+  {
+   "id": "rf-doc-06",
+   "type": "document",
+   "file": "documents/Marketing_Research_Memo_Fee_Switches.pdf",
+   "title": "Research memo: what happened when rivals switched fees",
+   "author": "Camille Dufresne",
+   "owner": "Dalia Okafor",
+   "collection": "mkt-rival-memo",
+   "level": "private",
+   "day": 4,
+   "timestamp": "2026-11-04T18:40:00-05:00",
+   "topics": [
+    "rival",
+    "fees",
+    "seller_community",
+    "seller_pricing"
+   ],
+   "outcome": "ignored",
+   "outcome_day": 10,
+   "planned_days": [
+    10
+   ],
+   "assumptions": [
+    {
+     "text": "20%",
+     "reason": "public fact, TechCrunch 2024-10-21"
+    }
+   ],
+   "synthetic": true
+  },
+  {
+   "id": "rf-doc-07",
+   "type": "document",
+   "file": "documents/CEO_Board_Note_Nov_3.docx",
+   "title": "Note to self and the board file: the November 10 commitment",
+   "author": "Rina Castellan",
+   "owner": "Rina Castellan",
+   "collection": "ceo-board",
+   "level": "private",
+   "day": 3,
+   "timestamp": "2026-11-03T21:15:00-05:00",
+   "topics": [
+    "board",
+    "launch",
+    "fees"
+   ],
+   "outcome": "failed",
+   "outcome_day": 20,
+   "planned_days": [
+    9,
+    10,
+    17,
+    18
+   ],
+   "assumptions": [
+    {
+     "text": "$5.76",
+     "reason": "October average, Finance"
+    },
+    {
+     "text": "$7.00",
+     "reason": "board expectation, stated by Rina"
+    }
+   ],
+   "synthetic": true
+  },
+  {
+   "id": "rf-doc-08",
+   "type": "document",
+   "file": "documents/Fee_Line_Design_Notes.docx",
+   "title": "Design notes: showing the buyer fee",
+   "author": "Wes Tanaka",
+   "owner": "Theo Marlowe",
+   "collection": "prod-research",
+   "level": "team",
+   "day": 6,
+   "timestamp": "2026-11-06T11:30:00-05:00",
+   "topics": [
+    "design",
+    "fee_display",
+    "checkout"
+   ],
+   "outcome": "ignored",
+   "outcome_day": 14,
+   "assumptions": [
+    {
+     "text": "$2.40",
+     "reason": "worked example: $18 item"
+    }
+   ],
+   "synthetic": true
+  },
+  {
+   "id": "rf-doc-09",
+   "type": "document",
+   "file": "documents/Incident_Report_Checkout_Drop.pdf",
+   "title": "Incident report: checkout drop of November 13",
+   "author": "Anneke Visser",
+   "owner": "Ishan Veras",
+   "collection": "tech-incident",
+   "level": "team",
+   "day": 18,
+   "timestamp": "2026-11-18T17:30:00-05:00",
+   "topics": [
+    "incident",
+    "checkout",
+    "fee_display",
+    "experiment",
+    "conversion"
+   ],
+   "outcome": "failed",
+   "outcome_day": 20,
+   "planned_days": [
+    19,
+    26
+   ],
+   "numbers": [
+    {
+     "key": "cc13",
+     "text": "48.1%",
+     "digits": null,
+     "known_from": "2026-11-14T00:00"
+    },
+    {
+     "key": "cc_base",
+     "text": "62.0%",
+     "digits": null,
+     "known_from": "2026-11-10T00:00"
+    },
+    {
+     "key": "ccdrop13",
+     "text": "22.4%",
+     "digits": null,
+     "known_from": "2026-11-14T00:00"
+    },
+    {
+     "key": "pp13",
+     "text": "$26.27",
+     "digits": null,
+     "known_from": "2026-11-14T00:00"
+    },
+    {
+     "key": "pp_base",
+     "text": "$32.60",
+     "digits": null,
+     "known_from": "2026-11-10T00:00"
+    },
+    {
+     "key": "ppdrop13",
+     "text": "19.4%",
+     "digits": null,
+     "known_from": "2026-11-14T00:00"
+    },
+    {
+     "key": "ip_base",
+     "text": "$38.35",
+     "digits": null,
+     "known_from": "2026-11-10T00:00"
+    },
+    {
+     "key": "ip13",
+     "text": "$29.19",
+     "digits": null,
+     "known_from": "2026-11-14T00:00"
+    },
+    {
+     "key": "orders_base",
+     "text": "499",
+     "digits": null,
+     "known_from": "2026-11-10T00:00"
+    },
+    {
+     "key": "orders13",
+     "text": "426",
+     "digits": null,
+     "known_from": "2026-11-14T00:00"
+    },
+    {
+     "key": "fr_base",
+     "text": "$2,872",
+     "digits": "0",
+     "known_from": "2026-11-10T00:00"
+    },
+    {
+     "key": "fr13",
+     "text": "$2,504",
+     "digits": "0",
+     "known_from": "2026-11-14T00:00"
+    },
+    {
+     "key": "feetix_base",
+     "text": "5",
+     "digits": null,
+     "known_from": "2026-11-10T00:00"
+    },
+    {
+     "key": "feetix13",
+     "text": "67",
+     "digits": null,
+     "known_from": "2026-11-14T00:00"
+    },
+    {
+     "key": "delist_base",
+     "text": "11",
+     "digits": null,
+     "known_from": "2026-11-10T00:00"
+    },
+    {
+     "key": "delist13",
+     "text": "88",
+     "digits": null,
+     "known_from": "2026-11-14T00:00"
+    },
+    {
+     "key": "cc41_13",
+     "text": "60.5%",
+     "digits": null,
+     "known_from": "2026-11-14T00:00"
+    },
+    {
+     "key": "cc42_13",
+     "text": "43.6%",
+     "digits": null,
+     "known_from": "2026-11-14T00:00"
+    },
+    {
+     "key": "lost42_13",
+     "text": "368",
+     "digits": null,
+     "known_from": "2026-11-14T00:00"
+    },
+    {
+     "key": "payaband42_13",
+     "text": "285",
+     "digits": null,
+     "known_from": "2026-11-14T00:00"
+    },
+    {
+     "key": "payaband_pct42_13",
+     "text": "77.4%",
+     "digits": null,
+     "known_from": "2026-11-14T00:00"
+    },
+    {
+     "key": "payaband_pct_base",
+     "text": "34.1%",
+     "digits": null,
+     "known_from": "2026-11-10T00:00"
+    },
+    {
+     "key": "share42_12",
+     "text": "33.5%",
+     "digits": null,
+     "known_from": "2026-11-13T00:00"
+    },
+    {
+     "key": "share42_13",
+     "text": "73.7%",
+     "digits": null,
+     "known_from": "2026-11-14T00:00"
+    },
+    {
+     "key": "ccdrop10",
+     "text": "3.5%",
+     "digits": null,
+     "known_from": "2026-11-11T00:00"
+    },
+    {
+     "key": "ccdrop11",
+     "text": "8.9%",
+     "digits": null,
+     "known_from": "2026-11-12T00:00"
+    },
+    {
+     "key": "ccdrop12",
+     "text": "12.6%",
+     "digits": null,
+     "known_from": "2026-11-13T00:00"
+    },
+    {
+     "key": "ccB_14_16",
+     "text": "55.3%",
+     "digits": null,
+     "known_from": "2026-11-17T00:00"
+    },
+    {
+     "key": "ccA_14_16",
+     "text": "46.3%",
+     "digits": null,
+     "known_from": "2026-11-17T00:00"
+    },
+    {
+     "key": "repriced_pct_15",
+     "text": "3.6%",
+     "digits": null,
+     "known_from": "2026-11-16T00:00"
+    },
+    {
+     "key": "over60_13",
+     "text": "8.7%",
+     "digits": null,
+     "known_from": "2026-11-14T00:00"
+    },
+    {
+     "key": "over60_base",
+     "text": "17.0%",
+     "digits": null,
+     "known_from": "2026-11-10T00:00"
+    }
+   ],
+   "synthetic": true
+  },
+  {
+   "id": "rf-doc-10",
+   "type": "document",
+   "file": "documents/Rollback_Plan_Split_Fees.docx",
+   "title": "Rollback plan: Split Fees to Classic",
+   "author": "Bashir Nouri",
+   "owner": "Ishan Veras",
+   "collection": "tech-incident",
+   "level": "team",
+   "day": 19,
+   "timestamp": "2026-11-19T13:20:00-05:00",
+   "topics": [
+    "rollback",
+    "fees",
+    "rebate",
+    "incident"
+   ],
+   "outcome": "worked",
+   "outcome_day": 20,
+   "planned_days": [
+    20,
+    24,
+    26
+   ],
+   "numbers": [
+    {
+     "key": "ccB_14_18",
+     "text": "55.8%",
+     "digits": null,
+     "known_from": "2026-11-19T00:00"
+    },
+    {
+     "key": "ccA_14_18",
+     "text": "46.1%",
+     "digits": null,
+     "known_from": "2026-11-19T00:00"
+    }
+   ],
+   "synthetic": true
+  },
+  {
+   "id": "rf-doc-11",
+   "type": "document",
+   "file": "documents/Split_Fees_Retro.docx",
+   "title": "Split Fees retro: what we knew and when",
+   "author": "Jonah Feld",
+   "owner": "Theo Marlowe",
+   "collection": "prod-fees-retro",
+   "level": "team",
+   "day": 24,
+   "timestamp": "2026-11-24T16:00:00-05:00",
+   "topics": [
+    "retro",
+    "fees",
+    "rollback",
+    "fee_display",
+    "seller_pricing",
+    "conversion",
+    "campaign"
+   ],
+   "outcome": "reversed",
+   "outcome_day": 24,
+   "planned_days": [
+    30
+   ],
+   "numbers": [
+    {
+     "key": "cc_base",
+     "text": "62.0%",
+     "digits": null,
+     "known_from": "2026-11-10T00:00"
+    },
+    {
+     "key": "cc13",
+     "text": "48.1%",
+     "digits": null,
+     "known_from": "2026-11-14T00:00"
+    },
+    {
+     "key": "pp_base",
+     "text": "$32.60",
+     "digits": null,
+     "known_from": "2026-11-10T00:00"
+    },
+    {
+     "key": "pp13",
+     "text": "$26.27",
+     "digits": null,
+     "known_from": "2026-11-14T00:00"
+    },
+    {
+     "key": "repriced_pct_19",
+     "text": "5.3%",
+     "digits": null,
+     "known_from": "2026-11-20T00:00"
+    },
+    {
+     "key": "ccdrop13",
+     "text": "22.4%",
+     "digits": null,
+     "known_from": "2026-11-14T00:00"
+    },
+    {
+     "key": "ccA_14_19",
+     "text": "46.0%",
+     "digits": null,
+     "known_from": "2026-11-20T00:00"
+    },
+    {
+     "key": "ccB_14_19",
+     "text": "56.1%",
+     "digits": null,
+     "known_from": "2026-11-20T00:00"
+    },
+    {
+     "key": "ppA_14_19",
+     "text": "$25.33",
+     "digits": null,
+     "known_from": "2026-11-20T00:00"
+    },
+    {
+     "key": "ppB_14_19",
+     "text": "$27.57",
+     "digits": null,
+     "known_from": "2026-11-20T00:00"
+    },
+    {
+     "key": "split_orders",
+     "text": "2,840",
+     "digits": null,
+     "known_from": "2026-11-20T00:00"
+    },
+    {
+     "key": "split_rev",
+     "text": "$17,588",
+     "digits": "0",
+     "known_from": "2026-11-20T00:00"
+    },
+    {
+     "key": "rebate_n",
+     "text": "2,692",
+     "digits": null,
+     "known_from": "2026-11-20T15:50"
+    },
+    {
+     "key": "rebate_total",
+     "text": "$8,076",
+     "digits": null,
+     "known_from": "2026-11-20T15:50"
+    }
+   ],
+   "assumptions": [
+    {
+     "text": "60%",
+     "reason": "PRD assumption, share of sellers expected to reprice"
+    },
+    {
+     "text": "20.7%",
+     "reason": "model: 1 - 5.76/7.26"
+    }
+   ],
+   "synthetic": true
+  },
+  {
+   "id": "rf-doc-12",
+   "type": "document",
+   "file": "documents/Fees_2.0_PRD_Draft.docx",
+   "title": "Fees 2.0: product requirements (draft)",
+   "author": "Theo Marlowe",
+   "owner": "Theo Marlowe",
+   "collection": "prod-fees2",
+   "level": "team",
+   "day": 30,
+   "timestamp": "2026-11-30T08:30:00-05:00",
+   "topics": [
+    "fees",
+    "fees_2",
+    "fee_display",
+    "seller_pricing",
+    "checkout"
+   ],
+   "numbers": [
+    {
+     "key": "pp_base",
+     "text": "$32.60",
+     "digits": null,
+     "known_from": "2026-11-10T00:00"
+    },
+    {
+     "key": "pp13",
+     "text": "$26.27",
+     "digits": null,
+     "known_from": "2026-11-14T00:00"
+    },
+    {
+     "key": "repriced_pct_19",
+     "text": "5.3%",
+     "digits": null,
+     "known_from": "2026-11-20T00:00"
+    },
+    {
+     "key": "cc42_13",
+     "text": "43.6%",
+     "digits": null,
+     "known_from": "2026-11-14T00:00"
+    },
+    {
+     "key": "cc41_13",
+     "text": "60.5%",
+     "digits": null,
+     "known_from": "2026-11-14T00:00"
+    },
+    {
+     "key": "cc_base",
+     "text": "62.0%",
+     "digits": null,
+     "known_from": "2026-11-10T00:00"
+    },
+    {
+     "key": "cc29",
+     "text": "60.4%",
+     "digits": null,
+     "known_from": "2026-11-30T00:00"
+    },
+    {
+     "key": "pp29",
+     "text": "$31.66",
+     "digits": null,
+     "known_from": "2026-11-30T00:00"
+    },
+    {
+     "key": "ip_base",
+     "text": "$38.35",
+     "digits": null,
+     "known_from": "2026-11-10T00:00"
+    },
+    {
+     "key": "ip29",
+     "text": "$37.25",
+     "digits": null,
+     "known_from": "2026-11-30T00:00"
+    },
+    {
+     "key": "feetix_base",
+     "text": "5",
+     "digits": null,
+     "known_from": "2026-11-10T00:00"
+    },
+    {
+     "key": "feetix29",
+     "text": "8",
+     "digits": null,
+     "known_from": "2026-11-30T00:00"
+    }
+   ],
+   "assumptions": [
+    {
+     "text": "12%",
+     "reason": "Fees 2.0 placeholder"
+    }
+   ],
+   "synthetic": true
+  },
+  {
+   "id": "rf-doc-13",
+   "type": "document",
+   "file": "documents/Q4_Company_Goals_Seller_Trust.pdf",
+   "title": "Q4 company goals: seller trust",
+   "author": "Rina Castellan",
+   "owner": "Rina Castellan",
+   "collection": "ceo-company",
+   "level": "team",
+   "day": 2,
+   "timestamp": "2026-11-02T15:10:00-05:00",
+   "topics": [
+    "ai_training",
+    "seller_content",
+    "board_goal",
+    "seller_community"
+   ],
+   "synthetic": true
+  },
+  {
+   "id": "rf-doc-14",
+   "type": "document",
+   "file": "documents/AI_Listing_Policy_Draft.docx",
+   "title": "AI and listings: policy draft",
+   "author": "Jonah Feld",
+   "owner": "Theo Marlowe",
+   "collection": "prod-listing-policy",
+   "level": "team",
+   "day": 6,
+   "timestamp": "2026-11-06T13:40:00-05:00",
+   "topics": [
+    "ai_training",
+    "seller_content",
+    "listings"
+   ],
+   "planned_days": [
+    20
+   ],
+   "synthetic": true
+  },
+  {
+   "id": "rf-doc-15",
+   "type": "document",
+   "file": "documents/Seller_Photo_Access_Review.pdf",
+   "title": "Who can reach seller photos today",
+   "author": "Bashir Nouri",
+   "owner": "Ishan Veras",
+   "collection": "tech-platform",
+   "level": "team",
+   "day": 9,
+   "timestamp": "2026-11-09T11:45:00-05:00",
+   "topics": [
+    "ai_training",
+    "seller_content",
+    "infra",
+    "security"
+   ],
+   "numbers": [
+    {
+     "key": "imgerr7",
+     "text": "123",
+     "digits": null,
+     "known_from": "2026-11-08T00:00"
+    }
+   ],
+   "assumptions": [
+    {
+     "text": "40,000",
+     "reason": "count from the June tuning run, stated by Tech"
+    }
+   ],
+   "synthetic": true
+  },
+  {
+   "id": "rf-doc-16",
+   "type": "document",
+   "file": "documents/Seller_Signup_Plan_Q4.docx",
+   "title": "Seller sign-up plan, Q4",
+   "author": "Gus Abernathy",
+   "owner": "Dalia Okafor",
+   "collection": "mkt-sellers",
+   "level": "team",
+   "day": 5,
+   "timestamp": "2026-11-05T14:20:00-05:00",
+   "topics": [
+    "ai_training",
+    "seller_content",
+    "seller_community",
+    "seller_signup"
+   ],
+   "planned_days": [
+    7,
+    28
+   ],
+   "numbers": [
+    {
+     "key": "n_sellers",
+     "text": "1,807",
+     "digits": null,
+     "known_from": "2026-11-01T00:00"
+    }
+   ],
+   "assumptions": [
+    {
+     "text": "100",
+     "reason": "Gus's guess"
+    },
+    {
+     "text": "$600",
+     "reason": "event budget"
+    },
+    {
+     "text": "$350",
+     "reason": "event budget"
+    },
+    {
+     "text": "120",
+     "reason": "sign-up target"
+    }
+   ],
+   "synthetic": true
+  },
+  {
+   "id": "rf-doc-17",
+   "type": "document",
+   "file": "documents/Fee_Model.xlsx",
+   "title": "Fee model v1.0 (workbook)",
+   "author": "Lucia Prieto",
+   "owner": "Peter Lindqvist",
+   "collection": "fin-fee-model",
+   "level": "private",
+   "day": 6,
+   "timestamp": "2026-11-06T08:00:00-05:00",
+   "topics": [
+    "finance_model",
+    "fees",
+    "revenue",
+    "conversion"
+   ],
+   "outcome": "failed",
+   "outcome_day": 16,
+   "assumptions": [
+    {
+     "text": "$5.76",
+     "reason": "model"
+    },
+    {
+     "text": "$7.26",
+     "reason": "model"
+    },
+    {
+     "text": "490",
+     "reason": "October average"
+    },
+    {
+     "text": "3%",
+     "reason": "rounded refund rate in the Nov 5 draft"
+    }
+   ],
+   "synthetic": true
+  },
+  {
+   "id": "rf-doc-18",
+   "type": "document",
+   "file": "documents/GTM_Tracker.xlsx",
+   "title": "GTM tracker (workbook)",
+   "author": "Camille Dufresne",
+   "owner": "Dalia Okafor",
+   "collection": "mkt-campaign",
+   "level": "private",
+   "day": 9,
+   "timestamp": "2026-11-09T13:00:00-05:00",
+   "topics": [
+    "campaign",
+    "launch",
+    "fees",
+    "versions"
+   ],
+   "planned_days": [
+    10,
+    13,
+    17,
+    20,
+    30
+   ],
+   "assumptions": [
+    {
+     "text": "4%",
+     "reason": "v0.8 draft fee, superseded by v1.3, still in row 14"
+    },
+    {
+     "text": "$1.00",
+     "reason": "v0.8 draft fee, superseded by v1.3, still in row 14"
+    },
+    {
+     "text": "600",
+     "reason": "event budget"
+    },
+    {
+     "text": "350",
+     "reason": "event budget"
+    }
+   ],
+   "synthetic": true
+  },
+  {
+   "id": "rf-doc-19",
+   "type": "document",
+   "file": "documents/Split_Fees_Spec_Sheet_and_Test_Plan.xlsx",
+   "title": "Split Fees spec sheet and test plan (workbook)",
+   "author": "Noor Haddad",
+   "owner": "Ishan Veras",
+   "collection": "tech-release-gap",
+   "level": "private",
+   "day": 7,
+   "timestamp": "2026-11-07T16:00:00-05:00",
+   "topics": [
+    "fees",
+    "checkout",
+    "fee_display",
+    "app_release",
+    "testing"
+   ],
+   "assumptions": [
+    {
+     "text": "$40",
+     "reason": "worked example"
+    },
+    {
+     "text": "$3.50",
+     "reason": "worked example"
+    },
+    {
+     "text": "$2.50",
+     "reason": "worked example"
+    },
+    {
+     "text": "$1.75",
+     "reason": "worked example"
+    },
+    {
+     "text": "$19.99",
+     "reason": "worked example"
+    },
+    {
+     "text": "$5",
+     "reason": "worked example"
+    }
+   ],
+   "synthetic": true
+  },
+  {
+   "id": "rf-doc-20",
+   "type": "document",
+   "file": "documents/Seller_Survey_Oct_2026.xlsx",
+   "title": "Seller survey, October 2026 (workbook)",
+   "author": "Marisol Quan",
+   "owner": "Theo Marlowe",
+   "collection": "prod-research",
+   "level": "team",
+   "day": 3,
+   "timestamp": "2026-11-03T10:00:00-05:00",
+   "topics": [
+    "research",
+    "seller_pricing",
+    "seller_community"
+   ],
+   "outcome": "ignored",
+   "outcome_day": 14,
+   "assumptions": [
+    {
+     "text": "212",
+     "reason": "seller survey sample size"
+    }
+   ],
+   "synthetic": true
+  }
+ ]
+}

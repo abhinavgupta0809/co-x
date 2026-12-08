@@ -1,0 +1,15 @@
+/* Draft: a plain editor with past work beside it. */
+.fd-grid { display: grid; grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr); gap: 16px; align-items: start; }
+@media (max-width: 900px) { .fd-grid { grid-template-columns: minmax(0, 1fr); } }
+.fd-editor { padding: 16px; display: grid; gap: 8px; }
+.fd-text { width: 100%; min-height: 420px; resize: vertical; border: 0; border-radius: 12px; background: var(--sunk); padding: 14px 16px; font: 400 14.5px/1.65 var(--body); color: var(--ink); }
+.fd-panel { position: sticky; top: 80px; }
+@media (max-width: 900px) { .fd-panel { position: static; } .fd-text { min-height: 300px; } }
+.fd-panel h2 { font-size: 17px; }
+.fd-status { font-size: 12px; }
+.fd-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
+.fd-item { display: grid; gap: 4px; padding: 10px 12px; background: var(--sunk); border-radius: 12px; }
+.fd-item.is-new { box-shadow: inset 3px 0 0 var(--accent); }
+.fd-title { font-weight: 600; color: var(--ink); text-underline-offset: 3px; overflow-wrap: anywhere; }
+.fd-title:hover { color: var(--accent-text); }
+.fd-empty { font-size: 13px; }
