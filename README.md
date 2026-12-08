@@ -2,7 +2,7 @@
 
 Co-X is a shared AI assistant for a product team. The whole team talks to the same assistant in a team chat, and it answers only from what people have chosen to share with the room. When someone shares a private document, the next answer can use it. When they take it back, any answer that relied on it is hidden on every screen.
 
-This repo holds the whole prototype: the Python backend, the web app, and a month of made-up company data to run it on. It was built for a CMU Tepper MSPM capstone project.
+This repo holds the whole prototype: the Python backend, the web app, and a month of made-up company data to run it on. It was built as a Carnegie Mellon University capstone project with 99P Labs at Honda.
 
 The company in the demo is fictional. Refoldly is an invented second-hand clothing marketplace, and its people, emails, meetings and numbers were all written for this project.
 
@@ -186,6 +186,6 @@ npm run test:e2e
 
 ## Credits
 
-Manish Krishna Kandrakota built the original backend: ingestion, hybrid search, the knowledge graph and answer synthesis. Abhinav Gupta built the web app, the multiplayer sharing layer, the dashboards and Data tab, and the Refoldly dataset.
+Co-X was built by Abhinav Gupta, Manish Krishna Kandrakota, Vijay Raghavan, Urmi Dutta, Shruti Sharma and Helen Cheng as their capstone project at Carnegie Mellon University. Professor David Lamont and Ryan Lingo of 99P Labs at Honda advised the team.
 
 Released under the MIT License. See `LICENSE`.
