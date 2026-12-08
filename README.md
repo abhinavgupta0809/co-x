@@ -6,6 +6,12 @@ This repo holds the whole prototype: the Python backend, the web app, and a mont
 
 The company in the demo is fictional. Refoldly is an invented second-hand clothing marketplace, and its people, emails, meetings and numbers were all written for this project.
 
+## Watch the demo
+
+[![Co-X demo video: four of Refoldly's leaders use one shared Co-X through the November 13 checkout break](docs/media/co-x-demo-poster.jpg)](docs/media/co-x-demo.mp4)
+
+A 1:45 walkthrough of the demo story, built from screenshots of the running app. Four of Refoldly's leaders each see their own Home. Checkout breaks on November 13, and from team files alone Co-X can only guess why. Once each person shares a private piece, the answer names the screen and who decided to ship it that way. When one person un-shares, the answer hides on every screen. The sharing, un-sharing and CEO decision scenes are drawn cards, not app screenshots. [Download the video](docs/media/co-x-demo.mp4) (27 MB).
+
 ## What you can do with it
 
 Five people from Refoldly's leadership team sign in with their own codes: the CEO and the heads of product, tech, marketing, and data and finance. From there:
